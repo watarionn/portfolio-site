@@ -1,9 +1,42 @@
 {
   "schemaVersion": "1.0.0",
-  "releaseId": "20261202-094247-auto-1241",
-  "verifiedCommitSha": "2f34c884ca64641947fa81be170e58a3617a4fd1",
-  "checksReportSha256": "ed952d08bc49d8af704863633a8e504487d9cca4c978387ac5d91ffda0ea9871",
-  "createdAt": "2026-12-02T09:43:23Z",
+  "generatedAt": "2026-12-02T10:46:43Z",
+  "counts": {
+    "members": 14,
+    "streams": 1241,
+    "generations": 0,
+    "games": 0,
+    "events": 0,
+    "series": 0,
+    "articles": 0,
+    "phrases": 0,
+    "slang": 0,
+    "learningStreams": 0
+  },
+  "search": {
+    "streamCount": 1241,
+    "perPage": 24,
+    "learningStreamCount": 0,
+    "learningPerPage": 24
+  },
+  "phase6": {
+    "statistics": [
+      "overview",
+      "members",
+      "games",
+      "learning"
+    ],
+    "sitemapFiles": 5,
+    "rssFeeds": 3,
+    "publicChecks": {
+      "status": "PASS",
+      "deploymentBlocked": false,
+      "fatalCount": 0,
+      "errorCount": 0,
+      "warningCount": 0,
+      "infoCount": 0
+    }
+  },
   "files": [
     {
       "path": "articles/index.json",
@@ -18,17 +51,17 @@
     {
       "path": "feeds/all.xml",
       "bytes": 30696,
-      "sha256": "b2fdddca8a214547dab3b72162146d66882942f899028b26932f7547e25fee11"
+      "sha256": "627f70e827e410b54c7f0d42bc847699ebd1b0ab28fa92cf9bcba5e38ff2a993"
     },
     {
       "path": "feeds/articles.xml",
       "bytes": 364,
-      "sha256": "6a91d7092bb9f937362561b442de2acfe5b6f1977037fbce82c7013c855a0175"
+      "sha256": "c0404cc196c7a4c116dea1e43b105fd45327cfc5bf3d45e7daba66dbf4b35bce"
     },
     {
       "path": "feeds/streams.xml",
       "bytes": 30690,
-      "sha256": "66452d929a6f785243612726c6ec1fc1c64306d087aca964ffca0d9d78fea8be"
+      "sha256": "bb64deaa6dac40208fb9e402109f2b1253b4d6b7169c32966cdaae816d46066e"
     },
     {
       "path": "games/index.json",
@@ -104,11 +137,6 @@
       "path": "learning/streams/manifest.json",
       "bytes": 711,
       "sha256": "b38c4a4567f69ef1780543dbc00932afabad8644d7caea8446aad14ebe769fe4"
-    },
-    {
-      "path": "manifest.json",
-      "bytes": 235454,
-      "sha256": "0729fb77a45fd36b4181d2d89320f71d624cfdefd4adeae1a4c882cbf92773d9"
     },
     {
       "path": "members/cecilia-immergreen.json",
@@ -188,7 +216,7 @@
     {
       "path": "operations/status.json",
       "bytes": 787,
-      "sha256": "2dbf02ff70ec3c7c90a546541be6a18f1232ef06e7639017789ee1bfe156baaa"
+      "sha256": "4ef097739cdd3fad534726719a3eedcdaaa8e72a94a50fa46952c5a863da3a33"
     },
     {
       "path": "phrases/index.json",
@@ -228,7 +256,7 @@
     {
       "path": "search/streams/cards/0004.json",
       "bytes": 103742,
-      "sha256": "23c98ccdfae2829eccd392f57bb9bcf3b7168cf9fc2a86ce03e013e51b6eb1b9"
+      "sha256": "5e9eec1841c55552eba38affc6c58915cb8023d3dc42a33f259a299ada57a507"
     },
     {
       "path": "search/streams/cards/0005.json",
@@ -237,13 +265,13 @@
     },
     {
       "path": "search/streams/cards/0006.json",
-      "bytes": 99337,
-      "sha256": "bcec0dbfb060c81c5e1c1077461f7914eba641e5dd454400fb0dad011e918f76"
+      "bytes": 99493,
+      "sha256": "0a750cbcf5ba88f302e5c1ec78504ce8dfc219515c60bec096efa0f004d58354"
     },
     {
       "path": "search/streams/cards/0007.json",
-      "bytes": 100549,
-      "sha256": "98e47566e73d19d538bb243d26f5e448b552c7124924b23dedd24c29dd039cdf"
+      "bytes": 100573,
+      "sha256": "1268c846ae68d9e4ea0711a1e98ff420011c240b8db2cf99258547bb3ae81aed"
     },
     {
       "path": "search/streams/cards/0008.json",
@@ -302,23 +330,23 @@
     },
     {
       "path": "search/streams/inverted/0.json",
-      "bytes": 333731,
-      "sha256": "ce16d8bfb116418bd7443dedf7554e2228d25813f8d79c482401cd70756484c7"
+      "bytes": 334478,
+      "sha256": "c7ddf5e756804540a62ac954fc660a75deae8c5c249016347acd99e62fdbeb25"
     },
     {
       "path": "search/streams/inverted/1.json",
-      "bytes": 343635,
-      "sha256": "1f28742ed3109f4fc9fc4d49a5d0f1d5f255677f7aacd64946238de73e9e7587"
+      "bytes": 344118,
+      "sha256": "83ad2fb1983ee3c232df402e8a6f5fda7abbec6775e52245030f2ad25e04f90d"
     },
     {
       "path": "search/streams/inverted/2.json",
-      "bytes": 363791,
-      "sha256": "a55176ccecf38d81ef0bdc2cd4b7afbdcb294146357f983bae70a5e6740f0f6b"
+      "bytes": 364239,
+      "sha256": "9353c31be0bac96f62ca3d7d574b6f007ada24e0fa6e553c9cd236eb85993798"
     },
     {
       "path": "search/streams/inverted/3.json",
-      "bytes": 369348,
-      "sha256": "2c9ef5adf9f4a4da710283e187370c12790f61c8f6fd00e4ec1ecac0ef5d2782"
+      "bytes": 369852,
+      "sha256": "2b5b9c9cd3733b51d38e1159113b0029a82a8bc8d8c63bb57e5e4e8e9d6cd642"
     },
     {
       "path": "search/streams/manifest.json",
@@ -373,22 +401,22 @@
     {
       "path": "stats/games.json",
       "bytes": 962,
-      "sha256": "2281722ff83e9b6199c06e972e087317ee54e437a7d6dd613edde26ca8dc5e89"
+      "sha256": "45f9ba571c5dd42813a84ad8422ec01488cc99d8dcf8f9298965d8e330efaafc"
     },
     {
       "path": "stats/index.json",
       "bytes": 1542,
-      "sha256": "469d6cc3431610b7c4652b983cc544899aab73a7f574ea3a05fcf0d2317c47bb"
+      "sha256": "41f482e76c1758c940f0a5bbb9b07519f43fe3ff5b763251820b9854a3761b33"
     },
     {
       "path": "stats/learning.json",
       "bytes": 1068,
-      "sha256": "fccb82749fb275833ecc3e8f26bfa268fd39f69757f8689c73167e4b407d83b8"
+      "sha256": "d063cb62d21e9058ae0e964d825e3a67f8209cf5d98caba3e1ca5fc8692bf233"
     },
     {
       "path": "stats/members.json",
       "bytes": 10568,
-      "sha256": "131402fbbd2c713840c21f57af6166179d832c5a57a421931cf47c0180a42d3e"
+      "sha256": "3a42a48ecf429a92095112b8ce6d61465662c0b9688d86fac8a80708f8c612aa"
     },
     {
       "path": "streams/cecilia-immergreen-0363xc61mnq.json",
@@ -787,8 +815,8 @@
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-csu5lwxcddi.json",
-      "bytes": 28896,
-      "sha256": "a9ffe5bc823e5023474efb00ef5673db18481073fe32203c61b2e3ed8c3816b1"
+      "bytes": 58723,
+      "sha256": "69f6fc8ab8ec679b27a971e249e7a2bd333126ce4cc0b28e5cc3e43a14da001e"
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-d0mcmehj4eo.json",
@@ -822,8 +850,8 @@
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-g0hllixj5ks.json",
-      "bytes": 26602,
-      "sha256": "d9f9348d945e388f4a36fada6eb327cffd6c6b7f1e54c2718578ff66dfc3d2df"
+      "bytes": 53368,
+      "sha256": "545d0b31ea8d42bbb225dd8753e3ab11ba74c3f58a5fdcde5bed681abb6fff44"
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-glwt7bjd5c.json",
@@ -3427,8 +3455,8 @@
     },
     {
       "path": "streams/koseki-bijou-ovhpm-iir0.json",
-      "bytes": 26665,
-      "sha256": "837a480b263cfc68ec07294b096d5959b48d56e8b570896cea55a2a7c8dc9a99"
+      "bytes": 58831,
+      "sha256": "dba2412b5cf09a3edf5e5a08866ba9767578acad024f1bc97219b03a768ccaec"
     },
     {
       "path": "streams/koseki-bijou-qb51zfcpdx0.json",

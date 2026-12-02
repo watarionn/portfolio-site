@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-02T10:28:02Z",
+  "generatedAt": "2026-12-02T12:01:08Z",
   "counts": {
     "members": 14,
     "streams": 1241,
@@ -51,17 +51,17 @@
     {
       "path": "feeds/all.xml",
       "bytes": 30696,
-      "sha256": "efd79cbfa3d41326191b493b6845f7b3eeae157b1c68fc589f2b078fa03d2c13"
+      "sha256": "9e0bde3ef8f86fb3104a8095d8ff867ee6ca6efd6cb7a538488f1f555d2ec17c"
     },
     {
       "path": "feeds/articles.xml",
       "bytes": 364,
-      "sha256": "241594bdadffcf4a21f1b14afb47e0e461c4236b49718478b9e11aa6d1db903d"
+      "sha256": "91a4326cf7a6de18fd3f86c4e3dc470047afd0456f65d54f079fc5aec3a31c6e"
     },
     {
       "path": "feeds/streams.xml",
       "bytes": 30690,
-      "sha256": "2341977edde55c6cdd5264bf2a17c79f36adf9a046944abefa98de37c4806537"
+      "sha256": "ff681448a6f175a27af5e97e3ed8d74de7c04a88b8b2f5a8a316aff0ff8751ee"
     },
     {
       "path": "games/index.json",
@@ -216,7 +216,7 @@
     {
       "path": "operations/status.json",
       "bytes": 787,
-      "sha256": "66e982f87e67279f5b8d022516c644ba92085fccea82d6a16485d7ac7089b96e"
+      "sha256": "8df640008fbe3294a202dfab84cd9d84032299695c50f31c97b635b31fdce6b6"
     },
     {
       "path": "phrases/index.json",
@@ -245,8 +245,8 @@
     },
     {
       "path": "search/streams/cards/0002.json",
-      "bytes": 102196,
-      "sha256": "8d6961aaf6617d303ab04909f258bec98c422f40d7840aac13b298b79fcf6b3d"
+      "bytes": 101991,
+      "sha256": "d0b3a1d8747443b27f4fdf4b277eebeb908aabfbeed0b7030f0568a4ca914453"
     },
     {
       "path": "search/streams/cards/0003.json",
@@ -255,8 +255,8 @@
     },
     {
       "path": "search/streams/cards/0004.json",
-      "bytes": 103718,
-      "sha256": "acd01035589580948ba91d3e34c66988991890d3868881f8f85194e41e7df0b0"
+      "bytes": 103742,
+      "sha256": "5e9eec1841c55552eba38affc6c58915cb8023d3dc42a33f259a299ada57a507"
     },
     {
       "path": "search/streams/cards/0005.json",
@@ -270,8 +270,8 @@
     },
     {
       "path": "search/streams/cards/0007.json",
-      "bytes": 100549,
-      "sha256": "98e47566e73d19d538bb243d26f5e448b552c7124924b23dedd24c29dd039cdf"
+      "bytes": 100448,
+      "sha256": "7de9508ef5778b90dda71e0a36e8d22e3d0efa2610e6cd309895841ddc133795"
     },
     {
       "path": "search/streams/cards/0008.json",
@@ -330,23 +330,23 @@
     },
     {
       "path": "search/streams/inverted/0.json",
-      "bytes": 334448,
-      "sha256": "089e6e3a89b7ef7209f95a20a1359974cf39aa17ead88319b2e92dbaf440d815"
+      "bytes": 334719,
+      "sha256": "516e5a5f1ad7386de4d243260c41228228f43c0905db6505fa6630db99972c08"
     },
     {
       "path": "search/streams/inverted/1.json",
-      "bytes": 343935,
-      "sha256": "d39f4ff15767406279024577fa936e8ebafc7c1ac645690d44bcc56411e95e97"
+      "bytes": 344272,
+      "sha256": "9d3f54b08200be6981cb1739fdae5d5ef54241db4c7fc265466b5be2c19a4b20"
     },
     {
       "path": "search/streams/inverted/2.json",
-      "bytes": 364039,
-      "sha256": "3185d19ae12dc6bacfe74af2a3c4c6bdb85ca33d2fd80e8a4dfa9c91825b14c2"
+      "bytes": 364434,
+      "sha256": "d6a1d86ca2a6af45ffa4a62799c8225b9b7ea0a6c6fe73f5688d53fdaa08103b"
     },
     {
       "path": "search/streams/inverted/3.json",
-      "bytes": 369667,
-      "sha256": "7152db8ab7765048936c9bde882c7ae243b26320d4fef5a1d57fa2e12fefffc9"
+      "bytes": 369961,
+      "sha256": "6a4d1d4e0eb020b93530a44f7dc1addd21c7fc6b12d92b8c0554317aa259d1f0"
     },
     {
       "path": "search/streams/manifest.json",
@@ -401,22 +401,22 @@
     {
       "path": "stats/games.json",
       "bytes": 962,
-      "sha256": "f391c3d412ff80626a2b7f55dfd831ceff354ccff6212d7cb8f38175e824b60c"
+      "sha256": "5f8a8f2116344693ebbe250005bb4ca33ba3a4bce7002c71c03f4be142c28a53"
     },
     {
       "path": "stats/index.json",
       "bytes": 1542,
-      "sha256": "da33ffa7369a7416cb38610f8ec24a090c01369acf0c0d4ee8e5aa3a96ef46ed"
+      "sha256": "31ade44ee460a9d88b93059df5771eb58362d75ae569385c597ad12e6881bd0e"
     },
     {
       "path": "stats/learning.json",
       "bytes": 1068,
-      "sha256": "c7f5fdb802df6225566b7010229ca0b0a910f9a0737cc29b4a721fcf6a351757"
+      "sha256": "d06aa72b7c1d968b76a600a05e5d09fe94058a85c1c138904f11a8efd893b82e"
     },
     {
       "path": "stats/members.json",
       "bytes": 10568,
-      "sha256": "8fa46343f722be3eef78dd28d9c64bd90b459ce568db55adb55b152402fcd4eb"
+      "sha256": "5e8ba25d0a5ccc21689313a9051ba5bfe66226ebded050620c5318ef8f2f80a6"
     },
     {
       "path": "streams/cecilia-immergreen-0363xc61mnq.json",
@@ -815,8 +815,8 @@
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-csu5lwxcddi.json",
-      "bytes": 58657,
-      "sha256": "f1b182b2c423726f25883c1fd17a7c20451c1f7c33cec3513a657cd63603f4f7"
+      "bytes": 58723,
+      "sha256": "69f6fc8ab8ec679b27a971e249e7a2bd333126ce4cc0b28e5cc3e43a14da001e"
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-d0mcmehj4eo.json",
@@ -2935,8 +2935,8 @@
     },
     {
       "path": "streams/irys-evpiek-qy0m.json",
-      "bytes": 27788,
-      "sha256": "d4c6c634fee478105f8cd69b8d3934722bc39ed48d0c6124a1f44cb4e49d8dd7"
+      "bytes": 57680,
+      "sha256": "fe24b2ba508c68fe534cacd91e9ce6e0cdc9fbdb67c7c79f94f7ad9343107041"
     },
     {
       "path": "streams/irys-fwgorxkofb4.json",
@@ -3455,8 +3455,8 @@
     },
     {
       "path": "streams/koseki-bijou-ovhpm-iir0.json",
-      "bytes": 26665,
-      "sha256": "837a480b263cfc68ec07294b096d5959b48d56e8b570896cea55a2a7c8dc9a99"
+      "bytes": 58831,
+      "sha256": "dba2412b5cf09a3edf5e5a08866ba9767578acad024f1bc97219b03a768ccaec"
     },
     {
       "path": "streams/koseki-bijou-qb51zfcpdx0.json",
@@ -4790,8 +4790,8 @@
     },
     {
       "path": "streams/nerissa-ravencroft-dcis0y2rjja.json",
-      "bytes": 28029,
-      "sha256": "45c21b8c630f3126c4244a054ed88f71f0c86c00e11cb2b643783a8874575947"
+      "bytes": 57706,
+      "sha256": "3b66db0c480d1e288a50a2e7e9e6d7635e5a99b9605a4e0099bfb6fd274c13aa"
     },
     {
       "path": "streams/nerissa-ravencroft-djnklcpf564.json",

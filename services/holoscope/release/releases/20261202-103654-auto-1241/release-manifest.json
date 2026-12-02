@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "releaseId": "20261202-092900-auto-1241",
+  "releaseId": "20261202-103654-auto-1241",
   "verifiedCommitSha": "2f34c884ca64641947fa81be170e58a3617a4fd1",
   "checksReportSha256": "ed952d08bc49d8af704863633a8e504487d9cca4c978387ac5d91ffda0ea9871",
-  "createdAt": "2026-12-02T09:29:59Z",
+  "createdAt": "2026-12-02T10:37:33Z",
   "files": [
     {
       "path": "articles/index.json",
@@ -18,17 +18,17 @@
     {
       "path": "feeds/all.xml",
       "bytes": 30696,
-      "sha256": "ca9cc71b649187b7adf1f3a39727f1cf86b5e03fa57a10b95f194636d13910dc"
+      "sha256": "47e6575c1d75016f97f3ad93ba4b17d0840fe5aa6cf4c1b4c0c29015e20c37c2"
     },
     {
       "path": "feeds/articles.xml",
       "bytes": 364,
-      "sha256": "2f7751012a1902a2696dc05560c654d4e669141814131f1b22c8ddd34720ea4c"
+      "sha256": "0f314665b568342a7b1e67c2d4ed1925443d422bf01d2a8be74320c53d031f39"
     },
     {
       "path": "feeds/streams.xml",
       "bytes": 30690,
-      "sha256": "6a8773f3110fe07f4f33c29f2b8ec119517be2d2450f4c53dec8f356285b2b87"
+      "sha256": "e5c5e264372427bbd03bd07fde76f2752b2a70cc40c7b0f1042b74584a673dc1"
     },
     {
       "path": "games/index.json",
@@ -108,7 +108,7 @@
     {
       "path": "manifest.json",
       "bytes": 235454,
-      "sha256": "4a6699e057d3114810e42477726efe95d2c2ffe91b7210ae96c2b1b92fc3bee5"
+      "sha256": "11fbfeef1a9505814a9cf8168aeef8c5c4586dad99fd746ed62bbf784b9acfe4"
     },
     {
       "path": "members/cecilia-immergreen.json",
@@ -188,7 +188,7 @@
     {
       "path": "operations/status.json",
       "bytes": 787,
-      "sha256": "83829e3ab82d1db00597c27c5dafdc59cd574069afc44c7adb9f9f0bf927f229"
+      "sha256": "5a6f65e80cc4e02c0d41fa3d2c4b8e17a616ed0dcbf3ae034031eeb2beff58f3"
     },
     {
       "path": "phrases/index.json",
@@ -207,8 +207,8 @@
     },
     {
       "path": "search/streams/cards/0000.json",
-      "bytes": 101793,
-      "sha256": "528e1d459209da92016fee22bb38b6bd72d5060dce89db3bcb56cf245c53ea22"
+      "bytes": 101780,
+      "sha256": "07fe75dde46cd855d084d2ab9569487bfe3271ae1a8cb6e85e19fec2783dba28"
     },
     {
       "path": "search/streams/cards/0001.json",
@@ -228,7 +228,7 @@
     {
       "path": "search/streams/cards/0004.json",
       "bytes": 103742,
-      "sha256": "23c98ccdfae2829eccd392f57bb9bcf3b7168cf9fc2a86ce03e013e51b6eb1b9"
+      "sha256": "5e9eec1841c55552eba38affc6c58915cb8023d3dc42a33f259a299ada57a507"
     },
     {
       "path": "search/streams/cards/0005.json",
@@ -237,8 +237,8 @@
     },
     {
       "path": "search/streams/cards/0006.json",
-      "bytes": 99337,
-      "sha256": "bcec0dbfb060c81c5e1c1077461f7914eba641e5dd454400fb0dad011e918f76"
+      "bytes": 99493,
+      "sha256": "0a750cbcf5ba88f302e5c1ec78504ce8dfc219515c60bec096efa0f004d58354"
     },
     {
       "path": "search/streams/cards/0007.json",
@@ -302,23 +302,23 @@
     },
     {
       "path": "search/streams/inverted/0.json",
-      "bytes": 333482,
-      "sha256": "3967e85e504b408133a954c68fd302121d13b276a279e20b77a6cb220d4468b8"
+      "bytes": 334403,
+      "sha256": "74e4970990de94ca2223bd00c93d5f40fb380f80d3e759c033b96d5219dd4531"
     },
     {
       "path": "search/streams/inverted/1.json",
-      "bytes": 343307,
-      "sha256": "cd79ac777c287498284021e66f36730d1126acc3b6ca3d277b4a263928e49321"
+      "bytes": 343947,
+      "sha256": "33de57630dab98de6cb0ed4a7b4de3d4e8db85828e45f0f517271b41920c6bd8"
     },
     {
       "path": "search/streams/inverted/2.json",
-      "bytes": 363644,
-      "sha256": "4cbe58c40b851046755b075731654ceb869dc6e568096d414483f24ad9a52cb1"
+      "bytes": 364063,
+      "sha256": "b28307835dc6d84da587a2d07859adb314fae4de1d7aafc72007d03f1921b005"
     },
     {
       "path": "search/streams/inverted/3.json",
-      "bytes": 369095,
-      "sha256": "0a2265bfaf1e4c1ce2f2250998591c5ff457fe8d4de9f7baa2258913ba4943b0"
+      "bytes": 369691,
+      "sha256": "1b33bf3eef9bfa3ea377f128eba29efb66389e1d6c95a7fdf67143922b4f224b"
     },
     {
       "path": "search/streams/manifest.json",
@@ -373,22 +373,22 @@
     {
       "path": "stats/games.json",
       "bytes": 962,
-      "sha256": "5ac9d01b2d2c94fb9706e736530494bf962f51b4d57d7526207a73003db50d5b"
+      "sha256": "33f0e0f8e8c5426ffef8f8a60909442be60b468388cfab82de456fd2f82f0a2b"
     },
     {
       "path": "stats/index.json",
       "bytes": 1542,
-      "sha256": "53b4e83365641d1091b932a4694519106363d6120d0f8fd075024f0371ee54b1"
+      "sha256": "96ecd952fcfd2c90c2bb33cf4b4bd42618251e99e09f151a04b5c01db52385d1"
     },
     {
       "path": "stats/learning.json",
       "bytes": 1068,
-      "sha256": "4ae81f385b6c4081fb51119d3c92e9516f32866f640bb23cedfa721cabc366fb"
+      "sha256": "76a1dbf54450fbb371fa65ebc38bfb573badd8eb08c63a38189b0a20a17d7e5a"
     },
     {
       "path": "stats/members.json",
       "bytes": 10568,
-      "sha256": "d12cc21de36425cb5b81b7df97305c20e9579c1807a49c6fbe4b7de7121f6c49"
+      "sha256": "8bbe15224bd8dc3027580c10df7e3b9fedb64c884fe5f70cef5816b684d59c14"
     },
     {
       "path": "streams/cecilia-immergreen-0363xc61mnq.json",
@@ -787,8 +787,8 @@
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-csu5lwxcddi.json",
-      "bytes": 28896,
-      "sha256": "a9ffe5bc823e5023474efb00ef5673db18481073fe32203c61b2e3ed8c3816b1"
+      "bytes": 58723,
+      "sha256": "69f6fc8ab8ec679b27a971e249e7a2bd333126ce4cc0b28e5cc3e43a14da001e"
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-d0mcmehj4eo.json",
@@ -822,8 +822,8 @@
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-g0hllixj5ks.json",
-      "bytes": 26602,
-      "sha256": "d9f9348d945e388f4a36fada6eb327cffd6c6b7f1e54c2718578ff66dfc3d2df"
+      "bytes": 53368,
+      "sha256": "545d0b31ea8d42bbb225dd8753e3ab11ba74c3f58a5fdcde5bed681abb6fff44"
     },
     {
       "path": "streams/elizabeth-rose-bloodflame-glwt7bjd5c.json",
@@ -3397,8 +3397,8 @@
     },
     {
       "path": "streams/koseki-bijou-hc3btwai-cg.json",
-      "bytes": 29635,
-      "sha256": "d07e7d9882c1f1f4426e9f40c9ffc5b0b59eb80d654e33168d6cf43a80d40834"
+      "bytes": 61605,
+      "sha256": "36cc31d5dbe13f7a845cef007c2a7d6f8a4f6c827d1025ed7080a18175fcdfcc"
     },
     {
       "path": "streams/koseki-bijou-in0endse8v4.json",

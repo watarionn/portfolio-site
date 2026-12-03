@@ -10,6 +10,10 @@ RewriteRule ^(?:app|data|templates|tests|releases)(?:/|$) - [F,L,NC]
 # that can remain on production after non-destructive deployments.
 RewriteRule ^(?:streams|members|learning|articles|generations|games|events|series|stats|admin)(?:/.*)?$ index.php [QSA,L,NC]
 
+# Route existing XML through the hold filter only when its helper is installed.
+RewriteCond %{DOCUMENT_ROOT}/holoscope/app/Service/PublicationHold.php -f
+RewriteRule ^(?:sitemap\.xml|sitemaps/(?:articles|members|static|streams|topics)\.xml|feeds/(?:all|articles|streams)\.xml)$ index.php [L,NC]
+
 # Existing public assets and non-application directories may be served directly.
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d

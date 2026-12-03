@@ -29,11 +29,17 @@ final readonly class LearningStreamSearchService
             foreach ($criteria->cefr as $level) { $or = array_values(array_unique(array_merge($or, $this->repository->idsForFilter('cefr', $level)))); }
             sort($or); $ids = $this->intersect($ids, $or);
         }
-        $cards = array_values(array_filter($this->repository->cards($ids, $manifest['shardSize']),
-            static fn (array $card): bool => !PublicationHold::holdsCard($card)));
-        $total = count($cards); $perPage = $manifest['perPage']; $pageCount = max(1, (int) ceil($total / $perPage));
+        $holdEnabled = class_exists(PublicationHold::class);
+        if ($holdEnabled) {
+            $cards = array_values(array_filter($this->repository->cards($ids, $manifest['shardSize']),
+                static fn (array $card): bool => !PublicationHold::holdsCard($card)));
+        }
+        $total = $holdEnabled ? count($cards) : count($ids);
+ $perPage = $manifest['perPage']; $pageCount = max(1, (int) ceil($total / $perPage));
         if ($criteria->page > $pageCount && $criteria->page > 1) { throw new NotFoundException('Learning search page does not exist.'); }
-        $pageCards = array_slice($cards, ($criteria->page - 1) * $perPage, $perPage);
+        $offset = ($criteria->page - 1) * $perPage;
+        $pageCards = $holdEnabled ? array_slice($cards, $offset, $perPage)
+            : $this->repository->cards(array_slice($ids, $offset, $perPage), $manifest['shardSize']);
         return [
             'criteria' => $criteria, 'total' => $total, 'page' => $criteria->page, 'pageCount' => $pageCount,
             'cards' => $pageCards, 'options' => $manifest['options'],

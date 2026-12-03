@@ -4,7 +4,7 @@ Scope: exactly 472 stream slugs and video IDs in `PublicationHold::STREAMS`, rep
 
 The public stream detail returns 404 with no-store/noindex. Stream/member and English-learning search filter before counting/pagination; structured cards in other page data are filtered. The existing XML feed/sitemap paths serve the same release's data without held stream entries. Keep the old immutable release and original article text intact in protected storage. For readmission, remove only the matching entry after the Japanese revision has actually shipped and been verified; do not reset the list wholesale.
 
-Deploy only these six artifacts from the approved built commit, using the existing owner-authorized narrow FTPS plan and STOR/RETR readback. Upload the new helper before code that uses it, and the rewrite rule after the HTTP application changes. Do not run global cleanup, trigger the authoring conveyor, deploy via GitHub Actions, or sign the local approval on the owner's behalf.
+Deploy only these six artifacts from the approved built commit, using the existing owner-authorized narrow FTPS plan and STOR/RETR readback. The existing uploader sorts paths; partially uploaded consumers retain their previous behavior until the helper exists. The XML rewrite also checks for the helper. Verify the complete batch before counting the hold as live. Do not run global cleanup, trigger the authoring conveyor, deploy via GitHub Actions, or sign the local approval on the owner's behalf.
 
 1. `holoscope/app/Service/PublicationHold.php`
 2. `holoscope/app/Repository/JsonPageRepository.php`

@@ -98,7 +98,7 @@ final readonly class JsonPageRepository
         if (!is_array($value) || array_is_list($value)) {
             throw new DataSourceException('The JSON root must be an object.');
         }
-        return PublicationHold::filterDocument($value);
+        return class_exists(PublicationHold::class) ? PublicationHold::filterDocument($value) : $value;
     }
 
     /** @param array<string, mixed> $data @param list<string> $requiredKeys */

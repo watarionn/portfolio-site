@@ -141,7 +141,7 @@ final readonly class Application
             }
 
             $sidecarRoute = $request->routePath($this->config->basePath);
-            if ($sidecarRoute !== null) {
+            if ($sidecarRoute !== null && class_exists(PublicationHold::class)) {
                 $sidecar = PublicationHold::sidecar($sidecarRoute, $this->config->dataDirectory, $request->method === 'HEAD');
                 if ($sidecar !== null) {
                     return $sidecar;
@@ -159,7 +159,7 @@ final readonly class Application
             }
             $routePath = CanonicalUrlService::normalizeRoutePath($routePath);
 
-            if (PublicationHold::holdsPath($routePath)) {
+            if (class_exists(PublicationHold::class) && PublicationHold::holdsPath($routePath)) {
                 $response = $request->method === 'HEAD' ? Response::html('', 404) : $this->errors->notFound();
                 return $this->secure($response)->withHeader('Cache-Control', 'no-store')
                     ->withHeader('X-Robots-Tag', 'noindex, noarchive');

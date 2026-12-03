@@ -54,15 +54,21 @@ final readonly class StreamSearchService
             $ids = $this->intersect($ids, $cefrIds);
         }
 
-        $cards = array_values(array_filter($this->repository->cards($ids, $manifest['shardSize']),
-            static fn (array $card): bool => !PublicationHold::holdsCard($card)));
-        $total = count($cards);
+        $holdEnabled = class_exists(PublicationHold::class);
+        if ($holdEnabled) {
+            $cards = array_values(array_filter($this->repository->cards($ids, $manifest['shardSize']),
+                static fn (array $card): bool => !PublicationHold::holdsCard($card)));
+        }
+        $total = $holdEnabled ? count($cards) : count($ids);
+
         $perPage = $manifest['perPage'];
         $pageCount = max(1, (int) ceil($total / $perPage));
         if ($criteria->page > $pageCount && $criteria->page > 1) {
             throw new NotFoundException('Search result page does not exist.');
         }
-        $pageCards = array_slice($cards, ($criteria->page - 1) * $perPage, $perPage);
+        $offset = ($criteria->page - 1) * $perPage;
+        $pageCards = $holdEnabled ? array_slice($cards, $offset, $perPage)
+            : $this->repository->cards(array_slice($ids, $offset, $perPage), $manifest['shardSize']);
         return [
             'criteria' => $criteria,
             'total' => $total,

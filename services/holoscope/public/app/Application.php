@@ -38,6 +38,7 @@ use HoloScope\Service\CanonicalUrlService;
 use HoloScope\Service\LearningStreamSearchService;
 use HoloScope\Service\RedirectService;
 use HoloScope\Service\PublicHtmlService;
+use HoloScope\Service\PublicationHold;
 use HoloScope\Service\StreamSearchService;
 use HoloScope\Service\VideoAvailabilityService;
 use HoloScope\Service\AdminAuthService;
@@ -139,6 +140,14 @@ final readonly class Application
                 return $this->secure(Response::html('', 405)->withHeader('Allow', 'GET, HEAD'));
             }
 
+            $sidecarRoute = $request->routePath($this->config->basePath);
+            if ($sidecarRoute !== null) {
+                $sidecar = PublicationHold::sidecar($sidecarRoute, $this->config->dataDirectory, $request->method === 'HEAD');
+                if ($sidecar !== null) {
+                    return $sidecar;
+                }
+            }
+
             $canonicalTarget = $this->canonical->redirectTarget($request);
             if ($canonicalTarget !== null) {
                 return $this->secure(Response::redirect($canonicalTarget, 301));
@@ -150,6 +159,11 @@ final readonly class Application
             }
             $routePath = CanonicalUrlService::normalizeRoutePath($routePath);
 
+            if (PublicationHold::holdsPath($routePath)) {
+                $response = $request->method === 'HEAD' ? Response::html('', 404) : $this->errors->notFound();
+                return $this->secure($response)->withHeader('Cache-Control', 'no-store')
+                    ->withHeader('X-Robots-Tag', 'noindex, noarchive');
+            }
             $redirect = $this->redirects->resolve($routePath);
             if ($redirect !== null) {
                 if ($redirect['status'] === 410) {

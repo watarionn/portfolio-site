@@ -29,12 +29,14 @@ final readonly class LearningStreamSearchService
             foreach ($criteria->cefr as $level) { $or = array_values(array_unique(array_merge($or, $this->repository->idsForFilter('cefr', $level)))); }
             sort($or); $ids = $this->intersect($ids, $or);
         }
-        $total = count($ids); $perPage = $manifest['perPage']; $pageCount = max(1, (int) ceil($total / $perPage));
+        $cards = array_values(array_filter($this->repository->cards($ids, $manifest['shardSize']),
+            static fn (array $card): bool => !PublicationHold::holdsCard($card)));
+        $total = count($cards); $perPage = $manifest['perPage']; $pageCount = max(1, (int) ceil($total / $perPage));
         if ($criteria->page > $pageCount && $criteria->page > 1) { throw new NotFoundException('Learning search page does not exist.'); }
-        $pageIds = array_slice($ids, ($criteria->page - 1) * $perPage, $perPage);
+        $pageCards = array_slice($cards, ($criteria->page - 1) * $perPage, $perPage);
         return [
             'criteria' => $criteria, 'total' => $total, 'page' => $criteria->page, 'pageCount' => $pageCount,
-            'cards' => $this->repository->cards($pageIds, $manifest['shardSize']), 'options' => $manifest['options'],
+            'cards' => $pageCards, 'options' => $manifest['options'],
         ];
     }
 

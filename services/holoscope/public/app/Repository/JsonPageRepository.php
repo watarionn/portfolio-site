@@ -6,6 +6,7 @@ namespace HoloScope\Repository;
 
 use HoloScope\Exception\DataSourceException;
 use HoloScope\Exception\NotFoundException;
+use HoloScope\Service\PublicationHold;
 
 final readonly class JsonPageRepository
 {
@@ -97,7 +98,7 @@ final readonly class JsonPageRepository
         if (!is_array($value) || array_is_list($value)) {
             throw new DataSourceException('The JSON root must be an object.');
         }
-        return $value;
+        return PublicationHold::filterDocument($value);
     }
 
     /** @param array<string, mixed> $data @param list<string> $requiredKeys */

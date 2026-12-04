@@ -57,6 +57,9 @@ final readonly class Application
 
     public static function create(AppConfig $config): self
     {
+        if (method_exists(PublicationHold::class, 'setReleaseRoot')) {
+            PublicationHold::setReleaseRoot($config->dataDirectory);
+        }
         $pages = new JsonPageRepository($config->dataDirectory);
         $streamSearchRepository = new StreamSearchRepository($config->dataDirectory);
         $streamSearch = new StreamSearchService($streamSearchRepository);

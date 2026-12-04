@@ -429,7 +429,6 @@ final class PublicationHold
         'shiori-novella-goewwn5dqn4' => 'goEWWN5dqn4',
         'shiori-novella-h0wwiwrszbg' => 'H0wwIWrSzbg',
         'shiori-novella-pkbaygwyqo' => '_PkbayGWyQo',
-        'shiori-novella-yrk8glrlc' => '__YRk8gLRLc',
         'takanashi-kiara-0bkzfhro7ie' => '0BKZFHro7iE',
         'takanashi-kiara-0j2jvbrigq4' => '0J2jvbRigq4',
         'takanashi-kiara-0o1bqn-bwas' => '0O1bQn-BwAs',

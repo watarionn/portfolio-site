@@ -491,11 +491,15 @@ final class PublicationHold
     private const CAMPAIGN_FILE = 'emergency-ja-verified.json';
     private static ?string $releaseRoot = null;
     private static ?array $effective = null;
+    private static ?array $effectiveIds = null;
+    private static ?array $effectiveFoldedIds = null;
 
     public static function setReleaseRoot(string $root): void
     {
         self::$releaseRoot = $root;
         self::$effective = null;
+        self::$effectiveIds = null;
+        self::$effectiveFoldedIds = null;
     }
 
     private static function keysAre(array $value, array $expected): bool
@@ -605,7 +609,7 @@ final class PublicationHold
     /** @param array<string,mixed> $card */
     public static function holdsCard(array $card): bool
     {
-        $ids = array_fill_keys(array_values(self::effectiveHolds()), true);
+        $ids = self::$effectiveIds ??= array_fill_keys(array_values(self::effectiveHolds()), true);
         return (is_string($card['slug'] ?? null) && self::has($card['slug']))
             || (is_string($card['videoId'] ?? null) && isset($ids[$card['videoId']]))
             || (is_string($card['uid'] ?? null) && str_starts_with($card['uid'], 'str_')
@@ -616,7 +620,7 @@ final class PublicationHold
     /** @return array<string,true> */
     private static function foldedIds(): array
     {
-        return array_fill_keys(array_map('strtolower', array_values(self::effectiveHolds())), true);
+        return self::$effectiveFoldedIds ??= array_fill_keys(array_map('strtolower', array_values(self::effectiveHolds())), true);
     }
 
     /** @param array<string,mixed> $document @return array<string,mixed> */

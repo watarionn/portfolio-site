@@ -11,7 +11,6 @@ final class PublicationHold
     // Source audit: 20261203-040339-auto-1241, manifest SHA-256
     // 1e60c175b564c0981014316e33bdb0319c727d5c3a8c0ce6042d6073854f2d2d
     private const STREAMS = [
-        'cecilia-immergreen-3cb4ijpixtw' => '3Cb4IjPIxtw',
         'cecilia-immergreen-5tmjoi-ycxo' => '5TMjoI_YCxo',
         'cecilia-immergreen-6-gchucqaea' => '6-gCHucQaeA',
         'cecilia-immergreen-72peil3truy' => '72PEIl3TruY',

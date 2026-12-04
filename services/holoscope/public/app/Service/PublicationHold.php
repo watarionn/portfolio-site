@@ -483,9 +483,113 @@ final class PublicationHold
         'takanashi-kiara-ww5p3u3k8e' => '_wW5p3u3k8E',
     ];
 
+    // Owner-approved immutable scope. Only the dedicated signed release
+    // registry can shrink this set; ordinary article data cannot grant access.
+    private const CAMPAIGN_PUBLIC_KEY_B64 = 'LS0tLS1CRUdJTiBQVUJMSUMgS0VZLS0tLS0KTUlJQm9qQU5CZ2txaGtpRzl3MEJBUUVGQUFPQ0FZOEFNSUlCaWdLQ0FZRUFwaENvb2lBTWZmYWkvQlJXa0FqbgpPdEZvYW1EYTI5N2d5ZkNXUlF5RGQyOWlEc3h6dkdnbll3ODlhSm82UVNNZ3NydTl0akhNcDUvNkRBaDJIRVpTCnpud1hOWUFGMXd6SkJHQitvM0g5REF4R3ZrSzJRaVkra3A0LzR0Sk1qb3p1czc2TE9Ud0s2OG5rWWxSSUpJQmsKbFVmOGVpV1NLM0dWd21aNlBobWdaUEJXN3d0eWNuMFlFb0V2VmZ5R0F0OS9URkF3TWdZZVJTdDJia3JTTjB6UwpWNFZBV2N2TWNuMy9jaVpwN3JNZUNUdU12eUZ2NWxsdks4YkNmc3gySUhpd25kbklQaFlWTGQ1UUxESGZESE5nCkRsbDdVd1VVZ2hWOXA3a3U3L3o2RVdSbFNubk1SZUJqUC8zS2x4ZW9qbUkzNk8xclcySG9vYUs4Qk1hcWFyUi8KV2VhZ21qckdDaGZHRmhTMXR4VUsvam9EcTNLelpiaThRRGhtenVsQTFjS2I5bHN4MFRTektidHVySEc5UEhaQQpGb0JCdHR2RmxNZlFsbUdDTE9KRGgrb3Nlc0tCc3FHUHpBKzNDU0dIOURaQ0RWOU9ZK0ZCbnc3ZVFIeVIrLzFZCkZNdndOZ0VwaHFBMnNUMEtreHdPM0dqMnZUTE9DUHBmTGNBaHQ4aHRob3RQQWdNQkFBRT0KLS0tLS1FTkQgUFVCTElDIEtFWS0tLS0tCg==';
+    private const CAMPAIGN_SCOPE = '4b16d7c0ee9ac93d568b53e2f7f82ea143f319f2636b72f4b3ea33e505bbbb46';
+    private const CAMPAIGN_SCHEMA = 'holoscope-ja-campaign-grants-v1';
+    private const CAMPAIGN_FILE = 'emergency-ja-verified.json';
+    private static ?string $releaseRoot = null;
+    private static ?array $effective = null;
+    private static ?array $effectiveIds = null;
+    private static ?array $effectiveFoldedIds = null;
+
+    public static function setReleaseRoot(string $root): void
+    {
+        self::$releaseRoot = $root;
+        self::$effective = null;
+        self::$effectiveIds = null;
+        self::$effectiveFoldedIds = null;
+    }
+
+    private static function keysAre(array $value, array $expected): bool
+    {
+        $keys = array_keys($value);
+        sort($keys, SORT_STRING);
+        sort($expected, SORT_STRING);
+        return $keys === $expected;
+    }
+
+    /** Fail closed on absent, unsigned, invalid, or drifted release data. */
+    private static function effectiveHolds(): array
+    {
+        if (self::$effective !== null) {
+            return self::$effective;
+        }
+        self::$effective = self::STREAMS;
+        $root = self::$releaseRoot;
+        if (!is_string($root) || !function_exists('openssl_verify') ||
+            preg_match('/^20\d{6}-\d{6}-auto-\d+$/D', basename($root)) !== 1) {
+            return self::$effective;
+        }
+        $path = $root . '/' . self::CAMPAIGN_FILE;
+        if (!is_file($path) || is_link($path) || filesize($path) > 524288) {
+            return self::$effective;
+        }
+        try {
+            $raw = file_get_contents($path);
+            $manifest = json_decode(file_get_contents($root . '/release-manifest.json'), true, 32, JSON_THROW_ON_ERROR);
+            if (($manifest['releaseId'] ?? null) !== basename($root) || !is_string($raw)) {
+                return self::$effective;
+            }
+            $listed = array_values(array_filter($manifest['files'] ?? [], static fn($row): bool =>
+                is_array($row) && ($row['path'] ?? null) === self::CAMPAIGN_FILE));
+            if (count($listed) !== 1 || ($listed[0]['sha256'] ?? null) !== hash('sha256', $raw)) {
+                return self::$effective;
+            }
+            $envelope = json_decode($raw, true, 32, JSON_THROW_ON_ERROR);
+            if (!is_array($envelope) || !self::keysAre($envelope, ['payload','signature']) ||
+                !is_string($envelope['payload']) || !is_string($envelope['signature'])) {
+                return self::$effective;
+            }
+            $body = base64_decode($envelope['payload'], true);
+            $sig = base64_decode($envelope['signature'], true);
+            $pem = base64_decode(self::CAMPAIGN_PUBLIC_KEY_B64, true);
+            if ($body === false || $sig === false || $pem === false ||
+                openssl_verify($body, $sig, $pem, OPENSSL_ALGO_SHA256) !== 1) {
+                return self::$effective;
+            }
+            $data = json_decode($body, true, 32, JSON_THROW_ON_ERROR);
+            if (!is_array($data) || !self::keysAre($data, ['schema','scope','grants','finished']) ||
+                $data['schema'] !== self::CAMPAIGN_SCHEMA || $data['scope'] !== self::CAMPAIGN_SCOPE ||
+                !is_bool($data['finished']) || !is_array($data['grants']) ||
+                count($data['grants']) > count(self::STREAMS) ||
+                ($data['finished'] && count($data['grants']) !== count(self::STREAMS))) {
+                return self::$effective;
+            }
+            $remaining = self::STREAMS;
+            foreach ($data['grants'] as $slug => $grant) {
+                if (!is_string($slug) || !isset(self::STREAMS[$slug]) || !is_array($grant) ||
+                    !self::keysAre($grant, ['video_id','packet_sha256','export_sha256','proof_release']) ||
+                    $grant['video_id'] !== self::STREAMS[$slug] ||
+                    !is_string($grant['packet_sha256']) || preg_match('/^[a-f0-9]{64}$/D', $grant['packet_sha256']) !== 1 ||
+                    !is_string($grant['export_sha256']) || preg_match('/^[a-f0-9]{64}$/D', $grant['export_sha256']) !== 1 ||
+                    !is_string($grant['proof_release']) || preg_match('/^20\d{6}-\d{6}-auto-\d+$/D', $grant['proof_release']) !== 1) {
+                    return self::$effective;
+                }
+                if (!$data['finished']) {
+                    $file = $root . '/streams/' . $slug . '.json';
+                    if (!is_file($file) || is_link($file) || hash_file('sha256', $file) !== $grant['export_sha256']) {
+                        return self::$effective;
+                    }
+                    $article = json_decode(file_get_contents($file), true, 32, JSON_THROW_ON_ERROR);
+                    if (($article['videoId'] ?? null) !== $grant['video_id'] ||
+                        ($article['slug'] ?? null) !== $slug || ($article['publicationStatus'] ?? null) !== 'published') {
+                        return self::$effective;
+                    }
+                }
+                unset($remaining[$slug]);
+            }
+            self::$effective = $remaining;
+        } catch (\Throwable $e) {
+            // No exception can turn a held article into a public article.
+        }
+        return self::$effective;
+    }
+
     public static function has(string $slug): bool
     {
-        return isset(self::STREAMS[strtolower($slug)]);
+        return isset(self::effectiveHolds()[strtolower($slug)]);
     }
 
     public static function holdsPath(string $path): bool
@@ -505,8 +609,7 @@ final class PublicationHold
     /** @param array<string,mixed> $card */
     public static function holdsCard(array $card): bool
     {
-        static $ids = null;
-        $ids ??= array_fill_keys(array_values(self::STREAMS), true);
+        $ids = self::$effectiveIds ??= array_fill_keys(array_values(self::effectiveHolds()), true);
         return (is_string($card['slug'] ?? null) && self::has($card['slug']))
             || (is_string($card['videoId'] ?? null) && isset($ids[$card['videoId']]))
             || (is_string($card['uid'] ?? null) && str_starts_with($card['uid'], 'str_')
@@ -517,8 +620,7 @@ final class PublicationHold
     /** @return array<string,true> */
     private static function foldedIds(): array
     {
-        static $ids = null;
-        return $ids ??= array_fill_keys(array_map('strtolower', array_values(self::STREAMS)), true);
+        return self::$effectiveFoldedIds ??= array_fill_keys(array_map('strtolower', array_values(self::effectiveHolds())), true);
     }
 
     /** @param array<string,mixed> $document @return array<string,mixed> */

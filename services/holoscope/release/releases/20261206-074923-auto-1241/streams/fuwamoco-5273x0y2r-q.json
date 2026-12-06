@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_5273x0y2r_q",
+  "slug": "fuwamoco-5273x0y2r-q",
+  "videoId": "5273X0y2R_Q",
+  "title": "歌の思い出とフィギュア作りの楽しさ　FUWAMOCO MORNING 第110回",
+  "originalTitle": "【FUWAMOCO MORNING】episode 110 🐾 #FWMCMORNING",
+  "originalUrl": "https://www.youtube.com/watch?v=5273X0y2R_Q",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-07-26T17:56:25.000Z",
+  "durationSeconds": 2718,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "フワワとモココの朝番組第110回では、旅行から帰った二人が歌の配信を振り返り、フィギュア制作の楽しさや、配信予定について語った。",
+  "summaryOneLine": "歌のアーカイブを通じて思い出を残すこと、フィギュアを作る創意工夫、配信の話題を届ける朝番組。",
+  "keyPoints": [
+    "歌の配信を繰り返し見てほしいと呼びかける。",
+    "少数生産のフィギュアキットを自分で組み立てて塗装する楽しさを語る。",
+    "Twitterスペースやゲーム配信の話題にも触れる。"
+  ],
+  "articleBodyHtml": "<p>フワワとモココの朝番組第110回では、旅行から帰った二人が歌の配信を振り返り、フィギュア制作の楽しさや、配信予定について語った。</p>\n<h2>歌の思い出を残す</h2>\n<p>10分台には、旅行から帰ったことや歌の企画について振り返る。アニメやゲームの曲を歌ったことに触れ、思い出を残して繰り返し見てほしいと呼びかけた。配信の記録が視聴者との思い出になるという話題だ。</p>\n<h2>フィギュア制作を楽しむ</h2>\n<p>15分台には、創作イベントでどのようなフィギュアが作られているのかを見るのが好きだと語る。少数しか作られないキットを組み立て、自分で塗装することにも触れ、パーツを合わせる工夫やエアブラシの話を交えている。完成品だけでなく、制作する過程にも関心を寄せていた。</p>\n<h2>配信を通じてまた会う</h2>\n<p>20分台には、水曜日に通常の番組の代わりにTwitterスペースを開いたことを振り返り、YouTubeとは異なるサービスで視聴する難しさにも触れた。40分台にはゲーム用のカートリッジを大げさな年数で表現する冗談や、コントローラーと指が無事であってほしいという発言がある。これは当時の雑談・配信予定に関する話であり、現在の予定ではない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=5273X0y2R_Q</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 600,
+      "text": "旅行から帰ったことを振り返る。"
+    },
+    {
+      "timestampSeconds": 622,
+      "text": "アニメやゲームの曲を歌ったことに触れる。"
+    },
+    {
+      "timestampSeconds": 633,
+      "text": "思い出を残し、繰り返し見てほしいと話す。"
+    },
+    {
+      "timestampSeconds": 901,
+      "text": "創作イベントの楽しさを語る。"
+    },
+    {
+      "timestampSeconds": 909,
+      "text": "キットが少数生産されることについて話す。"
+    },
+    {
+      "timestampSeconds": 918,
+      "text": "自分で塗装する楽しさに触れる。"
+    },
+    {
+      "timestampSeconds": 927,
+      "text": "エアブラシについて話す。"
+    },
+    {
+      "timestampSeconds": 1226,
+      "text": "Twitterスペースを開いたことを振り返る。"
+    },
+    {
+      "timestampSeconds": 1234,
+      "text": "YouTubeとは違う視聴方法について話す。"
+    },
+    {
+      "timestampSeconds": 2410,
+      "text": "古いカートリッジについて冗談を交えて語る。"
+    },
+    {
+      "timestampSeconds": 2436,
+      "text": "コントローラーが無事であってほしいと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=5273X0y2R_Q",
+    "streamPublishedAt": "2024-07-26T17:56:25.000Z",
+    "articlePublishedAt": "2026-10-29T02:57:27Z",
+    "articleUpdatedAt": "2026-12-04T08:00:55.831404Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "Claims Analysis",
+      "summaryOneLine": "The analysis includes a variety of claims, ranging from expressing excitement and agreement to discussing specific topics and the quality of items.",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

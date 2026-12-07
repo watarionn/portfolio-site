@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_6txwzjxeoxk",
+  "slug": "fuwamoco-6txwzjxeoxk",
+  "videoId": "6TXwZjXEoxk",
+  "title": "図書館や仲間との会話を楽しむ　モココ視点のENigmatic Recollection最終回",
+  "originalTitle": "【ENIGMATIC RECOLLECTION】fuzzy finale 🐾 #ENreco #hololiveEnglish【MOCOCO POV】",
+  "originalUrl": "https://www.youtube.com/watch?v=6TXwZjXEoxk",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-09-08T04:20:52.000Z",
+  "durationSeconds": 10195,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "モココ・アビスガード視点で『ENigmatic Recollection』のフィナーレを追う配信。役柄に沿った会話を交えながら、図書館や建物、移動について話す。",
+  "summaryOneLine": "図書館や建物をめぐる会話と移動が交じるモココ視点の最終回。",
+  "keyPoints": [
+    "図書館に届く本について期待を語る。",
+    "仲間と役柄に沿った挨拶や会話を交わす。",
+    "建物への道順や馬での移動について話す。"
+  ],
+  "articleBodyHtml": "<p>モココ・アビスガード視点で『ENigmatic Recollection』のフィナーレを追う配信。役柄に沿った会話を交えながら、図書館や建物、移動について話す。</p>\n<h2>図書館と本の話題</h2>\n<p>15分台には図書館のために本を書いている人物について話し、受け取ることへの期待を述べる。30分台にはお金を返してほしいという発言がある。ゲーム内での会話として紹介し、取引の詳しい経緯は断定しない。</p>\n<h2>役柄に沿った会話</h2>\n<p>45分台には姉妹としての挨拶が交わされ、重要な用事があるので移動するという言葉が続く。ロールプレイの会話を通じて登場人物同士のやり取りが楽しめる。</p>\n<h2>建物への移動と準備</h2>\n<p>90分台には建物について話し、白い大きな建物へ向かう道順を確認する。105分台には物資を補充することや、馬が思うように走らないことを話題にする。配信タイトルはフィナーレを示しているが、物語全体の結末は確認した会話だけから断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=6TXwZjXEoxk</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 910,
+      "text": "図書館のための本について話す。"
+    },
+    {
+      "timestampSeconds": 910,
+      "text": "本を受け取ることを楽しみにする。"
+    },
+    {
+      "timestampSeconds": 1823,
+      "text": "お金を返してほしいと話す。"
+    },
+    {
+      "timestampSeconds": 2701,
+      "text": "姉妹として挨拶する。"
+    },
+    {
+      "timestampSeconds": 2703,
+      "text": "挨拶を繰り返す。"
+    },
+    {
+      "timestampSeconds": 2708,
+      "text": "移動しなければならないと話す。"
+    },
+    {
+      "timestampSeconds": 2711,
+      "text": "重要な用事に言及する。"
+    },
+    {
+      "timestampSeconds": 5402,
+      "text": "王宮について話す。"
+    },
+    {
+      "timestampSeconds": 5429,
+      "text": "移動方向について話す。"
+    },
+    {
+      "timestampSeconds": 5431,
+      "text": "白い大きな建物への道順に触れる。"
+    },
+    {
+      "timestampSeconds": 6305,
+      "text": "物資を補充すると話す。"
+    },
+    {
+      "timestampSeconds": 6307,
+      "text": "馬があまり走りたがらないと話す。"
+    },
+    {
+      "timestampSeconds": 6313,
+      "text": "馬が思うように動かないと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=6TXwZjXEoxk",
+    "streamPublishedAt": "2024-09-08T04:20:52.000Z",
+    "articlePublishedAt": "2026-11-13T02:36:45Z",
+    "articleUpdatedAt": "2026-12-07T03:20:18.340941Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "Claims Analysis",
+      "summaryOneLine": "The analysis includes a variety of claims, ranging from expressing excitement and agreement to discussing specific topics and the quality of items.",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

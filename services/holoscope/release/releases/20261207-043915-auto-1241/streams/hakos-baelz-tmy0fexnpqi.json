@@ -1,0 +1,988 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_tmy0fexnpqi",
+  "slug": "hakos-baelz-tmy0fexnpqi",
+  "videoId": "tmy0fexnpQI",
+  "title": "『グルーヴコースター』ホロライブ楽曲パックをプレイ、ミッション解放にも挑戦",
+  "originalTitle": "≪Groove Coaster Wai Wai Party!!!!≫ HOLOLIVE PACK IS HERE!!!",
+  "originalUrl": "https://www.youtube.com/watch?v=tmy0fexnpQI",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-03-25T02:29:59.000Z",
+  "durationSeconds": 4240,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズはタイトー提供の配信で、音楽ゲーム「グルーヴコースター ワイワイパーティー!!!!」のホロライブ楽曲パックをプレイした。全10曲のパックには「Play Dice!」も収録。ホールドノーツや隠しビート、合いの手の仕組みを楽しみながらSランクを目指し、後半はナビゲーターボイスなどの解放条件も確認した。",
+  "summaryOneLine": "ホロライブ楽曲パックを遊び、独特な譜面演出や合いの手機能を紹介。Sランクに挑戦しながら、ナビゲーターボイスのミッション条件も確認した。",
+  "keyPoints": [
+    "タイトー提供の配信で、全10曲のホロライブ楽曲パックを紹介。「Play Dice!」も収録されていると話した。",
+    "ホールドノーツや隠しビート、合いの手を取り入れた演出を楽しみ、プレイではSランクを目指した。",
+    "後半では、楽曲を一度ずつ遊ぶミッションや難易度別のSランク条件など、ナビゲーターボイスの解放方法を確認した。"
+  ],
+  "articleBodyHtml": "<h2>ホロライブ楽曲パックを紹介</h2>\n<p>ハコス・ベールズはタイトー提供の配信で「グルーヴコースター ワイワイパーティー!!!!」をプレイ。新しいホロライブパックには10曲が収録され、「Play Dice!」も入っていると紹介した。ドット絵のアバターやナビゲーターが登場する画面を見ながら、収録曲を確かめていく。</p>\n<h2>チュートリアルで譜面の仕組みを確認</h2>\n<p>チュートリアルでは、ホールドノーツの判定が終わるまでボタンを押し続ければよく、特定の瞬間に離す必要はないと気づいた。ゲージが70％以上で条件を満たす仕組みも確認。画面上のアニメーションがコースに沿って動く演出に驚き、隠されたビートを探す遊び方にも触れた。</p>\n<h2>合いの手と楽曲プレイに挑戦</h2>\n<p>曲のバックコーラスやビートをゲーム内の合いの手として楽しめる点を紹介し、実際のプレイへ。気に入った曲ではSランクを目標にした。配信音声にはOBS経由のわずかな遅延があると気づき、設定画面からタイミングの再調整も試した。曲を楽しみながら、遅延が気になる場面では設定からタイミングの調整も試した。</p>\n<h2>ミッションとナビゲーターの解放条件</h2>\n<p>後半はミッション一覧を確認。まずパック内の全曲を一度ずつ遊ぶとメインのミッションが開き、その後は図のようにつながった課題を進めていく。ナビゲーターボイスには、イージーでSランクを20回取る、複数回Sランクを達成する、ハードで一定数のステージをSランクにする、といった条件が表示されていた。ベールズはコインを使って達成した項目もあると話し、「Pay to win」と冗談を交えた。</p>\n<h2>初心者にも呼びかけて配信を締める</h2>\n<p>ベールズは、リズムゲームが得意でなくても遊んで大丈夫だと視聴者に呼びかけた。最後にタイトーへ感謝を伝え、次回の配信で会おうと挨拶した。</p>\n<h2>英語学習ポイント</h2>\n<ul><li><strong>Wish me luck</strong>：幸運を祈ってね。何かに挑戦する前に、相手へ応援を頼むカジュアルな表現。</li></ul>\n<h2>記事情報</h2>\n<ul><li>配信者：ハコス・ベールズ（Hakos Baelz）</li><li>配信タイトル：≪Groove Coaster Wai Wai Party!!!!≫ HOLOLIVE PACK IS HERE!!!</li><li>配信URL：https://www.youtube.com/watch?v=tmy0fexnpQI</li></ul>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 223,
+      "text": "英語原文：「everybody it's me hello hello we're starting off demo play」｜日本語訳：みんな、こんにちは。配信を始めるよ。まずはデモプレイから。｜解説：ハコス・ベールズが挨拶し、デモプレイを始めると話している。"
+    },
+    {
+      "timestampSeconds": 240,
+      "text": "英語原文：「hi everybody oh it's too loud huh let me bring it down a little bit how's everyone doing welcome to」｜日本語訳：みんな、こんにちは。音が大きすぎる？少し下げるね。みんな元気？ようこそ。｜解説：音量を調整しながら視聴者に挨拶している。"
+    },
+    {
+      "timestampSeconds": 246,
+      "text": "英語原文：「group play party featuring the new hololive pack um i will be your oh my god okay just testing the」｜日本語訳：ホロライブパックが登場した「グルーヴコースター ワイワイパーティー!!!!」を遊ぶよ。えっと、私が……あっ、いま動作確認中。｜解説：新しいホロライブパックを紹介する途中で、画面や操作を確認している。"
+    },
+    {
+      "timestampSeconds": 291,
+      "text": "英語原文：「descriptions on the screen as you configure each option we need to double check who this is could」｜日本語訳：画面に表示される説明を見ながら、各項目を設定してね。これは誰なのか、もう一度確認しないと……。｜解説：設定画面の案内と話者の確認についての断片。文末は途切れている。"
+    },
+    {
+      "timestampSeconds": 308,
+      "text": "英語原文：「you hear it clearly is it just me or did it not change debut bay is back i wanna die anyway」｜日本語訳：ちゃんと聞こえる？変わってないように感じるのは私だけ？……「デビューベイ」が戻ってきた。もう嫌だ。｜解説：音の聞こえ方やゲーム内表示について話しているが、認識が崩れた箇所は断定しない。"
+    },
+    {
+      "timestampSeconds": 346,
+      "text": "英語原文：「welcome today we're gonna be playing uh groove coaster because i am very honored to be featured」｜日本語訳：今日は「グルーヴコースター」を遊ぶよ。新しいホロライブの楽曲パックに参加できて、とても光栄です。｜解説：新しい楽曲パックへの参加を喜んでいる。"
+    },
+    {
+      "timestampSeconds": 351,
+      "text": "英語原文：「in the new hololive um song pack it is a new pack with 10 new songs and play dice is featured thank」｜日本語訳：新パックには10曲が入っていて、「Play Dice!」も収録されているよ。ありがとう。それから、配信をスポンサーしてくれたタイトーにも感謝します。｜解説：収録曲数と楽曲名、スポンサーへの謝意を述べている。"
+    },
+    {
+      "timestampSeconds": 360,
+      "text": "英語原文：「you so much also big shout out to tida thank you so much for sponsoring the stream um so」｜日本語訳：新しいホロライブパックの曲を見てみよう。｜解説：収録曲を確認しようと促している。"
+    },
+    {
+      "timestampSeconds": 368,
+      "text": "英語原文：「in the new holo pack let's go have a look at the songs」｜日本語訳：たぶん私は……｜解説：文が途中で切れており、続きは不明。"
+    },
+    {
+      "timestampSeconds": 375,
+      "text": "英語原文：「i may be」｜日本語訳：たぶん私は……｜解説：文が途中で切れており、続きは不明。"
+    },
+    {
+      "timestampSeconds": 448,
+      "text": "英語原文：「um so you have the the little pixel models as well this is this device here it has a navigation and my pixel as well」｜日本語訳：小さなドット絵のモデルもあるんだね。この端末にはナビゲーターと私のドット絵も表示される。｜解説：ゲーム内のドット絵キャラクターとナビゲーターに触れている。"
+    },
+    {
+      "timestampSeconds": 453,
+      "text": "英語原文：「2x2 juice to buy」｜日本語訳：「2×2の飲料を買う」？意味は不明。｜解説：文字起こしが不鮮明で、ゲーム機能や意味を特定できない。"
+    },
+    {
+      "timestampSeconds": 454,
+      "text": "英語原文：「and have the navigation and my pixel as well」｜日本語訳：ナビゲーターと私のドット絵もある。｜解説：同じ説明が続いている。"
+    },
+    {
+      "timestampSeconds": 455,
+      "text": "英語原文：「and have the navigation and my pixel as well」｜日本語訳：ナビゲーターと私のドット絵もある。｜解説：直前と同じ内容の繰り返し。"
+    },
+    {
+      "timestampSeconds": 457,
+      "text": "英語原文：「and have the navigation and my pixel as well」｜日本語訳：すごく楽しいね。今日はソロプレイをしてみたいな。｜解説：一人で遊ぶ曲を試したいと話している。"
+    },
+    {
+      "timestampSeconds": 457,
+      "text": "英語原文：「yeah it's really fun but today I would like to play some of the solo plays I」｜日本語訳：ハード譜面はまだ試していないんだ。この曲や、私の曲も……配信でやりたかったんだけどね。今日はそんな予定。｜解説：譜面や曲名の一部が不明瞭なため、具体的な曲名を補っていない。"
+    },
+    {
+      "timestampSeconds": 464,
+      "text": "英語原文：「really I haven't tried hard level or this is song or my song here cuz I」｜日本語訳：オンラインマルチプレイもできるから、あとで試してみよう。｜解説：オンライン対戦機能を試す予定を話している。"
+    },
+    {
+      "timestampSeconds": 472,
+      "text": "英語原文：「wanted to do it on stream but that's the plan today also there is a option for」｜日本語訳：配信でやりたかったんだけど、それが今日の予定。｜解説：曲や難易度についての話の続き。"
+    },
+    {
+      "timestampSeconds": 477,
+      "text": "英語原文：「online multiplayer if you guys have the game we're gonna try out the online」｜日本語訳：オンラインマルチプレイもあるよ。ゲームを持っているみんなと、あとで試してみよう。｜解説：オンライン対戦機能を試す予定を話している。"
+    },
+    {
+      "timestampSeconds": 481,
+      "text": "英語原文：「multiplayer option in a second as well you guys want to get your group coaster」｜日本語訳：オンラインマルチプレイを試すから、ゲームを持っている人は準備してね。｜解説：視聴者に参加の準備を促している。"
+    },
+    {
+      "timestampSeconds": 486,
+      "text": "英語原文：「ready we can play together it's really fun guys I have a I honestly think they」｜日本語訳：一緒に遊ぼう。すごく楽しいよ。どの曲もホロライブパックにぴったりだと思う。｜解説：視聴者とのプレイと収録曲への期待を話している。"
+    },
+    {
+      "timestampSeconds": 495,
+      "text": "英語原文：「chose amazing songs to be part of this hololive pack all of these songs are so」｜日本語訳：このホロライブパックに入った曲は、どれも本当に……｜解説：直前の発話と重なる。"
+    },
+    {
+      "timestampSeconds": 495,
+      "text": "英語原文：「chose amazing songs to be part of this hololive pack all of these songs are so」｜日本語訳：ホロライブパックの曲は、どれも本当にいい選曲だと思う。｜解説：直前と同じ発話の重複部分。"
+    },
+    {
+      "timestampSeconds": 593,
+      "text": "英語原文：「tutorial play through the tutorial so for those who are hashtag sponsored by」｜日本語訳：ところで……ごめん、待って。これ、すごくない？｜解説：画面を見て驚いているが、前半は文字起こしが不明瞭。"
+    },
+    {
+      "timestampSeconds": 599,
+      "text": "英語原文：「the way vv comma sorry but wait what is is this look is this really cool so that's」｜日本語訳：ごめん、ちょっと興奮しすぎちゃった。｜解説：興奮したことを謝っている。"
+    },
+    {
+      "timestampSeconds": 599,
+      "text": "英語原文：「I got too excited, I'm sorry」｜日本語訳：じゃあ、まずチュートリアルをやろう。｜解説：チュートリアルに移ろうとしている。"
+    },
+    {
+      "timestampSeconds": 601,
+      "text": "英語原文：「Okay, so let's get to the tutorial real quick」｜日本語訳：実は、まだ……｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 604,
+      "text": "英語原文：「I actually haven't done the」｜日本語訳：基本のチュートリアルはやったよ。｜解説：基本操作は経験済みだと話す。"
+    },
+    {
+      "timestampSeconds": 605,
+      "text": "英語原文：「I've done the basic tutorial」｜日本語訳：でも、ほかのチュートリアルはまだ。｜解説：未プレイのチュートリアルについて説明している。"
+    },
+    {
+      "timestampSeconds": 606,
+      "text": "英語原文：「But I haven't done the other」｜日本語訳：必殺技のチュートリアルはまだやってない。｜解説：特別な操作の説明を試したいと話している。"
+    },
+    {
+      "timestampSeconds": 608,
+      "text": "英語原文：「The special moves tutorial」｜日本語訳：必殺技のチュートリアルだね。｜解説：チュートリアルの種類を挙げている。"
+    },
+    {
+      "timestampSeconds": 755,
+      "text": "英語原文：「I also like that we can't」｜日本語訳：ホールド操作があるのもいいね。｜解説：譜面のホールドノーツに話題を移している。"
+    },
+    {
+      "timestampSeconds": 764,
+      "text": "英語原文：「We don't have to really」｜日本語訳：ずっと押し続けなくてもいいんだ。｜解説：ホールド操作の仕組みを説明している。"
+    },
+    {
+      "timestampSeconds": 765,
+      "text": "英語原文：「You know sometimes in rhythm games」｜日本語訳：リズムゲームって、ときどき……｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 767,
+      "text": "英語原文：「Where like」｜日本語訳：こういうことがあるけど、｜解説：前の発話の続きを示す。"
+    },
+    {
+      "timestampSeconds": 768,
+      "text": "英語原文：「There's a hold」｜日本語訳：ホールドノーツがあって、｜解説：操作方法を説明し始めている。"
+    },
+    {
+      "timestampSeconds": 769,
+      "text": "英語原文：「I like that it automatically finishes」｜日本語訳：ホールドは自動で最後まで判定してくれるんだ。｜解説：ホールドノーツの操作感を説明している。"
+    },
+    {
+      "timestampSeconds": 772,
+      "text": "英語原文：「The hold」｜日本語訳：ホールドは、｜解説：文が続く前の断片。"
+    },
+    {
+      "timestampSeconds": 772,
+      "text": "英語原文：「You don't have to let go」｜日本語訳：ボタンを離さなくていい。｜解説：ホールド中の操作方法を説明している。"
+    },
+    {
+      "timestampSeconds": 773,
+      "text": "英語原文：「At the perfect time」｜日本語訳：ちょうどいいタイミングで離す必要もない。｜解説：操作のタイミングについて述べている。"
+    },
+    {
+      "timestampSeconds": 774,
+      "text": "英語原文：「If your gauge is at」｜日本語訳：ゲージが、｜解説：条件説明の前半。"
+    },
+    {
+      "timestampSeconds": 776,
+      "text": "英語原文：「70% or higher」｜日本語訳：70％以上なら。｜解説：条件説明の後半。"
+    },
+    {
+      "timestampSeconds": 777,
+      "text": "英語原文：「Oh, 70% or higher」｜日本語訳：あ、70％以上でいいんだ。｜解説：必要なゲージ量を確認している。"
+    },
+    {
+      "timestampSeconds": 785,
+      "text": "英語原文：「Hai, hai, hai, hai」｜日本語訳：はい、はい、はい、はい。｜解説：操作に合わせた相づち。"
+    },
+    {
+      "timestampSeconds": 787,
+      "text": "英語原文：「I've never seen a rhythm game」｜日本語訳：こんな動きをするリズムゲームは初めて見た。｜解説：ゲームの演出に驚いている。"
+    },
+    {
+      "timestampSeconds": 791,
+      "text": "英語原文：「That moves like this」｜日本語訳：こんな動き方をするんだね。｜解説：画面上の演出を評価している。"
+    },
+    {
+      "timestampSeconds": 795,
+      "text": "英語原文：「So like there's an animation」｜日本語訳：アニメーションがあって、｜解説：画面上の演出を説明している。"
+    },
+    {
+      "timestampSeconds": 797,
+      "text": "英語原文：「I've never seen it」｜日本語訳：こんなの見たことない。｜解説：独特な演出だと話している。"
+    },
+    {
+      "timestampSeconds": 799,
+      "text": "英語原文：「Like it follows a path」｜日本語訳：道筋に沿って動くんだね。｜解説：アニメーションの動きを説明している。"
+    },
+    {
+      "timestampSeconds": 800,
+      "text": "英語原文：「I've never seen a game」｜日本語訳：こういうゲームは初めて見た。｜解説：ゲームの独自性について述べる。"
+    },
+    {
+      "timestampSeconds": 801,
+      "text": "英語原文：「That does this before」｜日本語訳：こんな動きをするゲームは見たことないよ。｜解説：直前の感想を言い換えている。"
+    },
+    {
+      "timestampSeconds": 805,
+      "text": "英語原文：「I don't know」｜日本語訳：分からないけど、｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 806,
+      "text": "英語原文：「I think it adds to the fun factor」｜日本語訳：楽しさが増す仕掛けだと思う。｜解説：演出がゲームの楽しさにつながると述べている。"
+    },
+    {
+      "timestampSeconds": 808,
+      "text": "英語原文：「Um」｜日本語訳：えっと……｜解説：言いよどみ。"
+    },
+    {
+      "timestampSeconds": 810,
+      "text": "英語原文：「Travesty」｜日本語訳：「トラベスティ」……｜解説：曲名または発話の聞き取りが不確かなので、音をカタカナで残す。"
+    },
+    {
+      "timestampSeconds": 902,
+      "text": "英語原文：「Because sometimes if you stop accidentally」｜日本語訳：たまに、うっかり途中で止めてしまうと、｜解説：操作の失敗について説明し始めている。"
+    },
+    {
+      "timestampSeconds": 904,
+      "text": "英語原文：「Um」｜日本語訳：えっと……｜解説：言いよどみ。"
+    },
+    {
+      "timestampSeconds": 905,
+      "text": "英語原文：「The wiggle」｜日本語訳：あの揺れる部分。｜解説：譜面上の動きを指しているが、用語は特定できない。"
+    },
+    {
+      "timestampSeconds": 906,
+      "text": "英語原文：「If you don't time it right」｜日本語訳：タイミングを外すと、｜解説：操作のタイミングについて続けている。"
+    },
+    {
+      "timestampSeconds": 907,
+      "text": "英語原文：「It misses the whole thing」｜日本語訳：その部分を丸ごと逃しちゃう。｜解説：タイミングを外した場合の結果を説明している。"
+    },
+    {
+      "timestampSeconds": 909,
+      "text": "英語原文：「Can you rotate?」｜日本語訳：回転できるの？｜解説：ゲーム内操作を尋ねている。"
+    },
+    {
+      "timestampSeconds": 920,
+      "text": "英語原文：「I think you can」｜日本語訳：できると思う。｜解説：操作方法について答えている。"
+    },
+    {
+      "timestampSeconds": 921,
+      "text": "英語原文：「I'm rotating right now」｜日本語訳：いま回転してるよ。｜解説：実際に操作を試している。"
+    },
+    {
+      "timestampSeconds": 1047,
+      "text": "英語原文：「Excuse me」｜日本語訳：失礼。｜解説：ゲーム操作中に短く謝っている。"
+    },
+    {
+      "timestampSeconds": 1048,
+      "text": "英語原文：「Excuse me」｜日本語訳：失礼。｜解説：直前と同じ言葉を繰り返している。"
+    },
+    {
+      "timestampSeconds": 1049,
+      "text": "英語原文：「Excuse me」｜日本語訳：失礼、失礼。｜解説：同じ言葉を重ねている。"
+    },
+    {
+      "timestampSeconds": 1052,
+      "text": "英語原文：「in yourself. Like, hidden」｜日本語訳：自分で探してみて。隠れた……｜解説：隠し要素の説明を始めている。"
+    },
+    {
+      "timestampSeconds": 1054,
+      "text": "英語原文：「beats.」｜日本語訳：ビートがあるんだ。｜解説：隠された音やリズムについて話している。"
+    },
+    {
+      "timestampSeconds": 1059,
+      "text": "英語原文：「you can challenge yourself to see」｜日本語訳：見つけられるか、自分に挑戦してみて。｜解説：隠しビートを探す遊び方を勧めている。"
+    },
+    {
+      "timestampSeconds": 1060,
+      "text": "英語原文：「if you can find them.」｜日本語訳：見つけられるか試してみてね。｜解説：前の発話を続けている。"
+    },
+    {
+      "timestampSeconds": 1061,
+      "text": "英語原文：「I love the ad-libs. It's so much fun.」｜日本語訳：合いの手が大好き。すごく楽しいよ。｜解説：曲中の合いの手を楽しんでいる。"
+    },
+    {
+      "timestampSeconds": 1067,
+      "text": "英語原文：「Are you also trying to ad-lib the」｜日本語訳：あなたも合いの手を入れようとしてる？｜解説：視聴者に話しかけているが、後半は崩れている。"
+    },
+    {
+      "timestampSeconds": 1068,
+      "text": "英語原文：「Mrs. Shut up. Yeah.」｜日本語訳：「黙って」って？うん。｜解説：音声認識が崩れており、前後の細部は断定しない。"
+    },
+    {
+      "timestampSeconds": 1072,
+      "text": "英語原文：「I've never seen a game that uses ad-libs as well,」｜日本語訳：合いの手も取り入れるゲームは初めて見た。｜解説：ゲームの仕組みへの感想。"
+    },
+    {
+      "timestampSeconds": 1074,
+      "text": "英語原文：「which I think is pretty cool.」｜日本語訳：そこがいいと思う。｜解説：合いの手機能を評価している。"
+    },
+    {
+      "timestampSeconds": 1076,
+      "text": "英語原文：「Yeah. So if you know」｜日本語訳：そうだね。たとえば、｜解説：例を挙げようとしている。"
+    },
+    {
+      "timestampSeconds": 1078,
+      "text": "英語原文：「a song that has, like, you know, backing vocals」｜日本語訳：バックコーラスが入っている曲や、｜解説：合いの手の例を挙げている。"
+    },
+    {
+      "timestampSeconds": 1080,
+      "text": "英語原文：「or something, like a backing beat,」｜日本語訳：後ろで鳴るビートがある曲なら、｜解説：音楽の要素を説明している。"
+    },
+    {
+      "timestampSeconds": 1082,
+      "text": "英語原文：「and then you add it, um,」｜日本語訳：それを譜面に加えると、｜解説：ゲーム内での仕組みを説明し始めている。"
+    },
+    {
+      "timestampSeconds": 1085,
+      "text": "英語原文：「into the beats,」｜日本語訳：ビートの中に取り込まれて、｜解説：説明の続き。"
+    },
+    {
+      "timestampSeconds": 1086,
+      "text": "英語原文：「into the song as you play,」｜日本語訳：曲をプレイするときに、｜解説：操作中の状況を示す。"
+    },
+    {
+      "timestampSeconds": 1088,
+      "text": "英語原文：「it becomes an ad-lib.」｜日本語訳：それが合いの手になるんだ。｜解説：ゲームの合いの手機能を説明している。"
+    },
+    {
+      "timestampSeconds": 1091,
+      "text": "英語原文：「Alright!」｜日本語訳：よし！｜解説：次へ進む合図。"
+    },
+    {
+      "timestampSeconds": 1092,
+      "text": "英語原文：「Now we can get into」｜日本語訳：じゃあ、｜解説：次のプレイへ移ろうとしている。"
+    },
+    {
+      "timestampSeconds": 1093,
+      "text": "英語原文：「the real deal. The song.」｜日本語訳：いよいよ本番の曲に入ろう。｜解説：チュートリアルを終えて曲を始める。"
+    },
+    {
+      "timestampSeconds": 1097,
+      "text": "英語原文：「I need a」｜日本語訳：私は……｜解説：言葉が途切れており、続きは不明。"
+    },
+    {
+      "timestampSeconds": 1305,
+      "text": "英語原文：「This is one of the most fun songs I think I've ever played」｜日本語訳：今まで遊んだリズムゲームの中でも、特に楽しい曲のひとつ。｜解説：プレイした曲への感想。"
+    },
+    {
+      "timestampSeconds": 1309,
+      "text": "英語原文：「in, like, a rhythm game.」｜日本語訳：リズムゲームの中でもね。｜解説：前の発話を補足している。"
+    },
+    {
+      "timestampSeconds": 1314,
+      "text": "英語原文：「I'm trying to get an S.」｜日本語訳：Sランクを取りたい。｜解説：高い評価ランクを目指している。"
+    },
+    {
+      "timestampSeconds": 1317,
+      "text": "英語原文：「It is because I can only get A.」｜日本語訳：今はAランクまでしか取れてないから。｜解説：現在の成績について話している。"
+    },
+    {
+      "timestampSeconds": 1320,
+      "text": "英語原文：「I'm trying to get an S rank.」｜日本語訳：Sランクを目指してるんだ。｜解説：目標を言い直している。"
+    },
+    {
+      "timestampSeconds": 1321,
+      "text": "英語原文：「But, yeah.」｜日本語訳：でもね。｜解説：文を続けようとしている。"
+    },
+    {
+      "timestampSeconds": 1323,
+      "text": "英語原文：「Wish me luck.」｜日本語訳：応援してね。｜解説：視聴者に応援を頼んでいる。"
+    },
+    {
+      "timestampSeconds": 1324,
+      "text": "英語原文：「I love this song.」｜日本語訳：この曲、大好き。｜解説：曲への好意を伝えている。"
+    },
+    {
+      "timestampSeconds": 1627,
+      "text": "英語原文：「It's the audio lag.」｜日本語訳：音声の遅延だね。｜解説：音声のずれに気づいている。"
+    },
+    {
+      "timestampSeconds": 1628,
+      "text": "英語原文：「There is a slight bit of lag because I'm listening to it through OBS.」｜日本語訳：OBS越しに聞いているから、少し遅延がある。｜解説：音を配信ソフト経由で聞いていると説明している。"
+    },
+    {
+      "timestampSeconds": 1635,
+      "text": "英語原文：「Let's go.」｜日本語訳：よし、いこう。｜解説：次のプレイへ進む。"
+    },
+    {
+      "timestampSeconds": 1643,
+      "text": "英語原文：「It's such a banger.」｜日本語訳：すごくいい曲だね。｜解説：曲を高く評価している。"
+    },
+    {
+      "timestampSeconds": 1646,
+      "text": "英語原文：「Should you recalibrate?」｜日本語訳：再調整したほうがいいかな？｜解説：音のタイミングを調整するか尋ねている。"
+    },
+    {
+      "timestampSeconds": 1647,
+      "text": "英語原文：「good. Let's recalibrate. How do I recalibrate? Uh, V-help. That's not what I want. Um, settings.」｜日本語訳：いいね、再調整しよう。どうやるんだっけ？「ヘルプ」じゃないな。設定を開こう。｜解説：設定画面を探しながら調整方法を確認している。"
+    },
+    {
+      "timestampSeconds": 1665,
+      "text": "英語原文：「Take a look at the descriptions on the screen as you configure each option.」｜日本語訳：設定項目を変えるときは、画面の説明をよく見てね。｜解説：設定方法についての案内を読み上げている。"
+    },
+    {
+      "timestampSeconds": 1670,
+      "text": "英語原文：「Configure each option.」｜日本語訳：項目ごとに設定するんだね。｜解説：画面の説明を確認している。"
+    },
+    {
+      "timestampSeconds": 1789,
+      "text": "英語原文：「Oh, that's actually very, very, very smart.」｜日本語訳：ああ、すごくよくできてる。｜解説：機能の工夫に感心している。"
+    },
+    {
+      "timestampSeconds": 1792,
+      "text": "英語原文：「Is this you? No, this is not me.」｜日本語訳：これがあなた？ううん、私じゃないよ。｜解説：画面上の表示を確認している。"
+    },
+    {
+      "timestampSeconds": 1794,
+      "text": "英語原文：「Okay.」｜日本語訳：オーケー。｜解説：短い返事。"
+    },
+    {
+      "timestampSeconds": 1803,
+      "text": "英語原文：「Adjustments!」｜日本語訳：調整だね！｜解説：設定項目を選んでいる。"
+    },
+    {
+      "timestampSeconds": 1805,
+      "text": "英語原文：「Start a test play. No.」｜日本語訳：テストプレイを始める？いや。｜解説：画面の選択肢を読み、判断している。"
+    },
+    {
+      "timestampSeconds": 1807,
+      "text": "英語原文：「We got it!」｜日本語訳：できた！｜解説：調整が済んだことを示している。"
+    },
+    {
+      "timestampSeconds": 1810,
+      "text": "英語原文：「This is what I was...」｜日本語訳：これが私の言いたかった……｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 1812,
+      "text": "英語原文：「Don't worry, I got it now.」｜日本語訳：大丈夫、もう分かったよ。｜解説：操作方法を理解したと伝えている。"
+    },
+    {
+      "timestampSeconds": 2225,
+      "text": "英語原文：「Retry.」｜日本語訳：もう一度やろう。｜解説：再挑戦を選んでいる。"
+    },
+    {
+      "timestampSeconds": 2226,
+      "text": "英語原文：「What is...」｜日本語訳：これは……｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 2227,
+      "text": "英語原文：「Can someone rage quit in a sponsored stream?」｜日本語訳：スポンサー配信で、途中でやめてもいいのかな？｜解説：配信がスポンサー付きであることを冗談めかして話す。"
+    },
+    {
+      "timestampSeconds": 2239,
+      "text": "英語原文：「This is a sponsored stream.」｜日本語訳：これはスポンサー配信だからね。｜解説：配信形態を念押ししている。"
+    },
+    {
+      "timestampSeconds": 2267,
+      "text": "英語原文：「My head!」｜日本語訳：頭が……！｜解説：プレイ中の反応。文が途切れている。"
+    },
+    {
+      "timestampSeconds": 2293,
+      "text": "英語原文：「My head.」｜日本語訳：頭が……｜解説：同じ反応を繰り返している。"
+    },
+    {
+      "timestampSeconds": 2381,
+      "text": "英語原文：「My head.」｜日本語訳：頭が痛いよ。｜解説：短いリアクション。"
+    },
+    {
+      "timestampSeconds": 2381,
+      "text": "英語原文：「Don't let it bother you.」｜日本語訳：気にしないで。｜解説：相手をなだめる言葉。"
+    },
+    {
+      "timestampSeconds": 2860,
+      "text": "英語原文：「gonna be good uh focus you guys are bullies i hate you i think i'm getting pitied by davey bay」｜日本語訳：きっとうまくいくよ。みんな、集中して。意地悪だなあ、もう。ダメイに手加減されてる気がする。｜解説：発話が大きく崩れているため、読み取れる範囲だけを訳した。"
+    },
+    {
+      "timestampSeconds": 3004,
+      "text": "英語原文：「did you hear the oh no let's try that again shall we please stand by」｜日本語訳：聞こえた？あっ、もう一度やろう。少々お待ちください。｜解説：プレイをやり直そうとしている。"
+    },
+    {
+      "timestampSeconds": 3034,
+      "text": "英語原文：「this is crazy to hear my my my voice in a game crazy and you possibly what shall we do this time」｜日本語訳：ゲームの中で自分の声が聞こえるなんて、すごく不思議。さて、次は何をしよう？｜解説：文の一部が崩れているため、意味の取れる箇所に限って訳した。"
+    },
+    {
+      "timestampSeconds": 3063,
+      "text": "英語原文：「which one shall we do switch a thousand years」｜日本語訳：どの曲にする？「A Thousand Years」に切り替えようか。｜解説：曲を選んでいる。"
+    },
+    {
+      "timestampSeconds": 3073,
+      "text": "英語原文：「oh do you heart okay are you guys having wait do you want to go easy on me」｜日本語訳：みんな大丈夫？私に手加減してほしい？｜解説：視聴者に問いかけているが、冒頭に不明瞭な語がある。"
+    },
+    {
+      "timestampSeconds": 3077,
+      "text": "英語原文：「let's do it okay okay okay okay okay okay i got to confirm okay okay okay okay」｜日本語訳：やろう。オーケー、オーケー……決定するよ。｜解説：選曲・開始操作を確認している。"
+    },
+    {
+      "timestampSeconds": 3097,
+      "text": "英語原文：「pity points i think i'm getting pity point pity pointed by you guys pity achieved」｜日本語訳：救済ポイントかな。みんなに手加減されて、ポイントをもらってる気がする。救済達成？｜解説：「pity points」を冗談めかして口にしている。"
+    },
+    {
+      "timestampSeconds": 3110,
+      "text": "英語原文：「here we go is that how you like um sabotage i hate you i hate you yes」｜日本語訳：いくよ。こういう妨害が好きなの？もう、嫌い！……そうそう。｜解説：チャットの反応に冗談めかして返している。"
+    },
+    {
+      "timestampSeconds": 3487,
+      "text": "英語原文：「But we don't get a chance」｜日本語訳：でも、チャンスはないんだ。｜解説：文脈が途切れており、何の機会かは特定できない。"
+    },
+    {
+      "timestampSeconds": 3488,
+      "text": "英語原文：「Yeah, now the flow's on me」｜日本語訳：そう、今度は私に流れが来た。｜解説：プレイの流れについて話している。"
+    },
+    {
+      "timestampSeconds": 3490,
+      "text": "歌唱内容の要約：曲中では、困難に負けない強さを表す言葉が歌われる｜解説：プレイ中に流れる歌詞は転載せず、内容だけを要約した。"
+    },
+    {
+      "timestampSeconds": 3492,
+      "text": "歌唱内容の要約：困難に負けないという趣旨のフレーズが繰り返される｜解説：同じ歌詞の反復もそのまま引用しない。"
+    },
+    {
+      "timestampSeconds": 3495,
+      "text": "歌唱内容の要約：同じ趣旨のフレーズがもう一度続く｜解説：逐語訳を避け、歌詞の内容を要約した。"
+    },
+    {
+      "timestampSeconds": 3497,
+      "text": "歌唱内容の要約：困難に立ち向かう内容のフレーズが続く｜解説：原文の歌詞は再掲しない。"
+    },
+    {
+      "timestampSeconds": 3499,
+      "text": "歌唱内容の要約：進んでいくことを示す短いフレーズが歌われる｜解説：歌詞の逐語訳ではなく場面の要約。"
+    },
+    {
+      "timestampSeconds": 3500,
+      "text": "歌唱内容の要約：汽車を思わせるリズミカルな掛け声が入る｜解説：音の雰囲気だけを説明し、歌詞として転載しない。"
+    },
+    {
+      "timestampSeconds": 3536,
+      "text": "英語原文：「Great performance」｜日本語訳：いいプレイだったね。｜解説：ゲーム内の評価表示を読んでいる。"
+    },
+    {
+      "timestampSeconds": 3584,
+      "text": "英語原文：「You said a new record」｜日本語訳：新記録って出てたよ。｜解説：記録更新を告げられたと話している。"
+    },
+    {
+      "timestampSeconds": 3977,
+      "text": "英語原文：「It takes a little bit longer」｜日本語訳：解放するには、もう少し時間がかかるんだ。｜解説：ナビゲーターの解放条件について話を始める。"
+    },
+    {
+      "timestampSeconds": 3979,
+      "text": "英語原文：「To unlock, uh, my Navigator voice」｜日本語訳：私のナビゲーターボイスを解放するにはね。｜解説：ゲーム内ボイスの解放について説明している。"
+    },
+    {
+      "timestampSeconds": 3982,
+      "text": "英語原文：「This is one I think is the first one you can unlock」｜日本語訳：たぶん、これが最初に解放できるもの。｜解説：解放項目を画面で確認している。"
+    },
+    {
+      "timestampSeconds": 3985,
+      "text": "英語原文：「Um, so pretty much」｜日本語訳：つまり、｜解説：説明を続けようとしている。"
+    },
+    {
+      "timestampSeconds": 3986,
+      "text": "英語原文：「Um, so pretty much」｜日本語訳：つまりね、｜解説：同じ言葉を言い直している。"
+    },
+    {
+      "timestampSeconds": 3987,
+      "text": "英語原文：「These are little」｜日本語訳：ここにあるのは、｜解説：画面上の項目を指している。"
+    },
+    {
+      "timestampSeconds": 3988,
+      "text": "英語原文：「These are different missions that you can do」｜日本語訳：挑戦できるいろいろなミッション。｜解説：ミッションの種類を説明している。"
+    },
+    {
+      "timestampSeconds": 3990,
+      "text": "英語原文：「To unlock」｜日本語訳：解放するためのものだね。｜解説：ミッションの目的を補足している。"
+    },
+    {
+      "timestampSeconds": 3991,
+      "text": "英語原文：「So first you have to unlock this main one」｜日本語訳：まず、最初のメインミッションを解放する。｜解説：解放手順を説明している。"
+    },
+    {
+      "timestampSeconds": 3992,
+      "text": "英語原文：「Which is」｜日本語訳：それは、｜解説：条件の詳細に続く断片。"
+    },
+    {
+      "timestampSeconds": 3993,
+      "text": "英語原文：「You have to play all the songs in the pack」｜日本語訳：パックの曲を全部、一度ずつプレイすること。｜解説：最初のミッション条件を説明している。"
+    },
+    {
+      "timestampSeconds": 3995,
+      "text": "英語原文：「One time」｜日本語訳：それを1回ずつね。｜解説：条件を言い直している。"
+    },
+    {
+      "timestampSeconds": 3995,
+      "text": "英語原文：「And then following the spider web」｜日本語訳：あとは、蜘蛛の巣みたいな図をたどって、｜解説：画面のミッション構造を説明している。"
+    },
+    {
+      "timestampSeconds": 3998,
+      "text": "英語原文：「You just keep unlocking all of them」｜日本語訳：順番に解放していくんだ。｜解説：ミッションの進行方法を説明している。"
+    },
+    {
+      "timestampSeconds": 3999,
+      "text": "英語原文：「So the first one is」｜日本語訳：最初の項目は、｜解説：次の条件を示そうとしている。"
+    },
+    {
+      "timestampSeconds": 4001,
+      "text": "英語原文：「See, it says」｜日本語訳：ほら、ここに書いてある。｜解説：画面の表示を指している。"
+    },
+    {
+      "timestampSeconds": 4002,
+      "text": "英語原文：「Um, Navigator mission」｜日本語訳：ナビゲーターミッション。｜解説：画面上のミッション名を読み上げている。"
+    },
+    {
+      "timestampSeconds": 4004,
+      "text": "英語原文：「So you unlock that one」｜日本語訳：これを解放するには、｜解説：条件に話を移している。"
+    },
+    {
+      "timestampSeconds": 4006,
+      "text": "英語原文：「My Navigator mission is all the way down here」｜日本語訳：私のナビゲーターミッションは、ずっと下にあるよ。｜解説：画面上の位置について説明している。"
+    },
+    {
+      "timestampSeconds": 4008,
+      "text": "英語原文：「So you gotta」｜日本語訳：だから、｜解説：条件の説明を続ける。"
+    },
+    {
+      "timestampSeconds": 4009,
+      "text": "英語原文：「Um, get 20 easy S ranks」｜日本語訳：イージーでSランクを20回取る。｜解説：ミッション条件を読み上げている。"
+    },
+    {
+      "timestampSeconds": 4013,
+      "text": "英語原文：「Um, 5 S ranks cleared」｜日本語訳：Sランクを5回クリアする。｜解説：別の条件を読み上げている。"
+    },
+    {
+      "timestampSeconds": 4016,
+      "text": "英語原文：「And then you can get」｜日本語訳：それで、解放できる。｜解説：達成後の結果を説明している。"
+    },
+    {
+      "timestampSeconds": 4017,
+      "text": "英語原文：「My Navigator mission」｜日本語訳：私のナビゲーターミッションがね。｜解説：解放対象を言い直している。"
+    },
+    {
+      "timestampSeconds": 4059,
+      "text": "英語原文：「What was I getting?」｜日本語訳：何の条件だったっけ？｜解説：条件を確かめている。"
+    },
+    {
+      "timestampSeconds": 4061,
+      "text": "英語原文：「S rank in hard 20 stages or more」｜日本語訳：ハードで20ステージ以上、Sランクを取ること。｜解説：別の達成条件を読み上げている。"
+    },
+    {
+      "timestampSeconds": 4064,
+      "text": "英語原文：「Obviously I did」｜日本語訳：もちろん、私は達成したよ。｜解説：条件を達成したと話している。"
+    },
+    {
+      "timestampSeconds": 4064,
+      "text": "英語原文：「I used coins to clear this」｜日本語訳：コインを使ってクリアしたんだけどね。｜解説：ゲーム内コインを使ったと説明している。"
+    },
+    {
+      "timestampSeconds": 4066,
+      "text": "英語原文：「Because I」｜日本語訳：だって、｜解説：文が途中で切れている。"
+    },
+    {
+      "timestampSeconds": 4066,
+      "text": "その……（解説：言いよどみ。）"
+    },
+    {
+      "timestampSeconds": 4067,
+      "text": "Sランクをね。（解説：成績について話している。）"
+    },
+    {
+      "timestampSeconds": 4071,
+      "text": "英語原文：「That's hard」｜日本語訳：ハードは難しいよ。｜解説：難易度について感想を述べている。"
+    },
+    {
+      "timestampSeconds": 4071,
+      "text": "英語原文：「Pay to win」｜日本語訳：課金で勝ったみたいなものだね。｜解説：コインを使ったことを「Pay to win」と冗談めかしている。"
+    },
+    {
+      "timestampSeconds": 4073,
+      "text": "英語原文：「Anyway」｜日本語訳：とにかく。｜解説：話を切り替えている。"
+    },
+    {
+      "timestampSeconds": 4078,
+      "text": "英語原文：「But hey」｜日本語訳：でもね。｜解説：話を続けている。"
+    },
+    {
+      "timestampSeconds": 4079,
+      "text": "英語原文：「If you are」｜日本語訳：もし、みんなが、｜解説：視聴者への言葉を始める。"
+    },
+    {
+      "timestampSeconds": 4080,
+      "text": "英語原文：「Uh, amazing」｜日本語訳：すごく上手な、｜解説：文が続く前の断片。"
+    },
+    {
+      "timestampSeconds": 4081,
+      "text": "英語原文：「If you're an amazing」｜日本語訳：すごく上手な、｜解説：同じ言葉を繰り返している。"
+    },
+    {
+      "timestampSeconds": 4082,
+      "text": "英語原文：「Groove」｜日本語訳：「グルーヴコースター」の、｜解説：ゲーム名を挙げている。"
+    },
+    {
+      "timestampSeconds": 4083,
+      "text": "英語原文：「Groove coaster player」｜日本語訳：「グルーヴコースター」が上手なプレイヤーなら、｜解説：視聴者へ呼びかけている。"
+    },
+    {
+      "timestampSeconds": 4084,
+      "text": "英語原文：「You can unlock these」｜日本語訳：これらを解放できるよ。｜解説：ミッション解放について説明する。"
+    },
+    {
+      "timestampSeconds": 4084,
+      "text": "英語原文：「It's easy」｜日本語訳：難しくないよ。｜解説：条件に挑戦する人を励ましている。"
+    },
+    {
+      "timestampSeconds": 4085,
+      "text": "英語原文：「Yeah」｜日本語訳：そうだね。｜解説：短い相づち。"
+    },
+    {
+      "timestampSeconds": 4086,
+      "text": "英語原文：「So even if you're not」｜日本語訳：だから、もし、｜解説：前の助言を続けている。"
+    },
+    {
+      "timestampSeconds": 4088,
+      "text": "英語原文：「Um, as good as」｜日本語訳：リズムゲームが、｜解説：文の途中。"
+    },
+    {
+      "timestampSeconds": 4089,
+      "text": "英語原文：「Rhythm games」｜日本語訳：そんなに得意じゃなくても、｜解説：プレイ経験についての説明を続ける。"
+    },
+    {
+      "timestampSeconds": 4090,
+      "text": "英語原文：「It's okay」｜日本語訳：大丈夫だよ。｜解説：初心者を安心させている。"
+    },
+    {
+      "timestampSeconds": 4130,
+      "text": "英語原文：「I'll see you guys next time」｜日本語訳：また次回会おうね。｜解説：配信の終わりに挨拶している。"
+    },
+    {
+      "timestampSeconds": 4131,
+      "text": "英語原文：「And thank you Taito」｜日本語訳：タイトー、本当にありがとう。｜解説：スポンサーへ感謝を伝えている。"
+    },
+    {
+      "timestampSeconds": 4132,
+      "text": "英語原文：「Uh」｜日本語訳：えっと……｜解説：言いよどみ。"
+    },
+    {
+      "timestampSeconds": 4133,
+      "text": "英語原文：「Have fun playing Groove Coaster」｜日本語訳：「グルーヴコースター」を楽しんでね。｜解説：ゲームを遊ぶ視聴者へ呼びかけている。"
+    },
+    {
+      "timestampSeconds": 4134,
+      "text": "英語原文：「I definitely」｜日本語訳：本当に……｜解説：文が途切れている。"
+    },
+    {
+      "timestampSeconds": 4135,
+      "text": "英語原文：「Love you guys」｜日本語訳：みんな、大好きだよ。｜解説：視聴者へ感謝と親愛を伝えている。"
+    },
+    {
+      "timestampSeconds": 4140,
+      "text": "英語原文：「Bye」｜日本語訳：バイバイ。｜解説：別れの挨拶。"
+    },
+    {
+      "timestampSeconds": 4141,
+      "text": "英語原文：「Bye」｜日本語訳：バイバイ。｜解説：同じ挨拶を繰り返している。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [
+    {
+      "expression": "Wish me luck",
+      "meaningJa": "幸運を祈ってね",
+      "timestampSeconds": 1323
+    }
+  ],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=tmy0fexnpQI",
+    "streamPublishedAt": "2023-03-25T02:29:59.000Z",
+    "articlePublishedAt": "2026-11-05T02:44:29Z",
+    "articleUpdatedAt": "2026-11-05T02:44:29Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "Summary of Claims from the Transcript",
+      "summaryOneLine": "The speaker mentions having a strict schedule, which helps them manage their time effectively.",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "Stream Summary: Chocolate Setting, Fridge Space, Valentine's Day, and Upcoming Plans",
+      "summaryOneLine": "During the stream, a discussion arose about how long it takes for chocolate to set, with one person asking, 'how long does it take for chocolate to set.' Another participant suggested putting the chocolate in the fridge, but someone mentioned they don't have space in their fridge. A follow-up comment indicated that they intended to put the chocolate back in the fridge after leaving it open.",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

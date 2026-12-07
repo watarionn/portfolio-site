@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_dtk93dpo45w",
+  "slug": "fuwamoco-dtk93dpo45w",
+  "videoId": "DTK93dPo45w",
+  "title": "宝物の運搬と仲間の位置を相談する　AdventのR.E.P.O.",
+  "originalTitle": "【R.E.P.O. COLLAB】silly spooky teamwork horror game to find treasure 🐾 #holoAdvent 【FUWAMOCO】",
+  "originalUrl": "https://www.youtube.com/watch?v=DTK93dPo45w",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2025-04-10T04:34:00.000Z",
+  "durationSeconds": 8947,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "FUWAMOCOがAdventの仲間と『R.E.P.O.』を遊ぶ配信。アイテムを探し、仲間の所在を確認しながら、回収や移動を相談する。",
+  "summaryOneLine": "探索で見つけたアイテムの回収や運搬を相談する協力ホラーゲーム配信。",
+  "keyPoints": [
+    "残ったアイテムやボタンについて話す。",
+    "開いた扉の先を調べ、仲間の位置を確認する。",
+    "回収物の分担と運搬を相談する。"
+  ],
+  "articleBodyHtml": "<p>FUWAMOCOがAdventの仲間と『R.E.P.O.』を遊ぶ配信。アイテムを探し、仲間の所在を確認しながら、回収や移動を相談する。</p>\n<h2>アイテムを探す</h2>\n<p>15分台にはまだアイテムが残っていると話し、緑色のボタンが何か尋ねる。30分台には扉が開いたことを確認して周囲を調べ、見つけた物を中央に置こうとする。</p>\n<h2>仲間との合流</h2>\n<p>45分台にはシオリの所在を尋ね、見つけた物を入れることについて話す。60分台には左へ向かうよう声を掛ける。ゲーム内での具体的な装置の効果や移動結果は断定しない。</p>\n<h2>回収と運搬の分担</h2>\n<p>75分台には一人が品物を持ち、ほかの仲間に残りを取るよう話す。王冠に触れる発言もあり、回収する物を分担しようとする。90分台には対象の動きや仲間の位置について会話が続く。最終的な収益や攻略結果は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=DTK93dPo45w</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 910,
+      "text": "まだアイテムが残っていると話す。"
+    },
+    {
+      "timestampSeconds": 914,
+      "text": "緑色のボタンについて尋ねる。"
+    },
+    {
+      "timestampSeconds": 1804,
+      "text": "扉が開いたことを確認する。"
+    },
+    {
+      "timestampSeconds": 1806,
+      "text": "周囲を調べようとする。"
+    },
+    {
+      "timestampSeconds": 1812,
+      "text": "物を中央に置くと話す。"
+    },
+    {
+      "timestampSeconds": 2702,
+      "text": "シオリの所在を尋ねる。"
+    },
+    {
+      "timestampSeconds": 2704,
+      "text": "仲間の所在について繰り返し尋ねる。"
+    },
+    {
+      "timestampSeconds": 2716,
+      "text": "物を入れようと話す。"
+    },
+    {
+      "timestampSeconds": 3627,
+      "text": "左へ向かうよう声を掛ける。"
+    },
+    {
+      "timestampSeconds": 4501,
+      "text": "ほかのアイテムを回収するよう頼む。"
+    },
+    {
+      "timestampSeconds": 4515,
+      "text": "物を置くよう声を掛ける。"
+    },
+    {
+      "timestampSeconds": 4520,
+      "text": "王冠の回収について話す。"
+    },
+    {
+      "timestampSeconds": 5401,
+      "text": "移動する場所について話す。"
+    },
+    {
+      "timestampSeconds": 5405,
+      "text": "対象を見失ったと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=DTK93dPo45w",
+    "streamPublishedAt": "2025-04-10T04:34:00.000Z",
+    "articlePublishedAt": "2026-11-19T03:23:16Z",
+    "articleUpdatedAt": "2026-12-07T04:38:23.832112Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "イラストの細部に注目する　FUWAMOCOのホロカ・バウンサーバウンド開封",
+      "summaryOneLine": "カードを開封し、イラストの印象や細かな描写に反応する配信。",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

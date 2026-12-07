@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_2am82icrfio",
+  "slug": "irys-2am82icrfio",
+  "videoId": "2aM82icRfIo",
+  "title": "互いの画面を説明して協力する　IRySとレイネのOperation: Tango",
+  "originalTitle": "【Operation: Tango】With Reine! We be Spydols【COLLAB】",
+  "originalUrl": "https://www.youtube.com/watch?v=2aM82icRfIo",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2022-02-06T14:55:55.000Z",
+  "durationSeconds": 8683,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_irys",
+    "slug": "irys",
+    "displayName": "IRyS"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "IRySがパヴォリア・レイネと『Operation: Tango』を遊ぶ配信。異なる画面を見ながら互いに状況を説明し、ゲーム内の課題を協力して進める。",
+  "summaryOneLine": "IRySがパヴォリア・レイネと『Operation: Tango』を遊ぶ配信。異なる画面を見ながら互いに状況を説明し、ゲーム内の課題を協力して進める。",
+  "keyPoints": [
+    "課題の失敗に反応する。",
+    "異なる画面の情報を言葉で共有する。",
+    "キー操作について思い違いに気付く。"
+  ],
+  "articleBodyHtml": "<p>IRySがパヴォリア・レイネと『Operation: Tango』を遊ぶ配信。異なる画面を見ながら互いに状況を説明し、ゲーム内の課題を協力して進める。</p>\n<h2>二人で状況を確認する</h2>\n<p>30分台には一方が落下したことに驚き、何が起きたのか話し合う。元字幕では格子状の画面についての説明も続く。相手に見えているものを言葉で確かめる協力ゲームの特徴が表れている。</p>\n<h2>別々の画面から情報を伝える</h2>\n<p>75分台には進む方向が分からないと話し、相手側の画面に何が見えるか尋ねる。二人が異なる情報を持つことを前提に、状況を共有しながら進める場面だ。具体的な課題の解答や現実のシステム操作とは区別する。</p>\n<h2>操作の思い違い</h2>\n<p>105分台にはWとSのキーではなく矢印キーを使っていたと話す。続く字幕ではキーの割り当てを変更していた可能性に触れる。操作を確認しながら進める会話として紹介し、設定の確定状態や最終成績は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=2aM82icRfIo</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 1800,
+      "text": "次に何をするか尋ねる。"
+    },
+    {
+      "timestampSeconds": 1805,
+      "text": "相手の失敗に反応する。"
+    },
+    {
+      "timestampSeconds": 1807,
+      "text": "相手が落下したことを話す。"
+    },
+    {
+      "timestampSeconds": 4507,
+      "text": "進む方向が分からないと話す。"
+    },
+    {
+      "timestampSeconds": 4515,
+      "text": "相手側の画面について尋ねる。"
+    },
+    {
+      "timestampSeconds": 6301,
+      "text": "操作に驚く。"
+    },
+    {
+      "timestampSeconds": 6302,
+      "text": "WとSのキーを押していなかったと話す。"
+    },
+    {
+      "timestampSeconds": 6303,
+      "text": "矢印キーだったと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=2aM82icRfIo",
+    "streamPublishedAt": "2022-02-06T14:55:55.000Z",
+    "articlePublishedAt": "2026-11-06T17:54:02Z",
+    "articleUpdatedAt": "2026-12-07T08:55:57.312218Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_1zom2tsqsry",
+      "slug": "irys-1zom2tsqsry",
+      "videoId": "1ZOM2TsqsrY",
+      "title": "「フルコンしたい、できない！」Hololive Dreamsで挑み続けたIRySのリズムゲーム配信",
+      "summaryOneLine": "約4時間半の配信からリズムゲーム挑戦の節目を追える",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T10:34:52.000Z",
+      "durationSeconds": 16740,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-whoqyb8dyo",
+      "slug": "irys-whoqyb8dyo",
+      "videoId": "-WHOqyb8dyo",
+      "title": "説明された「力」を走って調整する　IRySのRS50スポンサー配信",
+      "summaryOneLine": "製品仕様の要約ではなく、IRySが説明された機能を実際の運転でどう認識し、自分に合う強さへ調整したかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-05-03T03:00:41.000Z",
+      "durationSeconds": 11825,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4__3dh2j0eg",
+      "slug": "irys-4-3dh2j0eg",
+      "videoId": "4__3dh2J0eg",
+      "title": "IRyS、気ままな歌枠で選曲を楽しむ",
+      "summaryOneLine": "IRySが、喉をいたわりながら懐かしい曲や候補曲を気ままに歌い、視聴者とのやりとりを楽しんだ歌枠。",
+      "streamType": "other",
+      "publishedAt": "2026-02-01T16:55:22.000Z",
+      "durationSeconds": 8130,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-lom8web73c",
+      "slug": "irys-lom8web73c",
+      "videoId": "-loM8WEB73c",
+      "title": "自動編成に任せきらない　IRySが『CookieRun: Kingdom』初見で作ったチーム",
+      "summaryOneLine": "自動編成は完成した答えではなく、配置、回復、スキル優先、新キャラへの愛着をプレイヤーが調整する出発点だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-01-23T07:43:32.000Z",
+      "durationSeconds": 12729,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-01",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4mxhvhk5qbm",
+      "slug": "irys-4mxhvhk5qbm",
+      "videoId": "4mxHVHK5QbM",
+      "title": "2026年、スペインの伝統と新年の習慣",
+      "summaryOneLine": "2026年が来た。新年の祝いが行われている様子が確認されている。この年の新年は、多くの人々が楽しんでいる。",
+      "streamType": "other",
+      "publishedAt": "2025-12-31T15:49:17.000Z",
+      "durationSeconds": 9255,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_2zrj0zzzlz8",
+      "slug": "irys-2zrj0zzzlz8",
+      "videoId": "2zrJ0ZZzLz8",
+      "title": "IRySが「ゆるホロチームカート」で初の1位　16人で走った年末の『マリオカート ワールド』",
+      "summaryOneLine": "IRySが16人参加の「#ゆるホロチームカート」で『マリオカート ワールド』に挑戦。個人戦で自身初という1位を獲得し、チーム戦や雑談を経て新春ゲーム祭の告知まで進んだ。",
+      "streamType": "other",
+      "publishedAt": "2025-12-22T14:35:01.000Z",
+      "durationSeconds": 6861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_h27za4dkaow",
+  "slug": "fuwamoco-h27za4dkaow",
+  "videoId": "h27ZA4dkaow",
+  "title": "具材を相談しながらたこ焼きを囲む　Advent初のオフコラボ",
+  "originalTitle": "【1st ADVENT OFF-COLLAB】lovely TAKOYAKI PARTY from HECK 🐙⚠️ #holoAdvent【BIG ANNOUNCEMENT】",
+  "originalUrl": "https://www.youtube.com/watch?v=h27ZA4dkaow",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-05-29T02:59:36.000Z",
+  "durationSeconds": 6795,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "FUWAMOCOがAdventの仲間とたこ焼きパーティーを開く初のオフコラボ配信。具材や料理の取り分けについて会話し、終盤には仲間と共有した歌について話す。",
+  "summaryOneLine": "FUWAMOCOがAdventの仲間とたこ焼きパーティーを開く初のオフコラボ配信。具材や料理の取り分けについて会話し、終盤には仲間と共有した歌について話す。",
+  "keyPoints": [
+    "たこ焼きの具材を確認する。",
+    "納豆などの食べ物を話題にする。",
+    "料理の取り分けや特別な歌について会話する。"
+  ],
+  "articleBodyHtml": "<p>FUWAMOCOがAdventの仲間とたこ焼きパーティーを開く初のオフコラボ配信。具材や料理の取り分けについて会話し、終盤には仲間と共有した歌について話す。</p>\n<h2>具材を確認する</h2>\n<p>15分台には用意した具材を挙げようと話し、最初の回はルーレット形式ではないことを確認する。通常のたこ焼きとウインナーを使うものについての会話が続く。</p>\n<h2>食べ物と取り分け</h2>\n<p>45分台には納豆が日本で朝食に食べられることや、大豆から作られる食べ物であることを話題にする。75分台には皿を渡し、料理を入れる容器を頼む。健康上の効果に関する発言は検証していないため記事には採用しない。</p>\n<h2>初のオフコラボで共有する歌</h2>\n<p>105分台には初のオフコラボに触れ、以前から視聴者と共有していた特別な歌について話す。歌詞や発表の具体的な内容は今回確認した発言から断定せず、仲間で過ごす時間を紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=h27ZA4dkaow</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 903,
+      "text": "用意した具材を挙げようと話す。"
+    },
+    {
+      "timestampSeconds": 906,
+      "text": "最初の回について話す。"
+    },
+    {
+      "timestampSeconds": 907,
+      "text": "最初はルーレット形式ではないと説明する。"
+    },
+    {
+      "timestampSeconds": 2704,
+      "text": "納豆が日本で朝食に食べられることに触れる。"
+    },
+    {
+      "timestampSeconds": 2713,
+      "text": "豆から作られる食べ物か尋ねる。"
+    },
+    {
+      "timestampSeconds": 4505,
+      "text": "皿を渡す。"
+    },
+    {
+      "timestampSeconds": 4507,
+      "text": "料理を入れる容器を頼む。"
+    },
+    {
+      "timestampSeconds": 6301,
+      "text": "初のオフコラボについて話す。"
+    },
+    {
+      "timestampSeconds": 6305,
+      "text": "歌について話し始める。"
+    },
+    {
+      "timestampSeconds": 6307,
+      "text": "特別な歌と表現する。"
+    },
+    {
+      "timestampSeconds": 6309,
+      "text": "視聴者と共有した歌について話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=h27ZA4dkaow",
+    "streamPublishedAt": "2024-05-29T02:59:36.000Z",
+    "articlePublishedAt": "2026-11-23T09:37:01Z",
+    "articleUpdatedAt": "2026-12-07T05:46:42.213664Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "イラストの細部に注目する　FUWAMOCOのホロカ・バウンサーバウンド開封",
+      "summaryOneLine": "カードを開封し、イラストの印象や細かな描写に反応する配信。",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

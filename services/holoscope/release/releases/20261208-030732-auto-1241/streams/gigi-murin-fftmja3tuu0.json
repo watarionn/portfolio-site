@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_fftmja3tuu0",
+  "slug": "gigi-murin-fftmja3tuu0",
+  "videoId": "fFtmja3tUu0",
+  "title": "タイミングを合わせて挑戦する　ジジのGeometry Dash",
+  "originalTitle": "【GEOMETRY DASH】you can't spell geometry without gigi​",
+  "originalUrl": "https://www.youtube.com/watch?v=fFtmja3tUu0",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2025-02-09T00:51:07.000Z",
+  "durationSeconds": 9552,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_gigi_murin",
+    "slug": "gigi-murin",
+    "displayName": "Gigi Murin"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ジジ・ムリンが『Geometry Dash』を遊ぶ配信。キャラクターを選び、繰り返し挑戦しながら操作の好みや別のゲームについて話す。",
+  "summaryOneLine": "ジジ・ムリンが『Geometry Dash』を遊ぶ配信。キャラクターを選び、繰り返し挑戦しながら操作の好みや別のゲームについて話す。",
+  "keyPoints": [
+    "キャラクターの見た目を選ぶ。",
+    "上下が反転する場面に反応する。",
+    "キーを押す操作の好みを語る。"
+  ],
+  "articleBodyHtml": "<p>ジジ・ムリンが『Geometry Dash』を遊ぶ配信。キャラクターを選び、繰り返し挑戦しながら操作の好みや別のゲームについて話す。</p>\n<h2>キャラクター選択と雑談</h2>\n<p>15分台にはキャラクター選択について話し、使いたいものを考える。30分台にはSubway SurfersやFlappy Birdを題材とする雑談がある。配信許諾や新作の制作決定を示すものではない。</p>\n<h2>挑戦を続ける</h2>\n<p>60分台には上下が反転する場面に反応する。75分台には実績が解除されたことについて冗談交じりに話す。具体的な実績の条件やステージの攻略結果は断定しない。</p>\n<h2>操作の好み</h2>\n<p>90分台には長押しよりもキーを繰り返し押す操作が好きだと話し、その感覚を楽しんでいることに触れる。プレイの感想として紹介し、ゲーム全体の操作仕様や最終成績は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=fFtmja3tUu0</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 901,
+      "text": "キャラクター選択について話す。"
+    },
+    {
+      "timestampSeconds": 903,
+      "text": "使いたいキャラクターに言及する。"
+    },
+    {
+      "timestampSeconds": 1807,
+      "text": "Subway Surfersについて話す。"
+    },
+    {
+      "timestampSeconds": 1811,
+      "text": "Flappy Birdについて話す。"
+    },
+    {
+      "timestampSeconds": 1814,
+      "text": "ホロライブ版を想像する。"
+    },
+    {
+      "timestampSeconds": 3615,
+      "text": "驚く反応を示す。"
+    },
+    {
+      "timestampSeconds": 3621,
+      "text": "上下反転について反応する。"
+    },
+    {
+      "timestampSeconds": 4515,
+      "text": "実績の解除について話す。"
+    },
+    {
+      "timestampSeconds": 4517,
+      "text": "実績について冗談を交える。"
+    },
+    {
+      "timestampSeconds": 5409,
+      "text": "キーを押す操作が好きだと話す。"
+    },
+    {
+      "timestampSeconds": 5414,
+      "text": "その感覚について話す。"
+    },
+    {
+      "timestampSeconds": 5416,
+      "text": "長押しより繰り返し押す操作を好むと話す。"
+    },
+    {
+      "timestampSeconds": 5422,
+      "text": "スペースキーの長押しについて感想を述べる。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=fFtmja3tUu0",
+    "streamPublishedAt": "2025-02-09T00:51:07.000Z",
+    "articlePublishedAt": "2026-11-20T10:58:40Z",
+    "articleUpdatedAt": "2026-12-07T06:40:57.043849Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_csrxvi_-7s8",
+      "slug": "gigi-murin-csrxvi-7s8",
+      "videoId": "CsrXVi_-7S8",
+      "title": "ひなたとハルカの関係とアスカーの助け",
+      "summaryOneLine": "ひなたとハルカは、お互いに照れくさくて顔を赤らめ、アスカーの助けを借りて互いに押しのけ合っている。",
+      "streamType": "other",
+      "publishedAt": "2026-07-13T21:02:24.000Z",
+      "durationSeconds": 9832,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1tuyyzbcq_e",
+      "slug": "gigi-murin-1tuyyzbcq-e",
+      "videoId": "1TUyyzbCq_E",
+      "title": "新ストーリーを追い、武器を試す　Gigi Murinの「Endless Ragnarok」体験",
+      "summaryOneLine": "ゲームの新要素を機能一覧にせず、物語へ進むための条件、キャラクターの試用、戦闘中の反応、武器システムの変化として時刻付きで把握できる",
+      "streamType": "game",
+      "publishedAt": "2026-07-09T21:01:27.000Z",
+      "durationSeconds": 11548,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cp17jocypxw",
+      "slug": "gigi-murin-cp17jocypxw",
+      "videoId": "cp17jocYpXw",
+      "title": "隠れる場所や色を工夫する　ジジのMeccha Chameleon",
+      "summaryOneLine": "ジジ・ムリンが仲間と『Meccha Chameleon』を遊ぶ配信。隠れるための時間や色の調整について相談し、互いを探すゲームを楽しむ。",
+      "streamType": "other",
+      "publishedAt": "2026-06-30T00:00:21.000Z",
+      "durationSeconds": 7960,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0erntlrv7-c",
+      "slug": "gigi-murin-0erntlrv7-c",
+      "videoId": "0erNTlRV7-c",
+      "title": "「For Justice!」が組織になるまで　Gigiが選んだKnights of Justice",
+      "summaryOneLine": "この配信をGigi視点で追うと、Chapter 3の出来事そのものより、「自分たちは何のために戦うのか」を決めていく過程が一本の線になります。",
+      "streamType": "game",
+      "publishedAt": "2026-05-30T04:02:15Z",
+      "durationSeconds": 10034,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0erNTlRV7-c/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0wu1lnq1jbq",
+      "slug": "gigi-murin-0wu1lnq1jbq",
+      "videoId": "0wu1lnq1JBQ",
+      "title": "時系列を解かずに物語へ乗る　Gigiの『13 Sentinels: Aegis Rim』と焼きそばパン",
+      "summaryOneLine": "05:07:23ごろ、Gigiは物語をfunnyでgoofyだと笑いつつ、mysteryはintriguingだと振り返ります。謎を早く正解へ変えるより、謎のまま反応し続ける。その読み方が、5時間超の配信を一本の冒険にしていました。",
+      "streamType": "game",
+      "publishedAt": "2026-05-13T21:07:07.000Z",
+      "durationSeconds": 18553,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-vzxlwyoa-8",
+      "slug": "gigi-murin-vzxlwyoa-8",
+      "videoId": "-VZxLwYOa-8",
+      "title": "ポータルが足りないなら地下鉄を掘る　GigiのHytale交通網づくり",
+      "summaryOneLine": "5時間を超える採掘を単純作業としてではなく、接続、目印、拡張性を順に備える共同ワールドのインフラ設計として理解できる",
+      "streamType": "game",
+      "publishedAt": "2026-05-01T21:04:23.000Z",
+      "durationSeconds": 19212,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

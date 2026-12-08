@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_p9_obck0olg",
+  "slug": "hakos-baelz-p9-obck0olg",
+  "videoId": "p9_oBCK0olg",
+  "title": "1時間の挑戦とハロウィンの質問　ベールズとクロヱのスイカゲーム",
+  "originalTitle": "≪スイカゲーム≫ 1 HR PUMPKIN CHALLENGE! w/ Sakamata Chloe",
+  "originalUrl": "https://www.youtube.com/watch?v=p9_oBCK0olg",
+  "streamType": "event",
+  "videoStatus": "public",
+  "publishedAt": "2023-10-30T15:18:17.000Z",
+  "durationSeconds": 3652,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズが沙花叉クロヱと『スイカゲーム』の1時間パンプキンチャレンジに挑む配信。制限時間を意識しながら、ハロウィンに関する質問や冗談を交える。",
+  "summaryOneLine": "ハコス・ベールズが沙花叉クロヱと『スイカゲーム』の1時間パンプキンチャレンジに挑む配信。制限時間を意識しながら、ハロウィンに関する質問や冗談を交える。",
+  "keyPoints": [
+    "1時間の制限について確認する。",
+    "オーストラリアのハロウィンを話題にする。",
+    "無人島のハロウィンパーティーを想像する。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズが沙花叉クロヱと『スイカゲーム』の1時間パンプキンチャレンジに挑む配信。制限時間を意識しながら、ハロウィンに関する質問や冗談を交える。</p>\n<h2>時間を意識した挑戦</h2>\n<p>10分台には1時間しかないためゆっくりする余裕がないと話す。ゲームを進めながら質問コーナーも行う企画であり、制限時間内にどこまで進めるか意識する会話が続く。</p>\n<h2>ハロウィンについて質問する</h2>\n<p>15分台には次の質問へ移り、オーストラリアのハロウィンについて尋ねる。文化に関する会話を楽しむ場面として紹介し、国全体の習慣や参加者の個人的な経験を一般化しない。</p>\n<h2>想像を交えた掛け合い</h2>\n<p>50分台には来年のハロウィンパーティーについて話し、無人島で開くという冗談を交える。遊びの中での想像として扱い、実際の開催予定とは区別する。最終得点やチャレンジの成功は字幕だけから確定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=p9_oBCK0olg</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 604,
+      "text": "1時間の制限に触れる。"
+    },
+    {
+      "timestampSeconds": 606,
+      "text": "ゆっくりする余裕がないと話す。"
+    },
+    {
+      "timestampSeconds": 610,
+      "text": "急ぐ必要があると話す。"
+    },
+    {
+      "timestampSeconds": 903,
+      "text": "次の質問に移る。"
+    },
+    {
+      "timestampSeconds": 907,
+      "text": "オーストラリアのハロウィンについて尋ねる。"
+    },
+    {
+      "timestampSeconds": 913,
+      "text": "ハロウィンに関する質問について話す。"
+    },
+    {
+      "timestampSeconds": 3001,
+      "text": "一緒に頑張ろうと話す。"
+    },
+    {
+      "timestampSeconds": 3003,
+      "text": "来年のハロウィンパーティーについて話す。"
+    },
+    {
+      "timestampSeconds": 3005,
+      "text": "無人島のパーティーか尋ねる。"
+    },
+    {
+      "timestampSeconds": 3007,
+      "text": "無人島について返答する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=p9_oBCK0olg",
+    "streamPublishedAt": "2023-10-30T15:18:17.000Z",
+    "articlePublishedAt": "2026-11-06T00:47:04Z",
+    "articleUpdatedAt": "2026-12-07T07:39:58.727569Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "日本語のフレーズに挑戦する　ベールズのHoloType",
+      "summaryOneLine": "ハコス・ベールズが『HoloType: Treasure Zombie Island』を遊ぶ配信。日本語について自分の感想を述べ、さまざまなフレーズを口にしながらゲームを進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "オレンジの砂糖漬けとチョコ作り　ベールズのバレンタイン配信",
+      "summaryOneLine": "ハコス・ベールズがバレンタインのチョコレート作りに取り組む手元カメラ配信。先に作るものを考え、調理に使う道具を確認しながら作業を進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

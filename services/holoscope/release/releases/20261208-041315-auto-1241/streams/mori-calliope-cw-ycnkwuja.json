@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_cw_ycnkwuja",
+  "slug": "mori-calliope-cw-ycnkwuja",
+  "videoId": "cW_YcnKWujA",
+  "title": "カードを学び互いに励ます　カリオペのShadowverse対戦",
+  "originalTitle": "【SHADOWVERSE】SATAN VS. REAPER! an Underworldian Card-Game Showdown!",
+  "originalUrl": "https://www.youtube.com/watch?v=cW_YcnKWujA",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2022-01-29T01:22:27.000Z",
+  "durationSeconds": 7338,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_mori_calliope",
+    "slug": "mori-calliope",
+    "displayName": "Mori Calliope"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "森カリオペが仲間と『Shadowverse』を遊ぶ配信。対戦中のカードやデッキについて話し、分からないことを確認しながら互いのプレイに反応する。",
+  "summaryOneLine": "森カリオペが仲間と『Shadowverse』を遊ぶ配信。対戦中のカードやデッキについて話し、分からないことを確認しながら互いのプレイに反応する。",
+  "keyPoints": [
+    "褒め言葉を返し合う。",
+    "カードの進化やデッキについて会話する。",
+    "一緒に遊べたことを喜ぶ。"
+  ],
+  "articleBodyHtml": "<p>森カリオペが仲間と『Shadowverse』を遊ぶ配信。対戦中のカードやデッキについて話し、分からないことを確認しながら互いのプレイに反応する。</p>\n<h2>対戦前後の掛け合い</h2>\n<p>10分台には褒められたら相手にも同じ言葉を返すという冗談を交わす。20分台には残り時間や最初のデッキについて話す。対戦を楽しむ二人のやり取りとして紹介する。</p>\n<h2>カードを理解する</h2>\n<p>30分台にはカードの進化に好意的な反応を示す。75分台にはシャドウというゲーム内の資源を得る条件が分からないという話があり、相手を励ます。90分台にはパラダイムシフトというカードを評価する発言もある。配信当時のプレイ中の感想であり、現在のカード性能を保証しない。</p>\n<h2>一緒に遊んだ感想</h2>\n<p>120分台には以前からまた一緒にゲームを遊びたいと思っていたと語る。再び交流できた喜びを伝える場面として取り上げ、個別話者や私生活、対戦全体の最終結果は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=cW_YcnKWujA</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 600,
+      "text": "褒め言葉を相手に返すと話す。"
+    },
+    {
+      "timestampSeconds": 607,
+      "text": "冗談交じりに話を続ける。"
+    },
+    {
+      "timestampSeconds": 1207,
+      "text": "残り時間について話す。"
+    },
+    {
+      "timestampSeconds": 1217,
+      "text": "最初のデッキについて話す。"
+    },
+    {
+      "timestampSeconds": 1810,
+      "text": "カードの進化に好意的な反応をする。"
+    },
+    {
+      "timestampSeconds": 4501,
+      "text": "シャドウの条件について尋ねる。"
+    },
+    {
+      "timestampSeconds": 4512,
+      "text": "分からない条件について話し励ます。"
+    },
+    {
+      "timestampSeconds": 5412,
+      "text": "パラダイムシフトを好意的に評する。"
+    },
+    {
+      "timestampSeconds": 7202,
+      "text": "また一緒に遊びたいと思っていたと話す。"
+    },
+    {
+      "timestampSeconds": 7205,
+      "text": "忙しかったことに触れる。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=cW_YcnKWujA",
+    "streamPublishedAt": "2022-01-29T01:22:27.000Z",
+    "articlePublishedAt": "2026-11-18T09:13:19Z",
+    "articleUpdatedAt": "2026-12-08T02:05:22.703951Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0ootopu1mbo",
+      "slug": "mori-calliope-0ootopu1mbo",
+      "videoId": "0OoToPU1Mbo",
+      "title": "偶然集まった仲間を一つの場へ　Calliope Moriの「hotel talk」が写した本番前夜",
+      "summaryOneLine": "performance内容の予想ではなく、偶然の集合、近況、期待を受け止めることで本番前夜の空気を作る配信設計を読める",
+      "streamType": "event",
+      "publishedAt": "2026-07-03T03:01:02.000Z",
+      "durationSeconds": 4862,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gekgtyjrvum",
+      "slug": "mori-calliope-gekgtyjrvum",
+      "videoId": "gEKGTYJRVUM",
+      "title": "Summary of Claims and Context",
+      "summaryOneLine": "The drink in question is identified as green apple, not lemon, based on a memory validation. The bartender did not mention lime, and there is a specific mention of one lemon and one apple in the drink. Additionally, the drink is described as tasting of blue, apple, lime, lemon, and sugar.",
+      "streamType": "other",
+      "publishedAt": "2026-06-06T10:32:02.000Z",
+      "durationSeconds": 5357,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ps5pxgjneq",
+      "slug": "mori-calliope-ps5pxgjneq",
+      "videoId": "-Ps5pxGJNEQ",
+      "title": "「遊びたい」は映像のどこから生まれる？　CalliopeとBijouのState of Play観察軸",
+      "summaryOneLine": "発表タイトルの一覧ではなく、二人が映像のどこを見て『遊びたい』へ判断を進めたかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-06-02T20:56:36.000Z",
+      "durationSeconds": 4836,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_5baoyp1eboi",
+      "slug": "mori-calliope-5baoyp1eboi",
+      "videoId": "5BaOYp1EBOI",
+      "title": "仲間と材料を準備してケーキを作る　カリオペのお菓子作りコラボ",
+      "summaryOneLine": "森カリオペが仲間とお菓子作りを行う配信。材料の受け渡しからクリームやソースの準備、ケーキの組み立てについての会話まで、共同作業の様子を取り上げる。",
+      "streamType": "other",
+      "publishedAt": "2026-05-24T02:02:01.000Z",
+      "durationSeconds": 8420,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_e7bp1efohh4",
+      "slug": "mori-calliope-e7bp1efohh4",
+      "videoId": "E7bP1EFoHh4",
+      "title": "ひなたの最新動向とファンへのメッセージ",
+      "summaryOneLine": "ひなたは暗い部屋にいる様子で、視聴者に向けて「wave」が見られないことや、以前の配信が短すぎたことを言及しています。",
+      "streamType": "other",
+      "publishedAt": "2026-05-12T03:59:58.000Z",
+      "durationSeconds": 475,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "short",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_6yexplzooyk",
+      "slug": "mori-calliope-6yexplzooyk",
+      "videoId": "6yEXpLzoOYk",
+      "title": "初めてのミニゲームに挑む　カリオペとモココのWarioWare 3Dコラボ",
+      "summaryOneLine": "森カリオペがモココ・アビスガードと『WarioWare: Move It!』を遊ぶ3Dコラボ配信。ゲームについての知識を確かめ、短い課題に取り組みながら互いに声を掛け合う。",
+      "streamType": "other",
+      "publishedAt": "2026-04-19T03:56:39.000Z",
+      "durationSeconds": 6483,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_5ssgfrvqnta",
+  "slug": "fuwamoco-5ssgfrvqnta",
+  "videoId": "5SsgFrvQntA",
+  "title": "仲間を応援しながら勝負を楽しむ　FUWAMOCOのCrab Gameコラボ",
+  "originalTitle": "【CRAB GAME COLLAB】fluffy, fuzzy, crabby senpai power 🐾 #hololiveEnglish",
+  "originalUrl": "https://www.youtube.com/watch?v=5SsgFrvQntA",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-07-06T05:11:46.000Z",
+  "durationSeconds": 7587,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "FUWAMOCOがhololive Englishのメンバーと『Crab Game』を遊ぶ大型コラボ配信。参加者は対戦の行方を見守り、仲間に声を掛けながらゲームを楽しむ。",
+  "summaryOneLine": "雪玉や移動操作を話題にし、仲間を応援する大型対戦企画。",
+  "keyPoints": [
+    "序盤に大型コラボの参加者を迎える。",
+    "対戦中は仲間を応援し、最後の投球について話す。",
+    "終盤は移動や隠れる場所、勝負の行方について会話する。"
+  ],
+  "articleBodyHtml": "<p>FUWAMOCOがhololive Englishのメンバーと『Crab Game』を遊ぶ大型コラボ配信。参加者は対戦の行方を見守り、仲間に声を掛けながらゲームを楽しむ。</p>\n<h2>大型コラボの始まり</h2>\n<p>15分台には雪玉について話し、hololive Englishの大型コラボとして視聴者を迎える。30分台には試合が急に終わったことに反応し、勝敗について尋ねる。</p>\n<h2>仲間への応援と対戦の反応</h2>\n<p>60分台には残っている色について尋ね、仲間を応援する。最後の投球を担当するという発言もあり、対戦の行方に関心が集まる。誰が実際に最後の投球を行ったかは断定しない。</p>\n<h2>移動や操作の相談</h2>\n<p>90分台には速く移動する必要があると話す。105分台には隠れる場所について感想を述べ、しゃがむ操作を尋ねる。120分台には勝者について質問する発言がある。最終的な順位ではなく、ゲーム中の反応や操作の相談を中心に紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=5SsgFrvQntA</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 922,
+      "text": "雪玉について好意的に話す。"
+    },
+    {
+      "timestampSeconds": 924,
+      "text": "思い出に触れる。"
+    },
+    {
+      "timestampSeconds": 926,
+      "text": "視聴者を迎える。"
+    },
+    {
+      "timestampSeconds": 930,
+      "text": "hololive Englishの大型コラボについて話す。"
+    },
+    {
+      "timestampSeconds": 1805,
+      "text": "試合が終わったことに反応する。"
+    },
+    {
+      "timestampSeconds": 1811,
+      "text": "勝敗について尋ねる。"
+    },
+    {
+      "timestampSeconds": 3602,
+      "text": "残っている色について質問する。"
+    },
+    {
+      "timestampSeconds": 3604,
+      "text": "仲間を応援する。"
+    },
+    {
+      "timestampSeconds": 3607,
+      "text": "仲間に声を掛ける。"
+    },
+    {
+      "timestampSeconds": 3615,
+      "text": "最後の投球について話す。"
+    },
+    {
+      "timestampSeconds": 5422,
+      "text": "速い移動が必要だと話す。"
+    },
+    {
+      "timestampSeconds": 6312,
+      "text": "場所について好意的な感想を述べる。"
+    },
+    {
+      "timestampSeconds": 6325,
+      "text": "しゃがむ操作を尋ねる。"
+    },
+    {
+      "timestampSeconds": 7226,
+      "text": "勝者について尋ねる。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=5SsgFrvQntA",
+    "streamPublishedAt": "2024-07-06T05:11:46.000Z",
+    "articlePublishedAt": "2026-11-16T08:51:37Z",
+    "articleUpdatedAt": "2026-12-07T03:20:18.154769Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "Claims Analysis",
+      "summaryOneLine": "The analysis includes a variety of claims, ranging from expressing excitement and agreement to discussing specific topics and the quality of items.",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

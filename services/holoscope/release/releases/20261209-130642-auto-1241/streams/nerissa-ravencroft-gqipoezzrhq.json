@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_gqipoezzrhq",
+  "slug": "nerissa-ravencroft-gqipoezzrhq",
+  "videoId": "GQIPoEZZrHQ",
+  "title": "Adventの『Left 4 Dead 2』、回復アイテムと仲間を支え合う協力プレイ",
+  "originalTitle": "【L4D2】Advent's Return To The Apocalypse 🎼",
+  "originalUrl": "https://www.youtube.com/watch?v=GQIPoEZZrHQ",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-10-07T03:37:55.000Z",
+  "durationSeconds": 8285,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_nerissa_ravencroft",
+    "slug": "nerissa-ravencroft",
+    "displayName": "Nerissa Ravencroft"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ネリッサ・レイヴンクロフトらAdventは『Left 4 Dead 2』で、ゲーム内の体力や回復アイテムを確認しながら協力プレイを進めた。",
+  "summaryOneLine": "ネリッサ・レイヴンクロフトらAdventは『Left 4 Dead 2』で、ゲーム内の体力や回復アイテムを確認しながら協力プレイを進めた。",
+  "keyPoints": [
+    "ゲームの起動状態や音量について確認する。",
+    "回復アイテムの所在と仲間の体力を話し合う。",
+    "マップの再挑戦や仲間への回復を相談する。"
+  ],
+  "articleBodyHtml": "<p>ネリッサ・レイヴンクロフトらAdventは『Left 4 Dead 2』で、ゲーム内の体力や回復アイテムを確認しながら協力プレイを進めた。</p>\n<h2>ゲームの再開と音量の確認</h2>\n<p>11分台には画面切り替え後にゲームを再起動する必要があるという発言があり、音量を下げることについても会話する。まずプレイ環境を確認する場面があり、その後はゲーム内の進行へと話題が移った。</p>\n<h2>回復アイテムを探す仲間同士の会話</h2>\n<p>37分台には回復アイテムを見つけたら知らせてほしいという依頼と、別のアイテムがあるという返答が続く。41分台には仲間の体力を心配する発言もあり、52分台には自分自身の回復を優先するよう勧める声が出た。54分台には体力の消耗を理由にマップの再挑戦も検討した。</p>\n<h2>仲間の状態を見ながら進む</h2>\n<p>56分台には仲間のために回復アイテムを探すという会話が続き、59分台には体力のある仲間に頼る場面が語られる。1時間2分台にはセーフルームかどうかを確かめ、1時間4分台には回復アイテムを見つけて仲間を回復するという発言がある。実際の到達結果ではなく、互いの状態を確認する協力の過程が印象的だった。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=GQIPoEZZrHQ</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 684,
+      "text": "画面切り替え後の再起動について話す。"
+    },
+    {
+      "timestampSeconds": 691,
+      "text": "ゲームの音量について相談する。"
+    },
+    {
+      "timestampSeconds": 2247,
+      "text": "回復アイテムを見つけたら知らせてほしいと依頼。"
+    },
+    {
+      "timestampSeconds": 2249,
+      "text": "別の回復アイテムの所在を伝える。"
+    },
+    {
+      "timestampSeconds": 2505,
+      "text": "仲間のゲーム内体力について話す。"
+    },
+    {
+      "timestampSeconds": 3152,
+      "text": "自分自身の回復を勧める。"
+    },
+    {
+      "timestampSeconds": 3285,
+      "text": "体力消耗を理由に再挑戦を検討。"
+    },
+    {
+      "timestampSeconds": 3362,
+      "text": "仲間のための回復アイテム探し。"
+    },
+    {
+      "timestampSeconds": 3580,
+      "text": "体力のある仲間に頼る会話。"
+    },
+    {
+      "timestampSeconds": 3732,
+      "text": "セーフルームかどうか尋ねる。"
+    },
+    {
+      "timestampSeconds": 3889,
+      "text": "回復アイテムを見つけたと話す。"
+    },
+    {
+      "timestampSeconds": 3893,
+      "text": "仲間を回復すると伝える。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=GQIPoEZZrHQ",
+    "streamPublishedAt": "2023-10-07T03:37:55.000Z",
+    "articlePublishedAt": "2026-11-22T11:41:07Z",
+    "articleUpdatedAt": "2026-12-09T03:16:58.623076Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0wxjd02p9ii",
+      "slug": "nerissa-ravencroft-0wxjd02p9ii",
+      "videoId": "0WXjD02P9II",
+      "title": "5時間の巻き戻りを「次の一手」へ　Nerissa RavencroftのWind Waker実況",
+      "summaryOneLine": "作品の筋を再話せず、長時間配信の大きな失敗後に配信者が操作と次行動をどう取り戻すかを読める",
+      "streamType": "game",
+      "publishedAt": "2026-07-20T00:55:13.000Z",
+      "durationSeconds": 19250,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gsewuabybyk",
+      "slug": "nerissa-ravencroft-gsewuabybyk",
+      "videoId": "GSEWUAbybyk",
+      "title": "ネル・ラヴェンクロフト、『ルイージマンション』で幽霊退治　大金を集めてマリオ救出へ",
+      "summaryOneLine": "喉の痛みを抱えつつ『ルイージマンション』を進め、ブーやクッパと戦ってマリオを救出する。",
+      "streamType": "other",
+      "publishedAt": "2026-05-16T00:55:11.000Z",
+      "durationSeconds": 8414,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gyg3rx9-d68",
+      "slug": "nerissa-ravencroft-gyg3rx9-d68",
+      "videoId": "gYg3rX9-d68",
+      "title": "Super Mario Galaxy Playthrough and Related Discussions",
+      "summaryOneLine": "The character is asked to choose a favorite snack, but the other person ignores the question.",
+      "streamType": "other",
+      "publishedAt": "2026-04-26T00:58:12.000Z",
+      "durationSeconds": 10275,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-fyftew0lwm",
+      "slug": "nerissa-ravencroft-fyftew0lwm",
+      "videoId": "-FyFTEw0lwM",
+      "title": "「Charが気になる」から宇宙世紀へ　Nerissaの『Gundam The Origin』watchalong",
+      "summaryOneLine": "作品の筋書き要約ではなく、知識がない状態からシリーズへ入るときに、人物への関心、分からない用語への質問、感情の追跡をどう足場にできるかが分かる",
+      "streamType": "other",
+      "publishedAt": "2026-04-11T00:55:34.000Z",
+      "durationSeconds": 27709,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1p-b4c7twsu",
+      "slug": "nerissa-ravencroft-1p-b4c7twsu",
+      "videoId": "1p-b4c7TwsU",
+      "title": "1回でSSR3人、それでも持ち帰れない　NerissaがStarSaviorで「ガチャを回す喜び」を満喫",
+      "summaryOneLine": "約1時間の案件配信から、Nerissaの大当たりガチャと、自分のアカウントではないことへの惜しさ、ゲームへの興味までをまとめて追える",
+      "streamType": "game",
+      "publishedAt": "2026-04-03T02:55:22.000Z",
+      "durationSeconds": 3935,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_etz38heocrg",
+      "slug": "nerissa-ravencroft-etz38heocrg",
+      "videoId": "eTZ38hEOCrg",
+      "title": "ネリッサが語る『Sweetest Scarlet』のカバーと『Blue World』の楽曲制作",
+      "summaryOneLine": "ネリッサ・レイヴンクロフトは雑談配信で、自作曲を別のホロライブメンバーがカバーした喜びや、目黒将司との楽曲制作に至った経緯、作詞と編曲に対する考えを語った。",
+      "streamType": "other",
+      "publishedAt": "2026-03-29T00:55:10.000Z",
+      "durationSeconds": 4571,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

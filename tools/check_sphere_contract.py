@@ -21,7 +21,8 @@ def forbid(text: str, source: str, label: str) -> None:
         errors.append(f"forbidden {label}: {text!r}")
 
 
-require("PROJECT 03 / VOXEL + CANVAS", HTML, "case-study identity")
+require('<p class="section-index">球体の断面設計</p>', HTML, "case-study identity")
+require("<dd>ボクセル計算・Canvas描画</dd>", HTML, "truthful technology description")
 require('id="layer-range"', HTML, "direct layer navigation")
 require('id="center-layer"', HTML, "center-layer control")
 require('id="reset-view"', HTML, "3D reset control")
@@ -47,7 +48,7 @@ require(".case-study--dark", CSS, "inverse case-study styling")
 require("touch-action: none", CSS, "touch-safe 3D interaction")
 require("button:focus-visible", CSS, "visible keyboard focus")
 
-sphere_row = '<strong>天球儀</strong><em>Canvas / Voxel</em>'
+sphere_row = '<strong>ブロック球体設計室</strong><em>Canvas / ボクセル</em>'
 require(sphere_row, HOME, "truthful Sphere technology label")
 
 

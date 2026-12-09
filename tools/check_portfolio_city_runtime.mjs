@@ -248,16 +248,21 @@ await new Promise((resolve) => setTimeout(resolve, 0));
 await new Promise((resolve) => setTimeout(resolve, 0));
 
 assert.equal(consoleErrors.length, 0, `city.js logged errors: ${consoleErrors.join(' | ')}`);
-assert.equal(projectCount.textContent, '18');
+assert.equal(projectCount.textContent, '16');
 assert.equal(districtCount.textContent, '4');
 assert.equal(visitedCount.textContent, '0');
-assert.equal(visitedTotal.textContent, '18');
+assert.equal(visitedTotal.textContent, '16');
 
 const districts = documentMock.querySelectorAll('.district');
 const buildings = documentMock.querySelectorAll('.building-button');
 const workRows = documentMock.querySelectorAll('.work-row');
 assert.equal(districts.length, 4, 'map must render four districts');
-assert.equal(buildings.length, 18, 'map must render eighteen buildings');
+assert.equal(buildings.length, 16, 'map must render sixteen listed buildings');
+assert.deepEqual(projectsPayload.projects.filter(p => p.listed === false).map(p => p.id).sort(), ['actress-finder','prime-dot-art']);
+for (const id of ['prime-dot-art','actress-finder']) {
+  assert.ok(!buildings.some(b => b.dataset.projectId === id), 'retired building must not render');
+  assert.ok(!workRows.some(r => r.dataset.projectId === id), 'retired row must not render');
+}
 assert.equal(documentMock.querySelectorAll('.world-chunk').length, 13, 'map must register thirteen world chunks');
 assert.equal(cityMap.dataset.worldLayout, 'v1');
 assert.equal(cityMap.dataset.worldMinX, '-1024');
@@ -280,8 +285,8 @@ assert.equal(currentIllustrated.style.getPropertyValue('--chunk-left'), '40%');
 assert.equal(currentIllustrated.style.getPropertyValue('--chunk-top'), '20%');
 assert.equal(currentIllustrated.style.getPropertyValue('--chunk-width'), '20%');
 assert.equal(currentIllustrated.style.getPropertyValue('--chunk-height'), '20%');
-assert.equal(buildings.filter((button) => button.dataset.worldAnchor === 'bottom-center').length, 18, 'every building must expose world placement data');
-assert.equal(documentMock.querySelectorAll('.building-visual').length, 18, 'every building must render a handcrafted visual');
+assert.equal(buildings.filter((button) => button.dataset.worldAnchor === 'bottom-center').length, 16, 'every building must expose world placement data');
+assert.equal(documentMock.querySelectorAll('.building-visual').length, 16, 'every building must render a handcrafted visual');
 assert.equal(documentMock.querySelectorAll('.district-landmark').length, 4, 'every district must render one landmark');
 assert.equal(documentMock.querySelectorAll('.district-scene').length, 4, 'every district must render one environment scene');
 assert.equal(documentMock.querySelectorAll('.district-scene__prop').length, 12, 'district scenes must render twelve environment props');
@@ -294,7 +299,7 @@ assert.equal(documentMock.querySelectorAll('.city-map__infrastructure').length, 
 assert.equal(documentMock.querySelectorAll('.city-map__street-label').length, 4, 'map must render four street labels');
 assert.equal(documentMock.querySelectorAll('[data-district-progress]').length, 4, 'map must render four district progress labels');
 assert.equal(documentMock.querySelectorAll('[data-district-complete]').length, 4, 'map must render four district completion badges');
-assert.equal(workRows.length, 18, 'works directory must render eighteen rows');
+assert.equal(workRows.length, 16, 'works directory must render sixteen listed rows');
 
 assert.equal(inspector.querySelector('h3').textContent, 'HoloScope');
 assert.equal(enter.href, '/holoscope/');
@@ -306,7 +311,7 @@ assert.equal(districts[0].classList.contains('is-active-district'), true, 'selec
 assert.equal(cityMap.dataset.activeDistrict, 'observatory-hill');
 
 buildings[1].focus();
-assert.equal(inspector.querySelector('h3').textContent, '天球儀');
+assert.equal(inspector.querySelector('h3').textContent, 'ブロック球体設計室');
 assert.equal(enter.href, '/SPHERE/sphere.html');
 
 buildings[1].dispatchEvent({
@@ -315,23 +320,24 @@ buildings[1].dispatchEvent({
   preventDefault() {},
 });
 assert.equal(buildings[2].focused, true, 'ArrowRight should focus the next building');
-assert.equal(inspector.querySelector('h3').textContent, '素数点画');
+assert.equal(buildings[2].dataset.projectId, 'yorei');
+assert.equal(inspector.querySelector('h3').textContent, '用例採集帳');
+// Visit the second visible Observatory work, not a retired work.
+buildings[1].focus();
 
 enter.click();
-assert.deepEqual(JSON.parse(storage.get('portfolio-city.visited.v1')), ['prime-dot-art']);
+assert.deepEqual(JSON.parse(storage.get('portfolio-city.visited.v1')), ['sphere']);
 assert.equal(visitedCount.textContent, '1');
-assert.equal(buildings[2].classList.contains('is-visited'), true);
-assert.equal(workRows.find((row) => row.dataset.projectId === 'prime-dot-art').classList.contains('is-visited'), true);
-assert.equal(documentMock.querySelectorAll('[data-district-progress]')[0].textContent, 'VISITED 1 / 3');
+assert.equal(buildings[1].classList.contains('is-visited'), true);
+assert.equal(workRows.find((row) => row.dataset.projectId === 'sphere').classList.contains('is-visited'), true);
+assert.equal(documentMock.querySelectorAll('[data-district-progress]')[0].textContent, 'VISITED 1 / 2');
 assert.equal(districts[0].classList.contains('has-visited'), true);
-assert.match(buildings[2].getAttribute('aria-label'), /訪問済み$/);
+assert.match(buildings[1].getAttribute('aria-label'), /訪問済み$/);
 buildings[0].focus();
-enter.click();
-buildings[1].focus();
 enter.click();
 assert.equal(districts[0].classList.contains('is-complete-district'), true);
 assert.equal(districts[0].dataset.visitState, 'complete');
-assert.equal(documentMock.querySelectorAll('[data-district-progress]')[0].textContent, 'VISITED 3 / 3');
+assert.equal(documentMock.querySelectorAll('[data-district-progress]')[0].textContent, 'VISITED 2 / 2');
 assert.equal(documentMock.querySelectorAll('[data-district-complete]')[0].hidden, false);
 
 const worksNav = documentMock.querySelectorAll('[data-panel-target]').find((button) => button.dataset.panelTarget === 'works');
@@ -353,10 +359,10 @@ assert.equal(panels.profile.hidden, true);
 assert.equal(body.dataset.mobilePrimary, 'map');
 assert.equal(mobileMap.getAttribute('aria-pressed'), 'true');
 
-for (const project of projectsPayload.projects) {
+for (const project of projectsPayload.projects.filter(p => p.listed !== false)) {
   const row = workRows.find((candidate) => candidate.dataset.projectId === project.id);
   assert.ok(row, `missing work row for ${project.id}`);
   assert.equal(row.href, project.route, `route mismatch for ${project.id}`);
 }
 
-console.log('Portfolio City runtime contract passed: 13 chunks / 4 districts / 18 world placements / negative origin / navigation / keyboard / visited state');
+console.log('Portfolio City runtime contract passed: 13 chunks / 4 districts / 16 listed world placements / negative origin / navigation / keyboard / visited state');

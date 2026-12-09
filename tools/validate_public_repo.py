@@ -42,15 +42,15 @@ HOLOCA_PUBLIC_ROOT = "services/holoca/public/"
 HOLOSCOPE_ROOT = "services/holoscope/"
 HOLOSCOPE_PUBLIC_ROOT = "services/holoscope/public/"
 HOLOSCOPE_RELEASE_ROOT = "services/holoscope/release/"
-EXPECTED_STAGE5_HOLOSCOPE_TREE = "1e24d2581800a4d146513eef85bb80ca7a532457"
+EXPECTED_STAGE5_HOLOSCOPE_TREE = "f4b6133eab331a3d7db31e799c5d20dd3be2f095"
 EXPECTED_STAGE5_HOLOSCOPE_FILE_COUNT = 87
 CHEATSHEET_ROOT = "tools/cheatsheet/"
 EXPECTED_STAGE9_CHEATSHEET_TREE = "9af9ecef421fcbf7329a9a9c1e23d8a1bae30d9a"
 EXPECTED_STAGE9_CHEATSHEET_FILE_COUNT = 9
 SHISHA_ROOT = "services/shisha/"
 SHISHA_PUBLIC_ROOT = "services/shisha/public/"
-EXPECTED_STAGE6_SHISHA_TREE = "ec559d63c9a5b1ce8588a2c7719ebfb940efab05"
-EXPECTED_STAGE6_SHISHA_FILE_COUNT = 14
+EXPECTED_STAGE6_SHISHA_TREE = "fd1540d8e25c25d326ba053410f82d114601bbc6"
+EXPECTED_STAGE6_SHISHA_FILE_COUNT = 16
 SECRET_ROOM_ROOT = "apps/secret-room/"
 SECRET_ROOM_PUBLIC_ROOT = "apps/secret-room/public/"
 EXPECTED_STAGE7_SECRET_TREE = "c778ee30cac4737b1a4dcf0aec65241ece41ea20"
@@ -140,6 +140,8 @@ REQUIRED_STAGE6_SHISHA_FILES = {
     "services/shisha/public/includes/bootstrap.php",
     "services/shisha/public/includes/postal-location-map.php",
     "services/shisha/public/index.php",
+    "services/shisha/public/flavors/index.html",
+    "services/shisha/public/flavors/catalog.json",
 }
 
 EXPECTED_STAGE6_SHISHA_BLOBS = {
@@ -156,7 +158,9 @@ EXPECTED_STAGE6_SHISHA_BLOBS = {
     "services/shisha/public/config.example.php": "a45bee891e8ea336b414ab415ddf27b22b4faef8",
     "services/shisha/public/includes/bootstrap.php": "922d9948617b7f0cc3561c4c96686363c868fe8f",
     "services/shisha/public/includes/postal-location-map.php": "dd058d818928bc73bac1ea90bcbdb97ddea41703",
-    "services/shisha/public/index.php": "f1c8857225d90324685c709c39b6b0ab582b7348",
+    "services/shisha/public/index.php": "97478df1c2536682acbe1cc8f3e5278ca4f6ef14",
+    "services/shisha/public/flavors/index.html": "f7d294cb48f001efe93223e74f4754e205312d35",
+    "services/shisha/public/flavors/catalog.json": "3c9dca23b5c4961b1390981c8e5503dbb95219cd",
 }
 
 REQUIRED_STAGE7_SECRET_FILES = {

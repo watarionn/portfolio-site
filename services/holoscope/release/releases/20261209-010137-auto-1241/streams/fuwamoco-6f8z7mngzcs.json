@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_6f8z7mngzcs",
+  "slug": "fuwamoco-6f8z7mngzcs",
+  "videoId": "6F8Z7MngZCs",
+  "title": "絵の伝わり方を楽しむ　Advent半年記念のGartic Phone",
+  "originalTitle": "【ADVENT 6th MONTH COLLAB】sketching our silly six months 🐾 #holoAdvent【GARTIC PHONE】",
+  "originalUrl": "https://www.youtube.com/watch?v=6F8Z7MngZCs",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-01-31T04:19:04.000Z",
+  "durationSeconds": 8212,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "FUWAMOCOがAdventの半年記念企画として『Gartic Phone』を遊ぶ配信。絵を描く際の工夫や時間配分、完成した絵がどのように動くのかを話題にする。",
+  "summaryOneLine": "筆の太さや色を試しながら描画を楽しむ半年記念コラボ。",
+  "keyPoints": [
+    "描いたものの見え方について会話する。",
+    "筆の太さや色、残り時間を意識して描く。",
+    "終盤にはAdventの活動を続ける意気込みを語る。"
+  ],
+  "articleBodyHtml": "<p>FUWAMOCOがAdventの半年記念企画として『Gartic Phone』を遊ぶ配信。絵を描く際の工夫や時間配分、完成した絵がどのように動くのかを話題にする。</p>\n<h2>絵を描く工夫</h2>\n<p>15分台には出来上がりに納得する言葉を交わし、穴を表現した箇所について話す。45分台には太い筆が役立つと述べ、別の色を使おうとする。描画操作の試行錯誤が会話に表れる。</p>\n<h2>時間配分と完成への期待</h2>\n<p>60分台には残り時間を確認し、時間があっても急いで描いてしまうことについて話す。75分台には描いたものがどのように動くのか楽しみだという発言がある。90分台には色を青に変えることを冗談交じりに話す。</p>\n<h2>半年記念を締めくくる言葉</h2>\n<p>135分台にはAdventにとって大きな週だという話題が出て、今後も頑張ろうという言葉が交わされる。絵を使った遊びを楽しみながら、今後の活動にも思いを向ける配信だ。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=6F8Z7MngZCs</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 910,
+      "text": "絵の出来上がりについて感想を述べる。"
+    },
+    {
+      "timestampSeconds": 912,
+      "text": "出来上がりに納得する。"
+    },
+    {
+      "timestampSeconds": 918,
+      "text": "穴を表現した部分について話す。"
+    },
+    {
+      "timestampSeconds": 2705,
+      "text": "描画が上達しそうだと話す。"
+    },
+    {
+      "timestampSeconds": 2716,
+      "text": "太い筆が役立つと話す。"
+    },
+    {
+      "timestampSeconds": 2719,
+      "text": "その感想に賛同する。"
+    },
+    {
+      "timestampSeconds": 2721,
+      "text": "別の色を使うことを考える。"
+    },
+    {
+      "timestampSeconds": 3610,
+      "text": "残り時間について尋ねる。"
+    },
+    {
+      "timestampSeconds": 3612,
+      "text": "時間があると確認する。"
+    },
+    {
+      "timestampSeconds": 3616,
+      "text": "時間がなくても描くように急ぐと話す。"
+    },
+    {
+      "timestampSeconds": 4522,
+      "text": "絵が動く様子に期待する。"
+    },
+    {
+      "timestampSeconds": 5423,
+      "text": "青い色に変えることを冗談交じりに話す。"
+    },
+    {
+      "timestampSeconds": 8101,
+      "text": "活動に関する話題の多さに触れる。"
+    },
+    {
+      "timestampSeconds": 8102,
+      "text": "Adventにとって大きな週だと話す。"
+    },
+    {
+      "timestampSeconds": 8104,
+      "text": "今後も頑張ろうと声を掛ける。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=6F8Z7MngZCs",
+    "streamPublishedAt": "2024-01-31T04:19:04.000Z",
+    "articlePublishedAt": "2026-11-16T11:01:31Z",
+    "articleUpdatedAt": "2026-12-07T03:20:18.278078Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "Claims Analysis",
+      "summaryOneLine": "The analysis includes a variety of claims, ranging from expressing excitement and agreement to discussing specific topics and the quality of items.",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

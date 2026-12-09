@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_hhjr6-yozzm",
+  "slug": "mori-calliope-hhjr6-yozzm",
+  "videoId": "hhJR6-YozZM",
+  "title": "アニメソングと音楽制作を語る　カリオペの歌枠",
+  "originalTitle": "【KARAOKE】anime songs!! oh boy!!! #calliolive",
+  "originalUrl": "https://www.youtube.com/watch?v=hhJR6-YozZM",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2025-10-06T04:39:59.000Z",
+  "durationSeconds": 8842,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_mori_calliope",
+    "slug": "mori-calliope",
+    "displayName": "Mori Calliope"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "森カリオペがアニメソングを題材に歌う配信。制作中の映像について触れ、カバー曲の選び方や原曲の表現、好きなアニメについて話す。",
+  "summaryOneLine": "森カリオペがアニメソングを題材に歌う配信。制作中の映像について触れ、カバー曲の選び方や原曲の表現、好きなアニメについて話す。",
+  "keyPoints": [
+    "ミュージックビデオの制作進捗について話す。",
+    "カバーしたい曲について考える。",
+    "原曲の表現やアニメの視聴について語る。"
+  ],
+  "articleBodyHtml": "<p>森カリオペがアニメソングを題材に歌う配信。制作中の映像について触れ、カバー曲の選び方や原曲の表現、好きなアニメについて話す。</p>\n<h2>制作と選曲の話</h2>\n<p>10分台にはミュージックビデオの制作について新しい知らせを受けたと話す。20分台には歌いたいカバー曲があるものの、現時点では実現できないと説明する。当時の本人の発言として紹介し、未発表作品の内容や公開日を確定しない。</p>\n<h2>歌い方について考える</h2>\n<p>75分台には自分らしいアレンジを加える代わりに、原曲のかわいらしい音の表現を意識したと話す。アニメのオープニングを聴いたときの印象にも言及する。歌唱の合間の制作に関する会話を紹介し、歌詞や演奏内容の再現は行わない。</p>\n<h2>アニメの話題</h2>\n<p>105分台には鋼の錬金術師のアニメシリーズと楽曲について話す。BROTHERHOODの前半を視聴したことがあり、続きを見たいと語る。作品への関心を取り上げるもので、その後の視聴状況や配信予定は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=hhJR6-YozZM</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 608,
+      "text": "ミュージックビデオについて知らせを受けたと話す。"
+    },
+    {
+      "timestampSeconds": 1201,
+      "text": "選曲について話す。"
+    },
+    {
+      "timestampSeconds": 1208,
+      "text": "カバーしたい曲があると話す。"
+    },
+    {
+      "timestampSeconds": 1212,
+      "text": "現時点では実現できないと説明する。"
+    },
+    {
+      "timestampSeconds": 4501,
+      "text": "自分らしい表現を加えることについて話す。"
+    },
+    {
+      "timestampSeconds": 4506,
+      "text": "原曲の表現を意識することについて話す。"
+    },
+    {
+      "timestampSeconds": 4508,
+      "text": "原曲のかわいらしい音について話す。"
+    },
+    {
+      "timestampSeconds": 6302,
+      "text": "アニメシリーズの楽曲について話す。"
+    },
+    {
+      "timestampSeconds": 6307,
+      "text": "作品の前半を見たと話す。"
+    },
+    {
+      "timestampSeconds": 6309,
+      "text": "続きを見たいと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=hhJR6-YozZM",
+    "streamPublishedAt": "2025-10-06T04:39:59.000Z",
+    "articlePublishedAt": "2026-11-23T23:36:48Z",
+    "articleUpdatedAt": "2026-12-08T04:12:24.891466Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0ootopu1mbo",
+      "slug": "mori-calliope-0ootopu1mbo",
+      "videoId": "0OoToPU1Mbo",
+      "title": "偶然集まった仲間を一つの場へ　Calliope Moriの「hotel talk」が写した本番前夜",
+      "summaryOneLine": "performance内容の予想ではなく、偶然の集合、近況、期待を受け止めることで本番前夜の空気を作る配信設計を読める",
+      "streamType": "event",
+      "publishedAt": "2026-07-03T03:01:02.000Z",
+      "durationSeconds": 4862,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gekgtyjrvum",
+      "slug": "mori-calliope-gekgtyjrvum",
+      "videoId": "gEKGTYJRVUM",
+      "title": "仲間との掛け合いを楽しむ　カリオペの元祖ホロヨイ",
+      "summaryOneLine": "森カリオペが仲間を迎えて飲み物や食事を題材に会話する『元祖ホロヨイ』。音声を確認して交流を始め、音楽や食べ物について冗談を交える。",
+      "streamType": "other",
+      "publishedAt": "2026-06-06T10:32:02.000Z",
+      "durationSeconds": 5357,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ps5pxgjneq",
+      "slug": "mori-calliope-ps5pxgjneq",
+      "videoId": "-Ps5pxGJNEQ",
+      "title": "「遊びたい」は映像のどこから生まれる？　CalliopeとBijouのState of Play観察軸",
+      "summaryOneLine": "発表タイトルの一覧ではなく、二人が映像のどこを見て『遊びたい』へ判断を進めたかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-06-02T20:56:36.000Z",
+      "durationSeconds": 4836,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_5baoyp1eboi",
+      "slug": "mori-calliope-5baoyp1eboi",
+      "videoId": "5BaOYp1EBOI",
+      "title": "仲間と材料を準備してケーキを作る　カリオペのお菓子作りコラボ",
+      "summaryOneLine": "森カリオペが仲間とお菓子作りを行う配信。材料の受け渡しからクリームやソースの準備、ケーキの組み立てについての会話まで、共同作業の様子を取り上げる。",
+      "streamType": "other",
+      "publishedAt": "2026-05-24T02:02:01.000Z",
+      "durationSeconds": 8420,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_e7bp1efohh4",
+      "slug": "mori-calliope-e7bp1efohh4",
+      "videoId": "E7bP1EFoHh4",
+      "title": "ひなたの最新動向とファンへのメッセージ",
+      "summaryOneLine": "ひなたは暗い部屋にいる様子で、視聴者に向けて「wave」が見られないことや、以前の配信が短すぎたことを言及しています。",
+      "streamType": "other",
+      "publishedAt": "2026-05-12T03:59:58.000Z",
+      "durationSeconds": 475,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "short",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_6yexplzooyk",
+      "slug": "mori-calliope-6yexplzooyk",
+      "videoId": "6yEXpLzoOYk",
+      "title": "初めてのミニゲームに挑む　カリオペとモココのWarioWare 3Dコラボ",
+      "summaryOneLine": "森カリオペがモココ・アビスガードと『WarioWare: Move It!』を遊ぶ3Dコラボ配信。ゲームについての知識を確かめ、短い課題に取り組みながら互いに声を掛け合う。",
+      "streamType": "other",
+      "publishedAt": "2026-04-19T03:56:39.000Z",
+      "durationSeconds": 6483,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_v_cixv9ttrkm",
+  "slug": "irys-cixv9ttrkm",
+  "videoId": "_CIxv9TtRKM",
+  "title": "仲間との役割分担を楽しむ　IRySのDead by Daylightコラボ",
+  "originalTitle": "【Dead By Daylight Collab】Hope is coming for you #HololiveEnglish",
+  "originalUrl": "https://www.youtube.com/watch?v=_CIxv9TtRKM",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2021-10-28T06:38:23.000Z",
+  "durationSeconds": 9523,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_irys",
+    "slug": "irys",
+    "displayName": "IRyS"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "IRySがホロライブEnglishの仲間と『Dead by Daylight』を遊ぶ配信。ゲーム内の能力について説明を聞き、仲間の声を頼りに課題へ取り組む。",
+  "summaryOneLine": "IRySがホロライブEnglishの仲間と『Dead by Daylight』を遊ぶ配信。ゲーム内の能力について説明を聞き、仲間の声を頼りに課題へ取り組む。",
+  "keyPoints": [
+    "ゲーム内の能力や仲間との役割について話す。",
+    "発電機を見つけたことを伝える。",
+    "前回の失敗を繰り返さないよう声を掛け合う。"
+  ],
+  "articleBodyHtml": "<p>IRySがホロライブEnglishの仲間と『Dead by Daylight』を遊ぶ配信。ゲーム内の能力について説明を聞き、仲間の声を頼りに課題へ取り組む。</p>\n<h2>能力を確認する</h2>\n<p>10分台には仲間を回復したり見つけたりするための能力について説明する会話がある。能力の説明には多くの文章があることにも触れる。配信時点のゲーム内の説明であり、現在のゲーム仕様とは区別する。</p>\n<h2>仲間との連携</h2>\n<p>30分台には発電機を見つけたことを話す。60分台にはベールズを応援し、別の役割へ移ることについて会話する。異なる役割を担当する仲間と連携する場面として紹介する。</p>\n<h2>再挑戦への意欲</h2>\n<p>150分台には前回と同じ失敗はしたくないと話し、勝利を目指す気持ちを述べる。仲間と声を掛け合いながらゲームを進める配信の一場面であり、最終的な勝敗や具体的な得点、個別話者は確定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=_CIxv9TtRKM</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 604,
+      "text": "ゲーム内の回復に関係する能力を説明する。"
+    },
+    {
+      "timestampSeconds": 611,
+      "text": "仲間を見つける能力と説明文について話す。"
+    },
+    {
+      "timestampSeconds": 616,
+      "text": "試行錯誤について話す。"
+    },
+    {
+      "timestampSeconds": 1813,
+      "text": "発電機を見つけたと話す。"
+    },
+    {
+      "timestampSeconds": 3600,
+      "text": "ベールズに声を掛ける。"
+    },
+    {
+      "timestampSeconds": 3609,
+      "text": "別の部屋へ移ると話す。"
+    },
+    {
+      "timestampSeconds": 9005,
+      "text": "前回の失敗を繰り返さないと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=_CIxv9TtRKM",
+    "streamPublishedAt": "2021-10-28T06:38:23.000Z",
+    "articlePublishedAt": "2026-11-16T21:44:13Z",
+    "articleUpdatedAt": "2026-12-07T11:47:34.162506Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_1zom2tsqsry",
+      "slug": "irys-1zom2tsqsry",
+      "videoId": "1ZOM2TsqsrY",
+      "title": "「フルコンしたい、できない！」Hololive Dreamsで挑み続けたIRySのリズムゲーム配信",
+      "summaryOneLine": "約4時間半の配信からリズムゲーム挑戦の節目を追える",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T10:34:52.000Z",
+      "durationSeconds": 16740,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-whoqyb8dyo",
+      "slug": "irys-whoqyb8dyo",
+      "videoId": "-WHOqyb8dyo",
+      "title": "説明された「力」を走って調整する　IRySのRS50スポンサー配信",
+      "summaryOneLine": "製品仕様の要約ではなく、IRySが説明された機能を実際の運転でどう認識し、自分に合う強さへ調整したかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-05-03T03:00:41.000Z",
+      "durationSeconds": 11825,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4__3dh2j0eg",
+      "slug": "irys-4-3dh2j0eg",
+      "videoId": "4__3dh2J0eg",
+      "title": "IRyS、気ままな歌枠で選曲を楽しむ",
+      "summaryOneLine": "IRySが、喉をいたわりながら懐かしい曲や候補曲を気ままに歌い、視聴者とのやりとりを楽しんだ歌枠。",
+      "streamType": "other",
+      "publishedAt": "2026-02-01T16:55:22.000Z",
+      "durationSeconds": 8130,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-lom8web73c",
+      "slug": "irys-lom8web73c",
+      "videoId": "-loM8WEB73c",
+      "title": "自動編成に任せきらない　IRySが『CookieRun: Kingdom』初見で作ったチーム",
+      "summaryOneLine": "自動編成は完成した答えではなく、配置、回復、スキル優先、新キャラへの愛着をプレイヤーが調整する出発点だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-01-23T07:43:32.000Z",
+      "durationSeconds": 12729,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-01",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4mxhvhk5qbm",
+      "slug": "irys-4mxhvhk5qbm",
+      "videoId": "4mxHVHK5QbM",
+      "title": "2026年、スペインの伝統と新年の習慣",
+      "summaryOneLine": "2026年が来た。新年の祝いが行われている様子が確認されている。この年の新年は、多くの人々が楽しんでいる。",
+      "streamType": "other",
+      "publishedAt": "2025-12-31T15:49:17.000Z",
+      "durationSeconds": 9255,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_2zrj0zzzlz8",
+      "slug": "irys-2zrj0zzzlz8",
+      "videoId": "2zrJ0ZZzLz8",
+      "title": "IRySが「ゆるホロチームカート」で初の1位　16人で走った年末の『マリオカート ワールド』",
+      "summaryOneLine": "IRySが16人参加の「#ゆるホロチームカート」で『マリオカート ワールド』に挑戦。個人戦で自身初という1位を獲得し、チーム戦や雑談を経て新春ゲーム祭の告知まで進んだ。",
+      "streamType": "other",
+      "publishedAt": "2025-12-22T14:35:01.000Z",
+      "durationSeconds": 6861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

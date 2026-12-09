@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_v_xencynrd4q",
+  "slug": "hakos-baelz-xencynrd4q",
+  "videoId": "_XENcYnRd4Q",
+  "title": "動きをつなげて振り付けを練習　ベールズの3D Special Dance Program",
+  "originalTitle": "≪#BaeDDay2025≫ 3D Special Dance Program!!",
+  "originalUrl": "https://www.youtube.com/watch?v=_XENcYnRd4Q",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2025-02-28T04:24:02.000Z",
+  "durationSeconds": 4600,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズの3Dダンス企画。動きの説明を聞きながら練習し、複数の振り付けをつなげて速い部分にも取り組む。",
+  "summaryOneLine": "ハコス・ベールズの3Dダンス企画。動きの説明を聞きながら練習し、複数の振り付けをつなげて速い部分にも取り組む。",
+  "keyPoints": [
+    "バックスキップについての説明がある。",
+    "動きをつなげて練習する。",
+    "速い部分の振り付けについて相談する。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズの3Dダンス企画。動きの説明を聞きながら練習し、複数の振り付けをつなげて速い部分にも取り組む。</p>\n<h2>動きを覚える</h2>\n<p>10分台には腰や手の動き、バックスキップという動きについて説明する会話がある。ダンスの練習中に言葉で動きを確認する場面として紹介する。映像を直接確認していないため、正確な動作を再現する手順としては扱わない。</p>\n<h2>振り付けをつなぐ</h2>\n<p>15分台には次の部分へ進むことを話し、これまでの動きをつなげて練習する。カウントを数えながら取り組む会話が続く。20分台にも動きが合っているか確認し、視聴者には何が合っているか分からないかもしれないという冗談がある。</p>\n<h2>速い部分に取り組む</h2>\n<p>45分台には速い部分を先に練習しようと話し、以前に確認した動きについて相談する。複数の動きをつなげて振り付けを作っていく過程を紹介する。完成したダンスの精度や参加者それぞれの担当範囲は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=_XENcYnRd4Q</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 601,
+      "text": "腰の動きについて説明する。"
+    },
+    {
+      "timestampSeconds": 603,
+      "text": "手の動きについて説明する。"
+    },
+    {
+      "timestampSeconds": 609,
+      "text": "バックスキップについて話す。"
+    },
+    {
+      "timestampSeconds": 612,
+      "text": "スキップの動きについて説明する。"
+    },
+    {
+      "timestampSeconds": 905,
+      "text": "次の部分に移ると話す。"
+    },
+    {
+      "timestampSeconds": 909,
+      "text": "動きをつなげて試す案を出す。"
+    },
+    {
+      "timestampSeconds": 911,
+      "text": "カウントを数える。"
+    },
+    {
+      "timestampSeconds": 1209,
+      "text": "視聴者には何が合っているか分からないかもしれないと話す。"
+    },
+    {
+      "timestampSeconds": 2701,
+      "text": "速い部分から取り組む案を出す。"
+    },
+    {
+      "timestampSeconds": 2709,
+      "text": "動きの共通点について話す。"
+    },
+    {
+      "timestampSeconds": 2711,
+      "text": "以前の動きを確認する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=_XENcYnRd4Q",
+    "streamPublishedAt": "2025-02-28T04:24:02.000Z",
+    "articlePublishedAt": "2026-11-14T18:59:42Z",
+    "articleUpdatedAt": "2026-12-07T08:48:58.904182Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "日本語のフレーズに挑戦する　ベールズのHoloType",
+      "summaryOneLine": "ハコス・ベールズが『HoloType: Treasure Zombie Island』を遊ぶ配信。日本語について自分の感想を述べ、さまざまなフレーズを口にしながらゲームを進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "オレンジの砂糖漬けとチョコ作り　ベールズのバレンタイン配信",
+      "summaryOneLine": "ハコス・ベールズがバレンタインのチョコレート作りに取り組む手元カメラ配信。先に作るものを考え、調理に使う道具を確認しながら作業を進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_ukmae2isbng",
+  "slug": "hakos-baelz-ukmae2isbng",
+  "videoId": "uKmAe2isbNg",
+  "title": "色の組み合わせと制作時の工夫　ベールズの3Dアフタートーク",
+  "originalTitle": "≪3D AFTER-TALK≫ PowerPoint at the READY!",
+  "originalUrl": "https://www.youtube.com/watch?v=uKmAe2isbNg",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-10-02T04:16:55.000Z",
+  "durationSeconds": 7087,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズが3D企画を振り返るアフタートーク配信。ボードゲームから得た着想、色の組み合わせ、衣類の品質管理について制作時の考えを語る。",
+  "summaryOneLine": "ハコス・ベールズが3D企画を振り返るアフタートーク配信。ボードゲームから得た着想、色の組み合わせ、衣類の品質管理について制作時の考えを語る。",
+  "keyPoints": [
+    "ボードゲームから着想を得たと話す。",
+    "黄色と赤の配色について振り返る。",
+    "衣類の加工と品質管理について説明する。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズが3D企画を振り返るアフタートーク配信。ボードゲームから得た着想、色の組み合わせ、衣類の品質管理について制作時の考えを語る。</p>\n<h2>企画の着想</h2>\n<p>15分台にはボードゲームから着想を得たと話し、準備に時間が掛かる一方で遊ぶ時間が短いゲームについて会話する。企画を考えた際の発想として紹介し、具体的なボードゲーム名や制作物の仕様は断定しない。</p>\n<h2>色と演出の振り返り</h2>\n<p>30分台には相手のメインカラーが黄色で、自分は赤だが色の組み合わせが同じだと話す。45分台にはかわいらしい音楽に合わせた動きについて考えたことにも触れる。演出に対する本人の説明として紹介する。</p>\n<h2>衣類の品質管理</h2>\n<p>90分台には配送中に衣類の加工部分が引っ掛かる可能性や、個体ごとの仕上がりをそろえる難しさについて話す。襟の周辺の加工を均一にする案にも触れ、品質管理上の事情を説明する。具体的な商品仕様や販売条件は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=uKmAe2isbNg</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 901,
+      "text": "ボードゲームについて話す。"
+    },
+    {
+      "timestampSeconds": 902,
+      "text": "そこから着想を得たと話す。"
+    },
+    {
+      "timestampSeconds": 911,
+      "text": "準備に時間が掛かるゲームについて話す。"
+    },
+    {
+      "timestampSeconds": 1803,
+      "text": "黄色の比重について話す。"
+    },
+    {
+      "timestampSeconds": 1805,
+      "text": "相手のメインカラーが黄色だと話す。"
+    },
+    {
+      "timestampSeconds": 1807,
+      "text": "自身のメインカラーが赤だと話す。"
+    },
+    {
+      "timestampSeconds": 2711,
+      "text": "かわいらしい音楽について話す。"
+    },
+    {
+      "timestampSeconds": 5400,
+      "text": "配送中の引っ掛かりについて説明する。"
+    },
+    {
+      "timestampSeconds": 5404,
+      "text": "加工のばらつきと品質管理について話す。"
+    },
+    {
+      "timestampSeconds": 5408,
+      "text": "個体ごとの均一性を保つ難しさに触れる。"
+    },
+    {
+      "timestampSeconds": 5414,
+      "text": "襟の周辺の加工案について話す。"
+    },
+    {
+      "timestampSeconds": 5418,
+      "text": "均一な仕上がりにする案について話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=uKmAe2isbNg",
+    "streamPublishedAt": "2023-10-02T04:16:55.000Z",
+    "articlePublishedAt": "2026-11-05T03:14:06Z",
+    "articleUpdatedAt": "2026-12-07T08:43:05.134689Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "日本語のフレーズに挑戦する　ベールズのHoloType",
+      "summaryOneLine": "ハコス・ベールズが『HoloType: Treasure Zombie Island』を遊ぶ配信。日本語について自分の感想を述べ、さまざまなフレーズを口にしながらゲームを進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "オレンジの砂糖漬けとチョコ作り　ベールズのバレンタイン配信",
+      "summaryOneLine": "ハコス・ベールズがバレンタインのチョコレート作りに取り組む手元カメラ配信。先に作るものを考え、調理に使う道具を確認しながら作業を進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

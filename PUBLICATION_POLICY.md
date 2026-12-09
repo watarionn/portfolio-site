@@ -58,11 +58,11 @@ The portfolio shell must not link to `/CHARACTER/` or expose the former characte
 
 ## HoloScope reviewed public shell and release data
 
-HoloScope retains an exact 86-file reviewed application shell under `services/holoscope/public/**`. Stage 9 re-reviewed the home presentation and route precedence while preserving that shell boundary; the approved public tree remains `91ad6e1661ecc4136dcc1a682c337b83e543b3f5`.
+HoloScope retains an exact 87-file reviewed application shell under `services/holoscope/public/**`. The December 4 emergency Japanese revision campaign uses the previously approved signed immutable release hold gate and application binding. The current reviewed public tree is `f4b6133eab331a3d7db31e799c5d20dd3be2f095`. The source lock remains exact; this metadata correction does not change the deployed shell, hold scope or signing authority.
 
 Reviewed immutable release data is versioned separately under `services/holoscope/release/**`. It may contain only the active pointer and an explicitly reviewed release package produced by the private Phase 7 publication pipeline. `config/holoscope-release.json` declares the active release, verified private-source commit, fallback allowlist, and public sidecars. `tools/validate_holoscope_release.py` verifies the pointer, release manifest, exact file inventory, byte sizes, and SHA-256 hashes before deployment.
 
-`tools/build_deployment.py` keeps source ownership separate: the 86-file shell is copied normally, then the reviewed release is overlaid into `/holoscope/data`, `/holoscope/releases`, feeds, and sitemap paths. The deployment artifact must not contain `/holoscope/data/operations/**`. Formal source, transcripts, evidence ledgers, review metadata, operator tooling, mutable runtime state, local admin configuration, credentials, and private deployment material remain outside the public repository.
+`tools/build_deployment.py` keeps source ownership separate: the 87-file shell is copied normally, then the reviewed release is overlaid into `/holoscope/data`, `/holoscope/releases`, feeds, and sitemap paths. The deployment artifact must not contain `/holoscope/data/operations/**`. Formal source, transcripts, evidence ledgers, review metadata, operator tooling, mutable runtime state, local admin configuration, credentials, and private deployment material remain outside the public repository.
 
 ## SHISHA reviewed public viewer
 

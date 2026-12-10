@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_gsqt3liytvi",
+  "slug": "mori-calliope-gsqt3liytvi",
+  "videoId": "gSqt3LiytVI",
+  "title": "日本語で接客に挑戦　カリオペの僕、アルバイトォォ！！",
+  "originalTitle": "【僕、アルバイトォォ！！】日本語で頑張りたい！！チャレンジ！！ (Japanese Stream) #hololiveenglish",
+  "originalUrl": "https://www.youtube.com/watch?v=gSqt3LiytVI",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-07-17T13:58:52.000Z",
+  "durationSeconds": 6516,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_mori_calliope",
+    "slug": "mori-calliope",
+    "displayName": "Mori Calliope"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "森カリオペが日本語で『僕、アルバイトォォ！！』を遊ぶ配信。ゲーム内のコンビニで接客する役柄に取り組み、音楽活動についても日本語で話す。",
+  "summaryOneLine": "森カリオペが日本語で『僕、アルバイトォォ！！』を遊ぶ配信。ゲーム内のコンビニで接客する役柄に取り組み、音楽活動についても日本語で話す。",
+  "keyPoints": [
+    "ゲーム内の店員として日本語で会話する。",
+    "来店する客やゲーム中の出来事に反応する。",
+    "楽曲のダンス動画と日本のファンについて語る。"
+  ],
+  "articleBodyHtml": "<p>森カリオペが日本語で『僕、アルバイトォォ！！』を遊ぶ配信。ゲーム内のコンビニで接客する役柄に取り組み、音楽活動についても日本語で話す。</p>\n<h2>日本語でゲームを始める</h2>\n<p>15分台にはゲーム内で今日からよろしくという言葉を読み、店員としての会話を始める。25分台には何か買うか尋ね、多くの客が来たことを喜ぶ。日本語でゲームを遊ぶ企画として取り上げ、現実の接客業務とは区別する。</p>\n<h2>ゲームを進めながら会話</h2>\n<p>45分台には少しずつ上手になっているという感想を述べる。50分台にはゲーム中のコンサートやピアノについて会話する。日本語で反応を伝えながら遊ぶ一場面として紹介し、実際の上達度や最終成績は断定しない。</p>\n<h2>音楽活動と視聴者への感謝</h2>\n<p>75分台には楽曲のダンスを短い動画として投稿したことを話す。105分台には主に英語で配信していることに触れながら、日本のファンが来てくれることへの感謝を伝える。106分台には楽しかったと振り返り、視聴者に感謝する。当時の発言を紹介し、現在の投稿状況や視聴者数は確定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=gSqt3LiytVI</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 909,
+      "text": "ゲーム内の仕事を始める挨拶について話す。"
+    },
+    {
+      "timestampSeconds": 1505,
+      "text": "何か買うか尋ねる。"
+    },
+    {
+      "timestampSeconds": 1507,
+      "text": "多くの客が来ていることに反応する。"
+    },
+    {
+      "timestampSeconds": 2705,
+      "text": "少しずつ上手になっていると話す。"
+    },
+    {
+      "timestampSeconds": 3009,
+      "text": "コンサートについて話す。"
+    },
+    {
+      "timestampSeconds": 3013,
+      "text": "穏やかな雰囲気について感想を述べる。"
+    },
+    {
+      "timestampSeconds": 4506,
+      "text": "楽曲のダンス動画を投稿したと話す。"
+    },
+    {
+      "timestampSeconds": 4510,
+      "text": "短い動画の投稿先について話す。"
+    },
+    {
+      "timestampSeconds": 6301,
+      "text": "日本のファンについて感想を述べる。"
+    },
+    {
+      "timestampSeconds": 6307,
+      "text": "主に英語で話していることに触れる。"
+    },
+    {
+      "timestampSeconds": 6408,
+      "text": "楽しかったと振り返る。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=gSqt3LiytVI",
+    "streamPublishedAt": "2024-07-17T13:58:52.000Z",
+    "articlePublishedAt": "2026-11-22T16:05:07Z",
+    "articleUpdatedAt": "2026-12-08T03:29:42.492755Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0ootopu1mbo",
+      "slug": "mori-calliope-0ootopu1mbo",
+      "videoId": "0OoToPU1Mbo",
+      "title": "偶然集まった仲間を一つの場へ　Calliope Moriの「hotel talk」が写した本番前夜",
+      "summaryOneLine": "performance内容の予想ではなく、偶然の集合、近況、期待を受け止めることで本番前夜の空気を作る配信設計を読める",
+      "streamType": "event",
+      "publishedAt": "2026-07-03T03:01:02.000Z",
+      "durationSeconds": 4862,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gekgtyjrvum",
+      "slug": "mori-calliope-gekgtyjrvum",
+      "videoId": "gEKGTYJRVUM",
+      "title": "仲間との掛け合いを楽しむ　カリオペの元祖ホロヨイ",
+      "summaryOneLine": "森カリオペが仲間を迎えて飲み物や食事を題材に会話する『元祖ホロヨイ』。音声を確認して交流を始め、音楽や食べ物について冗談を交える。",
+      "streamType": "other",
+      "publishedAt": "2026-06-06T10:32:02.000Z",
+      "durationSeconds": 5357,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ps5pxgjneq",
+      "slug": "mori-calliope-ps5pxgjneq",
+      "videoId": "-Ps5pxGJNEQ",
+      "title": "「遊びたい」は映像のどこから生まれる？　CalliopeとBijouのState of Play観察軸",
+      "summaryOneLine": "発表タイトルの一覧ではなく、二人が映像のどこを見て『遊びたい』へ判断を進めたかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-06-02T20:56:36.000Z",
+      "durationSeconds": 4836,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_5baoyp1eboi",
+      "slug": "mori-calliope-5baoyp1eboi",
+      "videoId": "5BaOYp1EBOI",
+      "title": "仲間と材料を準備してケーキを作る　カリオペのお菓子作りコラボ",
+      "summaryOneLine": "森カリオペが仲間とお菓子作りを行う配信。材料の受け渡しからクリームやソースの準備、ケーキの組み立てについての会話まで、共同作業の様子を取り上げる。",
+      "streamType": "other",
+      "publishedAt": "2026-05-24T02:02:01.000Z",
+      "durationSeconds": 8420,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_e7bp1efohh4",
+      "slug": "mori-calliope-e7bp1efohh4",
+      "videoId": "E7bP1EFoHh4",
+      "title": "ひなたの最新動向とファンへのメッセージ",
+      "summaryOneLine": "ひなたは暗い部屋にいる様子で、視聴者に向けて「wave」が見られないことや、以前の配信が短すぎたことを言及しています。",
+      "streamType": "other",
+      "publishedAt": "2026-05-12T03:59:58.000Z",
+      "durationSeconds": 475,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "short",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_6yexplzooyk",
+      "slug": "mori-calliope-6yexplzooyk",
+      "videoId": "6yEXpLzoOYk",
+      "title": "初めてのミニゲームに挑む　カリオペとモココのWarioWare 3Dコラボ",
+      "summaryOneLine": "森カリオペがモココ・アビスガードと『WarioWare: Move It!』を遊ぶ3Dコラボ配信。ゲームについての知識を確かめ、短い課題に取り組みながら互いに声を掛け合う。",
+      "streamType": "other",
+      "publishedAt": "2026-04-19T03:56:39.000Z",
+      "durationSeconds": 6483,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

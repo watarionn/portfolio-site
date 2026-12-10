@@ -1,0 +1,276 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_fmddzj5y-yw",
+  "slug": "ninomae-inanis-fmddzj5y-yw",
+  "videoId": "FmdDZj5y-Yw",
+  "title": "イナニスらの『マリオカート8 デラックス』、仲間との対戦と大会への期待",
+  "originalTitle": "【Mario Kart 8DX】  DORITO DORIFUTO I'm Running Out of Titles",
+  "originalUrl": "https://www.youtube.com/watch?v=FmdDZj5y-Yw",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2022-08-09T20:09:54.000Z",
+  "durationSeconds": 3758,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖らは『マリオカート8 デラックス』で対戦し、アイテムや順位について言葉を交わしながら、仲間とのレースを楽しんだ。",
+  "summaryOneLine": "一伊那尓栖らは『マリオカート8 デラックス』で対戦し、アイテムや順位について言葉を交わしながら、仲間とのレースを楽しんだ。",
+  "keyPoints": [
+    "バナナやドリフト、順位を話題にする。",
+    "仲間を待ちながらレースを続ける。",
+    "部門を越えた大会への期待や終盤の順位変動について話す。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖らは『マリオカート8 デラックス』で対戦し、アイテムや順位について言葉を交わしながら、仲間とのレースを楽しんだ。</p>\n<h2>アイテムと順位をめぐる会話</h2>\n<p>17分台には当日の練習について話し、19分台にはバナナの持ち主について冗談を交わす。23分台にはドリフトへの反応があり、24分台には三位だったという発言も出た。アイテムの影響やレース中の操作について、参加者が互いに声を掛け合っていた。</p>\n<h2>仲間を待ちながら次のレースへ</h2>\n<p>29分台には通信の問題に触れる会話があり、もう一度レースを行って仲間の復帰を待とうと話す。30分台には親善レースだと述べ、コースの選択についても相談した。38分台にはホロライブENやID、日本のメンバーも参加する大会への期待を話す場面があった。実際の大会開催が決まったという意味ではなく、配信中の希望として紹介する。</p>\n<h2>最後まで変動する順位</h2>\n<p>48分台には一位のトロフィーを話題にし、51分台には甲羅の音に反応する。1時間ごろには終了直前までの順位について質問し、キノコを使ったという返答が続く。配信全体の順位や各参加者の成績を断定せず、レース中に変化する展開と会話を紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=FmdDZj5y-Yw</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 1053,
+      "text": "当日の練習について話す。"
+    },
+    {
+      "timestampSeconds": 1149,
+      "text": "バナナについて冗談を交わす。"
+    },
+    {
+      "timestampSeconds": 1155,
+      "text": "自分のバナナに触れたのではないかと話す。"
+    },
+    {
+      "timestampSeconds": 1159,
+      "text": "バナナの持ち主を尋ねる。"
+    },
+    {
+      "timestampSeconds": 1427,
+      "text": "ドリフトに反応する。"
+    },
+    {
+      "timestampSeconds": 1461,
+      "text": "三位についての発言。"
+    },
+    {
+      "timestampSeconds": 1752,
+      "text": "通信の問題に触れながらレースを相談する。"
+    },
+    {
+      "timestampSeconds": 1758,
+      "text": "次のレースを行い仲間を待つことを提案する。"
+    },
+    {
+      "timestampSeconds": 1820,
+      "text": "親善レースだと話す。"
+    },
+    {
+      "timestampSeconds": 1829,
+      "text": "新旧のコースについて話す。"
+    },
+    {
+      "timestampSeconds": 2319,
+      "text": "他部門のメンバーも参加する大会を想像する。"
+    },
+    {
+      "timestampSeconds": 2934,
+      "text": "一位のトロフィーに言及する。"
+    },
+    {
+      "timestampSeconds": 3107,
+      "text": "甲羅の音に反応する。"
+    },
+    {
+      "timestampSeconds": 3639,
+      "text": "終了直前の順位について質問する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=FmdDZj5y-Yw",
+    "streamPublishedAt": "2022-08-09T20:09:54.000Z",
+    "articlePublishedAt": "2026-11-20T18:07:24Z",
+    "articleUpdatedAt": "2026-12-09T07:07:11.212941Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "イナニスとカリオペのRHINOSHIELDコラボ紹介、スマートフォンケースのデザインへの関心",
+      "summaryOneLine": "一伊那尓栖と森カリオペは、提供表記のあるRHINOSHIELDとのコラボ配信で、スマートフォンケースをグッズにする際の難しさやデザインの選択について話した。",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

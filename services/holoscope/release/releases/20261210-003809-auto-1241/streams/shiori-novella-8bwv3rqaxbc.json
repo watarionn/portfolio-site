@@ -1,0 +1,286 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_8bwv3rqaxbc",
+  "slug": "shiori-novella-8bwv3rqaxbc",
+  "videoId": "8bwV3rQAXBc",
+  "title": "シオリらの『BIGFOOT』、足跡の調査とプレイヤーによる役割変更",
+  "originalTitle": "【Bigfoot】Time to Hunt Down Some Big Feet, See?",
+  "originalUrl": "https://www.youtube.com/watch?v=8bwV3rQAXBc",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-03-07T03:57:36.000Z",
+  "durationSeconds": 5458,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_shiori_novella",
+    "slug": "shiori-novella",
+    "displayName": "Shiori Novella"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "シオリ・ノヴェラらは『BIGFOOT』の協力配信で、足跡やカメラを使った探索について相談し、参加者がビッグフット役を担当する遊び方も考えた。",
+  "summaryOneLine": "シオリ・ノヴェラらは『BIGFOOT』の協力配信で、足跡やカメラを使った探索について相談し、参加者がビッグフット役を担当する遊び方も考えた。",
+  "keyPoints": [
+    "森で足跡などの手掛かりを探す。",
+    "撮影用と監視用のカメラについて相談する。",
+    "参加者がビッグフット役を担当する遊び方を考える。"
+  ],
+  "articleBodyHtml": "<p>シオリ・ノヴェラらは『BIGFOOT』の協力配信で、足跡やカメラを使った探索について相談し、参加者がビッグフット役を担当する遊び方も考えた。</p>\n<h2>森で手掛かりを探す</h2>\n<p>6分台には森にいるビッグフットを探すというゲームの目標について説明する。7分台には足跡の写真を撮ることが話題となり、9分台には足跡やカメラの有無について参加者同士で確認した。</p>\n<h2>撮影用と監視用のカメラ</h2>\n<p>11分台には足跡を見つけて写真を撮ろうとするものの、持っているカメラでは設置する操作が表示されるという会話がある。撮影用のカメラと監視用のカメラについて相談し、19分台には監視用のカメラを増やすことや、手掛かりを探すことについて話した。</p>\n<h2>参加者がビッグフット役になる案</h2>\n<p>31分台にはゲーム内の自動操作のビッグフットを無効にし、参加者の一人が担当できるか尋ねる会話がある。34分台にはビジューがビッグフット役だと話す場面があり、52分台には複数のビッグフットと一人の生存者という架空の組み合わせを想像する会話も交わされた。ゲーム内の役割や探索について紹介するもので、実際の勝敗や現行仕様は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=8bwV3rQAXBc</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 393,
+      "text": "森にいるビッグフットを探すゲームの目標に触れる。"
+    },
+    {
+      "timestampSeconds": 457,
+      "text": "足跡の写真について話す。"
+    },
+    {
+      "timestampSeconds": 569,
+      "text": "足跡とカメラの有無を確認する。"
+    },
+    {
+      "timestampSeconds": 671,
+      "text": "足跡を撮影する方法を尋ねる。"
+    },
+    {
+      "timestampSeconds": 677,
+      "text": "カメラを設置する操作について話す。"
+    },
+    {
+      "timestampSeconds": 682,
+      "text": "撮影用カメラについて相談する。"
+    },
+    {
+      "timestampSeconds": 690,
+      "text": "監視用カメラかどうか確認する。"
+    },
+    {
+      "timestampSeconds": 1145,
+      "text": "カメラを増やす案を出す。"
+    },
+    {
+      "timestampSeconds": 1148,
+      "text": "カメラの設置について話す。"
+    },
+    {
+      "timestampSeconds": 1159,
+      "text": "手掛かりを見つけたいと話す。"
+    },
+    {
+      "timestampSeconds": 1919,
+      "text": "自動操作のビッグフットを無効にできるか尋ねる。"
+    },
+    {
+      "timestampSeconds": 1921,
+      "text": "参加者がビッグフット役になれるか相談する。"
+    },
+    {
+      "timestampSeconds": 1929,
+      "text": "ビッグフット役について尋ねる。"
+    },
+    {
+      "timestampSeconds": 1931,
+      "text": "その役を担当できるという会話。"
+    },
+    {
+      "timestampSeconds": 2086,
+      "text": "ビジューがビッグフット役であると話す。"
+    },
+    {
+      "timestampSeconds": 3137,
+      "text": "複数のビッグフットという案を話す。"
+    },
+    {
+      "timestampSeconds": 3151,
+      "text": "複数のビッグフットと一人の生存者を想像する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=8bwV3rQAXBc",
+    "streamPublishedAt": "2024-03-07T03:57:36.000Z",
+    "articlePublishedAt": "2026-11-13T16:52:57Z",
+    "articleUpdatedAt": "2026-12-10T00:22:29.110215Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_1fnun8pc9pa",
+      "slug": "shiori-novella-1fnun8pc9pa",
+      "videoId": "1fNUN8pC9PA",
+      "title": "飛行機は「空を飛ぶ列車」？Shioriが『Denshattack!』の世界設定に注目",
+      "summaryOneLine": "3時間超の配信から、列車アクションの背後にある災害後の世界設定へShioriの関心が向いた約1分の場面を追える",
+      "streamType": "game",
+      "publishedAt": "2026-07-20T19:55:37.000Z",
+      "durationSeconds": 11484,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1gcsfs7zfko",
+      "slug": "shiori-novella-1gcsfs7zfko",
+      "videoId": "1GcsFS7zfko",
+      "title": "仲間に助けられても、自分で戦いたい　ShioriのDark Souls 2協力プレイ",
+      "summaryOneLine": "攻略順の再話ではなく、協力者の強さを調整してでも自分の挑戦を残し、参加機会を分けるShioriの配信の仕方が分かる",
+      "streamType": "game",
+      "publishedAt": "2026-01-27T02:47:14.000Z",
+      "durationSeconds": 20020,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-01",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-eup_sxh20y",
+      "slug": "shiori-novella-eup-sxh20y",
+      "videoId": "-eUP_SxH20Y",
+      "title": "勝てる編成と残したい仲間のあいだで　ShioriのDigimonパーティ再設計",
+      "summaryOneLine": "編成判断が単なる強さ順ではなく、属性の重複、行動順、回復制限、育成待ち、仲間への愛着を状況ごとに調整する作業だと分かる",
+      "streamType": "game",
+      "publishedAt": "2025-11-20T02:38:07.000Z",
+      "durationSeconds": 18952,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-11",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0l5x0tzyykw",
+      "slug": "shiori-novella-0l5x0tzyykw",
+      "videoId": "0L5X0TZYyKw",
+      "title": "戻れる道を先に作る　Shioriの『Cronos: The New Dawn』資源管理",
+      "summaryOneLine": "恐怖への反応ではなく、戻れる状態を先に作ることで探索の損失を抑える判断の連鎖を読める",
+      "streamType": "game",
+      "publishedAt": "2025-10-02T01:48:43.000Z",
+      "durationSeconds": 16803,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-10",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_273i3ui7ulg",
+      "slug": "shiori-novella-273i3ui7ulg",
+      "videoId": "273I3ui7uLg",
+      "title": "Monster Hunter: WildsでCharge Bladeに挑戦　複雑な操作を実戦で少しずつ確認",
+      "summaryOneLine": "長時間配信の中から、Charge Bladeを初めて本格的に触る場面と、試行錯誤しながら操作感を掴んでいく過程を短く追える",
+      "streamType": "game",
+      "publishedAt": "2025-03-14T04:38:59.000Z",
+      "durationSeconds": 12716,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-03",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1vsev3wqkgq",
+      "slug": "shiori-novella-1vsev3wqkgq",
+      "videoId": "1VsEV3wQKGQ",
+      "title": "注文と厨房が混線する　Shioriたちの「FastFood Simulator」配信",
+      "summaryOneLine": "複数人の会話が交差する配信を、開店時の役割、注文の混線、難易度変更、ドライブスルーとフライドポテトの導入として追いやすく整理できる",
+      "streamType": "game",
+      "publishedAt": "2025-02-11T04:15:00.000Z",
+      "durationSeconds": 7925,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

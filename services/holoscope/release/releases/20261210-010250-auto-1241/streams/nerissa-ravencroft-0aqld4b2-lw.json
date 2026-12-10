@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_0aqld4b2_lw",
+  "slug": "nerissa-ravencroft-0aqld4b2-lw",
+  "videoId": "0aQLD4B2_lw",
+  "title": "仲間とゲームの仕組みを確認する　ネリッサのTerraria準備配信",
+  "originalTitle": "【Terraria】Preparing for Wall of Flesh (Open VC and world) 🎼",
+  "originalUrl": "https://www.youtube.com/watch?v=0aQLD4B2_lw",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-10-14T03:57:43.000Z",
+  "durationSeconds": 13393,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_nerissa_ravencroft",
+    "slug": "nerissa-ravencroft",
+    "displayName": "Nerissa Ravencroft"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ネリッサ・レイヴンクロフトが『Terraria』を遊ぶ配信。元タイトルではウォール・オブ・フレッシュに向けた準備を掲げ、仲間と表示やゲームの進行、資材について会話する。",
+  "summaryOneLine": "ネリッサ・レイヴンクロフトが『Terraria』を遊ぶ配信。元タイトルではウォール・オブ・フレッシュに向けた準備を掲げ、仲間と表示やゲームの進行、資材について会話する。",
+  "keyPoints": [
+    "ゲーム内の色付きの旗について確認する。",
+    "ゲームの進行や以前のプレイ経験を話す。",
+    "仲間から受け取った資材に感謝する。"
+  ],
+  "articleBodyHtml": "<p>ネリッサ・レイヴンクロフトが『Terraria』を遊ぶ配信。元タイトルではウォール・オブ・フレッシュに向けた準備を掲げ、仲間と表示やゲームの進行、資材について会話する。</p>\n<h2>画面表示について相談する</h2>\n<p>20分台には白や赤、緑などの色付きの旗について説明し、相手が見えているか確認する。45分台には新たなボスが登場することについて会話する。ゲーム内の仕組みを話し合う場面として紹介し、現在の仕様や実際の進行状態は断定しない。</p>\n<h2>これまでのプレイを振り返る</h2>\n<p>90分台には配信外でも長く遊んだという発言があり、配信でも遊んでいたか尋ねる会話が続く。105分台にはユニコーンというゲーム内の存在について確認する。ゲームを理解する過程に注目し、個々の発言者や攻略の完了は確定しない。</p>\n<h2>資材についての交流</h2>\n<p>120分台には仲間からコバルトを受け取ったと話し、感謝を伝える。135分台には宝物や鉱石の場所を示すゲーム内の説明に言及する。仮想空間での共同作業として紹介し、現実の採掘や資材の売買とは区別する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=0aQLD4B2_lw</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 1203,
+      "text": "色付きの旗について説明する。"
+    },
+    {
+      "timestampSeconds": 1211,
+      "text": "表示が見えているか尋ねる。"
+    },
+    {
+      "timestampSeconds": 2702,
+      "text": "新しいボスについて話す。"
+    },
+    {
+      "timestampSeconds": 5404,
+      "text": "配信外でも遊んでいたと話す。"
+    },
+    {
+      "timestampSeconds": 5408,
+      "text": "配信でも遊んでいたか尋ねる。"
+    },
+    {
+      "timestampSeconds": 5411,
+      "text": "配信でも遊んだと答える。"
+    },
+    {
+      "timestampSeconds": 6303,
+      "text": "ゲーム内のユニコーンについて尋ねる。"
+    },
+    {
+      "timestampSeconds": 7201,
+      "text": "コバルトを受け取ったと話す。"
+    },
+    {
+      "timestampSeconds": 7203,
+      "text": "仲間に感謝する。"
+    },
+    {
+      "timestampSeconds": 8106,
+      "text": "宝物と鉱石の場所についての説明を読む。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=0aQLD4B2_lw",
+    "streamPublishedAt": "2023-10-14T03:57:43.000Z",
+    "articlePublishedAt": "2026-10-31T11:17:29Z",
+    "articleUpdatedAt": "2026-12-08T04:12:25.240732Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0wxjd02p9ii",
+      "slug": "nerissa-ravencroft-0wxjd02p9ii",
+      "videoId": "0WXjD02P9II",
+      "title": "5時間の巻き戻りを「次の一手」へ　Nerissa RavencroftのWind Waker実況",
+      "summaryOneLine": "作品の筋を再話せず、長時間配信の大きな失敗後に配信者が操作と次行動をどう取り戻すかを読める",
+      "streamType": "game",
+      "publishedAt": "2026-07-20T00:55:13.000Z",
+      "durationSeconds": 19250,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gsewuabybyk",
+      "slug": "nerissa-ravencroft-gsewuabybyk",
+      "videoId": "GSEWUAbybyk",
+      "title": "ネル・ラヴェンクロフト、『ルイージマンション』で幽霊退治　大金を集めてマリオ救出へ",
+      "summaryOneLine": "喉の痛みを抱えつつ『ルイージマンション』を進め、ブーやクッパと戦ってマリオを救出する。",
+      "streamType": "other",
+      "publishedAt": "2026-05-16T00:55:11.000Z",
+      "durationSeconds": 8414,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gyg3rx9-d68",
+      "slug": "nerissa-ravencroft-gyg3rx9-d68",
+      "videoId": "gYg3rX9-d68",
+      "title": "Super Mario Galaxy Playthrough and Related Discussions",
+      "summaryOneLine": "The character is asked to choose a favorite snack, but the other person ignores the question.",
+      "streamType": "other",
+      "publishedAt": "2026-04-26T00:58:12.000Z",
+      "durationSeconds": 10275,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-fyftew0lwm",
+      "slug": "nerissa-ravencroft-fyftew0lwm",
+      "videoId": "-FyFTEw0lwM",
+      "title": "「Charが気になる」から宇宙世紀へ　Nerissaの『Gundam The Origin』watchalong",
+      "summaryOneLine": "作品の筋書き要約ではなく、知識がない状態からシリーズへ入るときに、人物への関心、分からない用語への質問、感情の追跡をどう足場にできるかが分かる",
+      "streamType": "other",
+      "publishedAt": "2026-04-11T00:55:34.000Z",
+      "durationSeconds": 27709,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1p-b4c7twsu",
+      "slug": "nerissa-ravencroft-1p-b4c7twsu",
+      "videoId": "1p-b4c7TwsU",
+      "title": "1回でSSR3人、それでも持ち帰れない　NerissaがStarSaviorで「ガチャを回す喜び」を満喫",
+      "summaryOneLine": "約1時間の案件配信から、Nerissaの大当たりガチャと、自分のアカウントではないことへの惜しさ、ゲームへの興味までをまとめて追える",
+      "streamType": "game",
+      "publishedAt": "2026-04-03T02:55:22.000Z",
+      "durationSeconds": 3935,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_etz38heocrg",
+      "slug": "nerissa-ravencroft-etz38heocrg",
+      "videoId": "eTZ38hEOCrg",
+      "title": "Speaker's Unique Use of 'Alack' and Interactions with Fuwawa",
+      "summaryOneLine": "The speaker claims to be the only person who uses the word 'alack'. This assertion is supported by multiple statements, including 'because who the fuck says alack', 'me', 'that's who', and 'I'm the only person in the world'. These quotes indicate a strong personal identification with the word 'alack', suggesting that the speaker views its use as a distinctive trait.",
+      "streamType": "other",
+      "publishedAt": "2026-03-29T00:55:10.000Z",
+      "durationSeconds": 4571,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_nerissa_ravencroft",
+        "slug": "nerissa-ravencroft",
+        "displayName": "Nerissa Ravencroft"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

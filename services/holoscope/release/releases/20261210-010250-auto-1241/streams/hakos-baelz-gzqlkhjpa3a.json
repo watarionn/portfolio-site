@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_gzqlkhjpa3a",
+  "slug": "hakos-baelz-gzqlkhjpa3a",
+  "videoId": "gzQLKhJpA3A",
+  "title": "配信機材とVTuberの活動を紹介　ベールズのSTREAMING 101",
+  "originalTitle": "≪STREAMING 101≫ Vtuber Edumacation with the Hakos Baelz #MSIVtubing #MSIStreamerHub",
+  "originalUrl": "https://www.youtube.com/watch?v=gzQLKhJpA3A",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-12-07T06:45:32.000Z",
+  "durationSeconds": 3919,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズがMSIの提供に関する紹介を交え、VTuberの活動や配信に使うPC機材について話す配信。活動を始めた頃の経験や、予算に応じた機材選びについても語る。",
+  "summaryOneLine": "ハコス・ベールズがMSIの提供に関する紹介を交え、VTuberの活動や配信に使うPC機材について話す配信。活動を始めた頃の経験や、予算に応じた機材選びについても語る。",
+  "keyPoints": [
+    "提供への感謝を伝え、PC部品を紹介する。",
+    "VTuberの活動と制作を始めた頃の経験を話す。",
+    "予算と将来の機材更新について考える。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズがMSIの提供に関する紹介を交え、VTuberの活動や配信に使うPC機材について話す配信。活動を始めた頃の経験や、予算に応じた機材選びについても語る。</p>\n<h2>配信とPC部品の紹介</h2>\n<p>5分台には配信への提供に感謝を伝え、MSIについて話す。10分台にはメモリー、ストレージ、電源、ケースなどのPC部品を挙げる。提供付きの配信として紹介し、特定製品の購入を勧める記事にはしない。</p>\n<h2>VTuberの活動と自身の経験</h2>\n<p>15分台には仮想のアバターと人との交流を組み合わせた活動としてVTuberを説明する。30分台にはコンテンツ制作を始めた頃を振り返り、当時使っていた機材の故障について話す。</p>\n<h2>機材選びと更新</h2>\n<p>60分台には現在持っている機材と予算によって選択が変わると話し、長期的な更新費用についても考える。配信当時の説明として扱い、現在の製品価格、性能比較、必要スペックを保証するものではない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=gzQLKhJpA3A</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 311,
+      "text": "提供への感謝を伝える。"
+    },
+    {
+      "timestampSeconds": 315,
+      "text": "MSIについて話す。"
+    },
+    {
+      "timestampSeconds": 601,
+      "text": "PCの部品を列挙する。"
+    },
+    {
+      "timestampSeconds": 903,
+      "text": "VTuberについて説明する。"
+    },
+    {
+      "timestampSeconds": 906,
+      "text": "アバターと人との交流について説明する。"
+    },
+    {
+      "timestampSeconds": 1801,
+      "text": "制作を始めた頃を振り返る。"
+    },
+    {
+      "timestampSeconds": 1806,
+      "text": "当時の機材の故障について話す。"
+    },
+    {
+      "timestampSeconds": 1815,
+      "text": "故障後も使っていたことを話す。"
+    },
+    {
+      "timestampSeconds": 3605,
+      "text": "機材の長期利用について話す。"
+    },
+    {
+      "timestampSeconds": 3613,
+      "text": "現在の機材と予算による違いを説明する。"
+    },
+    {
+      "timestampSeconds": 3619,
+      "text": "安定した機材と長期的な費用について話す。"
+    },
+    {
+      "timestampSeconds": 3623,
+      "text": "更新頻度について説明する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=gzQLKhJpA3A",
+    "streamPublishedAt": "2023-12-07T06:45:32.000Z",
+    "articlePublishedAt": "2026-11-05T23:48:07Z",
+    "articleUpdatedAt": "2026-12-07T07:18:00.877414Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "Summary of Claims from the Transcript",
+      "summaryOneLine": "The speaker mentions having a strict schedule, which helps them manage their time effectively.",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "Stream Summary: Chocolate Setting, Fridge Space, Valentine's Day, and Upcoming Plans",
+      "summaryOneLine": "During the stream, a discussion arose about how long it takes for chocolate to set, with one person asking, 'how long does it take for chocolate to set.' Another participant suggested putting the chocolate in the fridge, but someone mentioned they don't have space in their fridge. A follow-up comment indicated that they intended to put the chocolate back in the fridge after leaving it open.",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

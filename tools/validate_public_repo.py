@@ -49,7 +49,7 @@ EXPECTED_STAGE9_CHEATSHEET_TREE = "9af9ecef421fcbf7329a9a9c1e23d8a1bae30d9a"
 EXPECTED_STAGE9_CHEATSHEET_FILE_COUNT = 9
 SHISHA_ROOT = "services/shisha/"
 SHISHA_PUBLIC_ROOT = "services/shisha/public/"
-EXPECTED_STAGE6_SHISHA_TREE = "df94c345cf224a81b4ef51edbe5293768ad2f352"
+EXPECTED_STAGE6_SHISHA_TREE = "ffa73f956069ac9f4189505e49957434e8bf74e2"
 EXPECTED_STAGE6_SHISHA_FILE_COUNT = 16
 SECRET_ROOM_ROOT = "apps/secret-room/"
 SECRET_ROOM_PUBLIC_ROOT = "apps/secret-room/public/"
@@ -159,7 +159,7 @@ EXPECTED_STAGE6_SHISHA_BLOBS = {
     "services/shisha/public/includes/bootstrap.php": "922d9948617b7f0cc3561c4c96686363c868fe8f",
     "services/shisha/public/includes/postal-location-map.php": "dd058d818928bc73bac1ea90bcbdb97ddea41703",
     "services/shisha/public/index.php": "97478df1c2536682acbe1cc8f3e5278ca4f6ef14",
-    "services/shisha/public/flavors/index.html": "cbf42a25b471f57ed599ff2064b98976410626bb",
+    "services/shisha/public/flavors/index.html": "522f508f4c26da25bf45414c7c8b44f9762e23ee",
     "services/shisha/public/flavors/catalog.json": "3c9dca23b5c4961b1390981c8e5503dbb95219cd",
 }
 

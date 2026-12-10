@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_fzz-run5dgw",
+  "slug": "gigi-murin-fzz-run5dgw",
+  "videoId": "fZz-rUn5DGw",
+  "title": "探索と足場への挑戦を続ける　ジジのHollow Knight",
+  "originalTitle": "【HOLLOW KNIGHT】i yearn to bug for a few hours",
+  "originalUrl": "https://www.youtube.com/watch?v=fZz-rUn5DGw",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2025-04-16T00:01:45.000Z",
+  "durationSeconds": 10346,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_gigi_murin",
+    "slug": "gigi-murin",
+    "displayName": "Gigi Murin"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ジジ・ムリンが『Hollow Knight』を遊ぶ配信。探索中の動きや難しい操作について話し、ゲーム内の文章も読み進める。",
+  "summaryOneLine": "ジジ・ムリンが『Hollow Knight』を遊ぶ配信。探索中の動きや難しい操作について話し、ゲーム内の文章も読み進める。",
+  "keyPoints": [
+    "移動について冗談交じりに話す。",
+    "ゲーム内の文章に触れる。",
+    "跳ねる操作を試し、やり直しを考える。"
+  ],
+  "articleBodyHtml": "<p>ジジ・ムリンが『Hollow Knight』を遊ぶ配信。探索中の動きや難しい操作について話し、ゲーム内の文章も読み進める。</p>\n<h2>移動と探索</h2>\n<p>30分台には探索で求められる動きをパルクールにたとえる冗談がある。失われた文明についても話し、ゲーム内の探索への反応を交える。具体的な到達地点は断定しない。</p>\n<h2>ゲーム内の文章</h2>\n<p>75分台には角のある存在についての物語の描写を読む。150分台にも別の生き物についての文章を読み進める。ゲーム内の記述として要約し、物語の真相や登場人物の関係は断定しない。</p>\n<h2>難しい操作への挑戦</h2>\n<p>105分台にはポゴと呼ぶ跳ねる操作がうまくいかず、改めて挑戦したいと話す。何度も試行錯誤する様子を取り上げ、最終的な攻略の成否は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=fZz-rUn5DGw</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 1810,
+      "text": "パルクールにたとえる。"
+    },
+    {
+      "timestampSeconds": 1813,
+      "text": "失われた文明について話す。"
+    },
+    {
+      "timestampSeconds": 1815,
+      "text": "移動について冗談を交える。"
+    },
+    {
+      "timestampSeconds": 1819,
+      "text": "その表現について感想を述べる。"
+    },
+    {
+      "timestampSeconds": 4502,
+      "text": "物語中の存在が姿を現す描写を読む。"
+    },
+    {
+      "timestampSeconds": 4504,
+      "text": "その存在の描写を読む。"
+    },
+    {
+      "timestampSeconds": 4506,
+      "text": "角についての描写を読む。"
+    },
+    {
+      "timestampSeconds": 6305,
+      "text": "跳ねる操作がうまくいかずやり直したいと話す。"
+    },
+    {
+      "timestampSeconds": 9014,
+      "text": "別の生き物についてのゲーム内文章を読む。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=fZz-rUn5DGw",
+    "streamPublishedAt": "2025-04-16T00:01:45.000Z",
+    "articlePublishedAt": "2026-11-21T08:47:07Z",
+    "articleUpdatedAt": "2026-12-07T06:40:57.175066Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_csrxvi_-7s8",
+      "slug": "gigi-murin-csrxvi-7s8",
+      "videoId": "CsrXVi_-7S8",
+      "title": "ひなたとハルカの関係とアスカーの助け",
+      "summaryOneLine": "ひなたとハルカは、お互いに照れくさくて顔を赤らめ、アスカーの助けを借りて互いに押しのけ合っている。",
+      "streamType": "other",
+      "publishedAt": "2026-07-13T21:02:24.000Z",
+      "durationSeconds": 9832,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1tuyyzbcq_e",
+      "slug": "gigi-murin-1tuyyzbcq-e",
+      "videoId": "1TUyyzbCq_E",
+      "title": "新ストーリーを追い、武器を試す　Gigi Murinの「Endless Ragnarok」体験",
+      "summaryOneLine": "ゲームの新要素を機能一覧にせず、物語へ進むための条件、キャラクターの試用、戦闘中の反応、武器システムの変化として時刻付きで把握できる",
+      "streamType": "game",
+      "publishedAt": "2026-07-09T21:01:27.000Z",
+      "durationSeconds": 11548,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cp17jocypxw",
+      "slug": "gigi-murin-cp17jocypxw",
+      "videoId": "cp17jocYpXw",
+      "title": "隠れる場所や色を工夫する　ジジのMeccha Chameleon",
+      "summaryOneLine": "ジジ・ムリンが仲間と『Meccha Chameleon』を遊ぶ配信。隠れるための時間や色の調整について相談し、互いを探すゲームを楽しむ。",
+      "streamType": "other",
+      "publishedAt": "2026-06-30T00:00:21.000Z",
+      "durationSeconds": 7960,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0erntlrv7-c",
+      "slug": "gigi-murin-0erntlrv7-c",
+      "videoId": "0erNTlRV7-c",
+      "title": "「For Justice!」が組織になるまで　Gigiが選んだKnights of Justice",
+      "summaryOneLine": "この配信をGigi視点で追うと、Chapter 3の出来事そのものより、「自分たちは何のために戦うのか」を決めていく過程が一本の線になります。",
+      "streamType": "game",
+      "publishedAt": "2026-05-30T04:02:15Z",
+      "durationSeconds": 10034,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0erNTlRV7-c/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0wu1lnq1jbq",
+      "slug": "gigi-murin-0wu1lnq1jbq",
+      "videoId": "0wu1lnq1JBQ",
+      "title": "時系列を解かずに物語へ乗る　Gigiの『13 Sentinels: Aegis Rim』と焼きそばパン",
+      "summaryOneLine": "05:07:23ごろ、Gigiは物語をfunnyでgoofyだと笑いつつ、mysteryはintriguingだと振り返ります。謎を早く正解へ変えるより、謎のまま反応し続ける。その読み方が、5時間超の配信を一本の冒険にしていました。",
+      "streamType": "game",
+      "publishedAt": "2026-05-13T21:07:07.000Z",
+      "durationSeconds": 18553,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-vzxlwyoa-8",
+      "slug": "gigi-murin-vzxlwyoa-8",
+      "videoId": "-VZxLwYOa-8",
+      "title": "ポータルが足りないなら地下鉄を掘る　GigiのHytale交通網づくり",
+      "summaryOneLine": "5時間を超える採掘を単純作業としてではなく、接続、目印、拡張性を順に備える共同ワールドのインフラ設計として理解できる",
+      "streamType": "game",
+      "publishedAt": "2026-05-01T21:04:23.000Z",
+      "durationSeconds": 19212,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

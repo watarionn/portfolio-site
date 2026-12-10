@@ -1,0 +1,178 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_azidaffgu3y",
+  "slug": "ouro-kronii-azidaffgu3y",
+  "videoId": "AZiDaFfgU3Y",
+  "title": "クロニーの雑談、実現しなかった楽曲構想と音楽の方向性",
+  "originalTitle": "【Just Chatting】Shortest Yap Session",
+  "originalUrl": "https://www.youtube.com/watch?v=AZiDaFfgU3Y",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2026-06-08T03:17:39.000Z",
+  "durationSeconds": 5267,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ouro_kronii",
+    "slug": "ouro-kronii",
+    "displayName": "Ouro Kronii"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "オーロ・クロニーは雑談配信で、過去に考えていた楽曲の構想を振り返り、異なる曲調や制作時の希望について語った。",
+  "summaryOneLine": "オーロ・クロニーは雑談配信で、過去に考えていた楽曲の構想を振り返り、異なる曲調や制作時の希望について語った。",
+  "keyPoints": [
+    "過去のカバー曲とリミックスの構想を振り返る。",
+    "ピアノ曲、速い曲、明るい曲など異なる方向性を語る。",
+    "制作に関する希望の伝え方について話す。"
+  ],
+  "articleBodyHtml": "<p>オーロ・クロニーは雑談配信で、過去に考えていた楽曲の構想を振り返り、異なる曲調や制作時の希望について語った。</p>\n<h2>カバー曲とリミックスの構想</h2>\n<p>38分台後半から39分台にかけて、アルバムのタイトルに関わるカバー曲と、楽曲『Daydream』のK-POP風リミックスを考えていたと話す。リミックスについては実現しなかったと明言している。ここでは発売情報ではなく、本人が振り返った過去の構想として紹介する。</p>\n<h2>異なる感情を表す曲調</h2>\n<p>39分台には悲しい雰囲気のピアノ曲について話し、別の機会のアイデアになるかもしれないと考える。続いて怒りを表す速いテンポの曲という構想を語り、参考に挙げた楽曲にも触れた。さらに40分ごろには明るく弾むような曲も考えていたと話す。曲ごとに異なる雰囲気を持たせようとしていたことが、本人の説明からうかがえる。</p>\n<h2>制作時に伝える希望</h2>\n<p>40分台には制作に関する希望を記入するための書式について話し、共に仕事をしたい人を尋ねられたことを振り返る。41分台にも推薦についての項目に言及した。実際に誰が制作を引き受けたか、今後これらの構想が実現するかは断定しない。音楽についての考えを本人の言葉から知ることができる一場面だった。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=AZiDaFfgU3Y</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 2323,
+      "text": "カバー曲の構想に触れる。"
+    },
+    {
+      "timestampSeconds": 2334,
+      "text": "リミックスの構想が実現しなかったと話す。"
+    },
+    {
+      "timestampSeconds": 2342,
+      "text": "実現を希望していたと振り返る。"
+    },
+    {
+      "timestampSeconds": 2356,
+      "text": "悲しい雰囲気のピアノ曲の構想。"
+    },
+    {
+      "timestampSeconds": 2368,
+      "text": "怒りを表す曲について話す。"
+    },
+    {
+      "timestampSeconds": 2384,
+      "text": "速いテンポの方向性について説明する。"
+    },
+    {
+      "timestampSeconds": 2395,
+      "text": "参考に挙げた楽曲について話す。"
+    },
+    {
+      "timestampSeconds": 2398,
+      "text": "明るく弾むような曲の構想。"
+    },
+    {
+      "timestampSeconds": 2409,
+      "text": "制作の希望を伝える書式に触れる。"
+    },
+    {
+      "timestampSeconds": 2428,
+      "text": "共に制作したい人について尋ねられたと話す。"
+    },
+    {
+      "timestampSeconds": 2457,
+      "text": "推薦についての項目に言及する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=AZiDaFfgU3Y",
+    "streamPublishedAt": "2026-06-08T03:17:39.000Z",
+    "articlePublishedAt": "2026-11-15T13:44:46Z",
+    "articleUpdatedAt": "2026-12-09T08:36:40.759940Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_b0h8kilubqk",
+      "slug": "ouro-kronii-b0h8kilubqk",
+      "videoId": "b0h8kilUBQk",
+      "title": "オーロ・クロニー、『ENigmatic Recollection』第3章最終日　アウトサイダーの計画に迫る",
+      "summaryOneLine": "仲間を探すゲームを進め、アウトサイダーの計画と「創造の卵」をめぐる物語の続きへ。",
+      "streamType": "other",
+      "publishedAt": "2026-05-30T02:19:26.000Z",
+      "durationSeconds": 5109,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ouro_kronii",
+        "slug": "ouro-kronii",
+        "displayName": "Ouro Kronii"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-_xenfaqn8w",
+      "slug": "ouro-kronii-xenfaqn8w",
+      "videoId": "-_XeNfAqn8w",
+      "title": "正解より、自分の手順を残す　Kroniiの『The Entropy Centre』復元思考",
+      "summaryOneLine": "巻き戻し能力が単なるやり直しではなく、仮説を小さく試し、失敗した手順を保存して次の試行へつなぐ思考法として機能したことが分かる",
+      "streamType": "game",
+      "publishedAt": "2023-11-26T08:02:15.000Z",
+      "durationSeconds": 19753,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ouro_kronii",
+        "slug": "ouro-kronii",
+        "displayName": "Ouro Kronii"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2023-11",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fh_em1mvhgk",
+      "slug": "ouro-kronii-fh-em1mvhgk",
+      "videoId": "fh_em1Mvhgk",
+      "title": "ひなたのケーキ作りとその周囲の出来事",
+      "summaryOneLine": "ひなたは、誰かが早く来たことに気づき、何かを始める準備をしていた。",
+      "streamType": "other",
+      "publishedAt": "2022-03-14T00:45:27.000Z",
+      "durationSeconds": 211,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ouro_kronii",
+        "slug": "ouro-kronii",
+        "displayName": "Ouro Kronii"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2022-03",
+      "durationBand": "short",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

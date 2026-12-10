@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_ftnv99tmldq",
+  "slug": "koseki-bijou-ftnv99tmldq",
+  "videoId": "ftNV99TmlDQ",
+  "title": "楽しむことを大切にした初歌枠　ビジューのFIRST KARAOKE",
+  "originalTitle": "【FIRST KARAOKE】A Rock That Sings?",
+  "originalUrl": "https://www.youtube.com/watch?v=ftNV99TmlDQ",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-08-14T01:19:05.000Z",
+  "durationSeconds": 7742,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_koseki_bijou",
+    "slug": "koseki-bijou",
+    "displayName": "Koseki Bijou"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "古石ビジューが初めての歌枠を行う配信。視聴者と音量を確認しながら歌い、好きなゲームの楽曲を取り上げた理由や思い出を話す。",
+  "summaryOneLine": "古石ビジューが初めての歌枠を行う配信。視聴者と音量を確認しながら歌い、好きなゲームの楽曲を取り上げた理由や思い出を話す。",
+  "keyPoints": [
+    "楽しむことを大切にして歌うと話す。",
+    "視聴者に音量の確認を頼む。",
+    "Starry Heavensとゲームの思い出を語る。"
+  ],
+  "articleBodyHtml": "<p>古石ビジューが初めての歌枠を行う配信。視聴者と音量を確認しながら歌い、好きなゲームの楽曲を取り上げた理由や思い出を話す。</p>\n<h2>初歌枠への思い</h2>\n<p>5分台には楽しむことを中心に、多くの曲を歌いたいと話す。10分台には音量が適切か視聴者に尋ね、音声調整の難しさについても語る。初歌枠を始める際の本人の発言として紹介する。</p>\n<h2>視聴者と音量を調整する</h2>\n<p>20分台には曲の音量を少し上げると話し、背景音楽が聞こえるか確認する。視聴者からの反応を受けながら配信を進める場面であり、具体的な音量設定や歌唱の評価は断定しない。</p>\n<h2>好きなゲームの楽曲</h2>\n<p>35分台には歌った曲が『テイルズ オブ シンフォニア』のStarry Heavensであると説明し、幼い頃に遊んだ好きな作品だと振り返る。125分台には配信後に予定を出すと話す。選曲への本人の思いを紹介し、歌詞、全曲の一覧、今後の確定日程は記載しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=ftNV99TmlDQ</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 310,
+      "text": "楽しむことを中心に多くの曲を歌うと話す。"
+    },
+    {
+      "timestampSeconds": 606,
+      "text": "音量が適切か尋ねる。"
+    },
+    {
+      "timestampSeconds": 609,
+      "text": "音声調整について感想を述べる。"
+    },
+    {
+      "timestampSeconds": 1204,
+      "text": "曲の音量を少し上げると話す。"
+    },
+    {
+      "timestampSeconds": 1210,
+      "text": "背景音楽が聞こえるか確認する。"
+    },
+    {
+      "timestampSeconds": 1216,
+      "text": "聞こえることを確認する。"
+    },
+    {
+      "timestampSeconds": 2114,
+      "text": "歌った曲とゲーム名を紹介する。"
+    },
+    {
+      "timestampSeconds": 2124,
+      "text": "幼い頃の思い出について話す。"
+    },
+    {
+      "timestampSeconds": 2128,
+      "text": "幼い頃に遊んだことを振り返る。"
+    },
+    {
+      "timestampSeconds": 7515,
+      "text": "配信後について話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=ftNV99TmlDQ",
+    "streamPublishedAt": "2023-08-14T01:19:05.000Z",
+    "articlePublishedAt": "2026-11-21T01:30:52Z",
+    "articleUpdatedAt": "2026-12-08T01:07:48.756141Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_2qoc1b-sqog",
+      "slug": "koseki-bijou-2qoc1b-sqog",
+      "videoId": "2Qoc1B-Sqog",
+      "title": "Toilet 8で異変探し、鏡ひとつにも疑いが止まらない",
+      "summaryOneLine": "異変探しゲームで何を見て、どこで迷ったかを確認済み時刻つきで追える",
+      "streamType": "game",
+      "publishedAt": "2026-08-03T01:33:05.000Z",
+      "durationSeconds": 8979,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1xv8zkml4wc",
+      "slug": "koseki-bijou-1xv8zkml4wc",
+      "videoId": "1xV8zKmL4wc",
+      "title": "「3歳ならbusinessを開ける」Biboo、3周年でClub 81800をお披露目",
+      "summaryOneLine": "周年配信の冒頭から、3歳という記念日を『開業』へ結びつけたジョークと、Club 81800が数か月の制作を経て用意された企画だったことをまとめて追える",
+      "streamType": "event",
+      "publishedAt": "2026-07-30T03:54:35.000Z",
+      "durationSeconds": 10321,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fq4nyekt7ie",
+      "slug": "koseki-bijou-fq4nyekt7ie",
+      "videoId": "FQ4NYEkT7iE",
+      "title": "古石ビジューがVRChatで語った、家族との時間と歌への思い",
+      "summaryOneLine": "VRChat雑談を通じた家族との時間、歌への葛藤と成長、「GHOST」に込めた本人の意図を時系列で理解できる。",
+      "streamType": "chatting",
+      "publishedAt": "2026-07-09T00:58:27.000Z",
+      "durationSeconds": 9340,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1z9ldwk4e3a",
+      "slug": "koseki-bijou-1z9ldwk4e3a",
+      "videoId": "1Z9LdWK4e3A",
+      "title": "主人公宣言から「固定PT」結成へ　GRANBLUE FANTASY: RELINK体験版で広がったマルチプレイ",
+      "summaryOneLine": "約2時間半の体験版配信から、戦闘理解、ビルド調整、役割分担、即席パーティーの連携という節目を追える",
+      "streamType": "game",
+      "publishedAt": "2026-06-21T00:59:56.000Z",
+      "durationSeconds": 9161,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_2nyj1bmyd3q",
+      "slug": "koseki-bijou-2nyj1bmyd3q",
+      "videoId": "2NYJ1BMYD3Q",
+      "title": "BijouとKiara、Subnautica 2で海中拠点づくり　探索と雑談が続く協力プレイ",
+      "summaryOneLine": "3時間超の配信から、二人の協力プレイらしい進行を確認済み時刻つきで追える",
+      "streamType": "game",
+      "publishedAt": "2026-06-16T13:00:06.000Z",
+      "durationSeconds": 12818,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_3t8ojathtn0",
+      "slug": "koseki-bijou-3t8ojathtn0",
+      "videoId": "3T8OjATHtn0",
+      "title": "Fortniteの合間にこぼれた近況、Suisei宅の鍋と運転コラボの舞台裏",
+      "summaryOneLine": "2時間だけのFortnite配信で、スタジオ続きの近況、ゲーム内のチームプレー、Suisei宅を訪れた思い出、運転コラボの舞台裏が交互に語られた。",
+      "streamType": "other",
+      "publishedAt": "2026-06-15T00:59:50.000Z",
+      "durationSeconds": 7560,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_koseki_bijou",
+        "slug": "koseki-bijou",
+        "displayName": "Koseki Bijou"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

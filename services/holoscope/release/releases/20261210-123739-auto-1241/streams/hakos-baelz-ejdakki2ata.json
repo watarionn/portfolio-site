@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_ejdakki2ata",
+  "slug": "hakos-baelz-ejdakki2ata",
+  "videoId": "ejdAkKi2atA",
+  "title": "雑談と動画制作の振り返り　ベールズの近況トーク",
+  "originalTitle": "≪JUST CHATTING≫ rat is alive with pringles",
+  "originalUrl": "https://www.youtube.com/watch?v=ejdAkKi2atA",
+  "streamType": "chatting",
+  "videoStatus": "public",
+  "publishedAt": "2023-08-17T06:12:10.000Z",
+  "durationSeconds": 7156,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズが視聴者と雑談し、動画編集や公開した映像について話す配信。話題を移しながら制作中の出来事を振り返り、視聴者のメッセージにも応じる。",
+  "summaryOneLine": "ハコス・ベールズが視聴者と雑談し、動画編集や公開した映像について話す配信。話題を移しながら制作中の出来事を振り返り、視聴者のメッセージにも応じる。",
+  "keyPoints": [
+    "雑談中の話題の移り変わりを楽しむ。",
+    "映像への編集作業について話す。",
+    "動画への反応と喜びを伝える。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズが視聴者と雑談し、動画編集や公開した映像について話す配信。話題を移しながら制作中の出来事を振り返り、視聴者のメッセージにも応じる。</p>\n<h2>雑談の話題を振り返る</h2>\n<p>15分台には何を話していたのか振り返り、話題が移ったことについて冗談交じりに反応する。視聴者と自由に会話する雑談配信らしい進行だ。具体的な私生活や第三者の所在には触れない。</p>\n<h2>動画制作について話す</h2>\n<p>45分台には編集して動画へ組み込む必要があると話す。制作途中の作業について語る場面であり、完成した動画の内容や公開時期までは該当発言から確定しない。</p>\n<h2>映像への感想と反応</h2>\n<p>60分台には視聴者からの祝福のメッセージを読む。75分台には映像の中で壁にぶつかる動きが自然だったことについて話し、喜びを伝える。具体的な映像表現や再生数、今後の公開日程は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=ejdAkKi2atA</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 911,
+      "text": "話していた話題を振り返る。"
+    },
+    {
+      "timestampSeconds": 912,
+      "text": "話題が移った理由について尋ねる。"
+    },
+    {
+      "timestampSeconds": 913,
+      "text": "話を思い出す。"
+    },
+    {
+      "timestampSeconds": 2724,
+      "text": "動画に編集して組み込む必要があると話す。"
+    },
+    {
+      "timestampSeconds": 2727,
+      "text": "感謝を伝える。"
+    },
+    {
+      "timestampSeconds": 3610,
+      "text": "視聴者からの祝福の言葉を読み始める。"
+    },
+    {
+      "timestampSeconds": 4510,
+      "text": "壁にぶつかる動きについて話す。"
+    },
+    {
+      "timestampSeconds": 4511,
+      "text": "動きが自然だったと感想を述べる。"
+    },
+    {
+      "timestampSeconds": 4513,
+      "text": "喜びを伝える。"
+    },
+    {
+      "timestampSeconds": 4515,
+      "text": "喜びを重ねて伝える。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=ejdAkKi2atA",
+    "streamPublishedAt": "2023-08-17T06:12:10.000Z",
+    "articlePublishedAt": "2026-11-04T18:58:55Z",
+    "articleUpdatedAt": "2026-12-07T07:06:29.967020Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "Summary of Claims from the Transcript",
+      "summaryOneLine": "The speaker mentions having a strict schedule, which helps them manage their time effectively.",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "Stream Summary: Chocolate Setting, Fridge Space, Valentine's Day, and Upcoming Plans",
+      "summaryOneLine": "During the stream, a discussion arose about how long it takes for chocolate to set, with one person asking, 'how long does it take for chocolate to set.' Another participant suggested putting the chocolate in the fridge, but someone mentioned they don't have space in their fridge. A follow-up comment indicated that they intended to put the chocolate back in the fridge after leaving it open.",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

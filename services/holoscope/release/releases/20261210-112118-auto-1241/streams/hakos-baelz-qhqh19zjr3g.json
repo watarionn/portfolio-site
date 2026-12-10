@@ -1,0 +1,250 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_qhqh19zjr3g",
+  "slug": "hakos-baelz-qhqh19zjr3g",
+  "videoId": "qhQh19zJR3g",
+  "title": "開演への期待と活動の歩みへの感想　ベールズのぎらぎらほしまち同時視聴",
+  "originalTitle": "≪WATCHALONG≫ SHE SHINING SO BRIGHT #ぎらぎらほしまち",
+  "originalUrl": "https://www.youtube.com/watch?v=qhQh19zJR3g",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-01-28T12:03:40.000Z",
+  "durationSeconds": 8792,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズが星街すいせいのライブを同時視聴する配信。開演時の曲を予想する声や公演中の驚き、過去の活動と現在のライブを比べる感想を取り上げる。",
+  "summaryOneLine": "ハコス・ベールズが星街すいせいのライブを同時視聴する配信。開演時の曲を予想する声や公演中の驚き、過去の活動と現在のライブを比べる感想を取り上げる。",
+  "keyPoints": [
+    "開演の曲について期待を示す。",
+    "歌唱される曲について驚く。",
+    "過去の活動とライブの規模について感想を述べる。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズが星街すいせいのライブを同時視聴する配信。開演時の曲を予想する声や公演中の驚き、過去の活動と現在のライブを比べる感想を取り上げる。</p>\n<h2>開演への期待</h2>\n<p>15分台には開演の曲が何になるのか尋ねる。何が始まるのかを楽しみにする同時視聴中の反応として紹介し、実際に歌われた最初の曲は確定しない。</p>\n<h2>公演中の反応</h2>\n<p>45分台には原曲やカバーについて予想し、驚いた声を上げる。曲の選択に関するその場での反応を紹介する。歌詞やセットリストは確認できた範囲を超えて掲載しない。</p>\n<h2>活動の歩みを振り返る</h2>\n<p>135分台には過去のカラオケ動画を見たときの印象から、現在のライブで歌う姿へと話題を移し、その変化への驚きを伝える。活動の歩みへの感想としてまとめる。登録者数や観客数は本人の会話だけで独立に確認できないため、具体的な数字を確定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=qhQh19zJR3g</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 906,
+      "text": "開演の曲について尋ねる。"
+    },
+    {
+      "timestampSeconds": 2720,
+      "text": "原曲やカバーについて予想する。"
+    },
+    {
+      "timestampSeconds": 2728,
+      "text": "驚いて反応する。"
+    },
+    {
+      "timestampSeconds": 8108,
+      "text": "驚きを表す。"
+    },
+    {
+      "timestampSeconds": 8110,
+      "text": "過去の活動について感想を述べる。"
+    },
+    {
+      "timestampSeconds": 8111,
+      "text": "現在のライブと比較して話す。"
+    },
+    {
+      "timestampSeconds": 8118,
+      "text": "驚きを表す。"
+    },
+    {
+      "timestampSeconds": 8119,
+      "text": "その感想を繰り返す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=qhQh19zJR3g",
+    "streamPublishedAt": "2023-01-28T12:03:40.000Z",
+    "articlePublishedAt": "2026-11-05T01:18:48Z",
+    "articleUpdatedAt": "2026-12-07T08:24:35.526124Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "日本語のフレーズに挑戦する　ベールズのHoloType",
+      "summaryOneLine": "ハコス・ベールズが『HoloType: Treasure Zombie Island』を遊ぶ配信。日本語について自分の感想を述べ、さまざまなフレーズを口にしながらゲームを進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "オレンジの砂糖漬けとチョコ作り　ベールズのバレンタイン配信",
+      "summaryOneLine": "ハコス・ベールズがバレンタインのチョコレート作りに取り組む手元カメラ配信。先に作るものを考え、調理に使う道具を確認しながら作業を進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

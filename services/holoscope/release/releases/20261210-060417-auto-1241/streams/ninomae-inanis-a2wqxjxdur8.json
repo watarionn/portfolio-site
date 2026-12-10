@@ -1,0 +1,268 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_a2wqxjxdur8",
+  "slug": "ninomae-inanis-a2wqxjxdur8",
+  "videoId": "A2wqxjxDur8",
+  "title": "イナニスの『Portal 2』協力プレイ、ボタンとキューブを使うパズルに挑戦",
+  "originalTitle": "【PORTAL 2】 We Got This....Right?",
+  "originalUrl": "https://www.youtube.com/watch?v=A2wqxjxDur8",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2020-11-29T04:15:48.000Z",
+  "durationSeconds": 10634,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖は『Portal 2』の協力プレイ配信で、ボタンやキューブ、ポータルを使うパズルについて相談しながら進めた。",
+  "summaryOneLine": "一伊那尓栖は『Portal 2』の協力プレイ配信で、ボタンやキューブ、ポータルを使うパズルについて相談しながら進めた。",
+  "keyPoints": [
+    "協力モードでボタンやキューブを使う課題に挑む。",
+    "複数のボタンやレーザーの仕掛けについて相談する。",
+    "ポータルと勢いを利用する場面で操作を確認する。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖は『Portal 2』の協力プレイ配信で、ボタンやキューブ、ポータルを使うパズルについて相談しながら進めた。</p>\n<h2>協力プレイの導入</h2>\n<p>3分台には二人で遊ぶ協力モードだと紹介する。5分台には最初のパズルだという発言があり、12分台には赤いボタンの上に立つことについて話す。13分台後半にはキューブに言及し、14分台にはキューブを手に入れたという声が上がった。</p>\n<h2>複数の仕掛けについて相談する</h2>\n<p>22分台には二つのボタンについて確認し、26分台にはレーザーの行き先を考える会話が続く。単に操作を進めるだけでなく、必要な仕掛けを見つけて次に何をするか相談することがパズルの話題となっていた。</p>\n<h2>ポータルと勢いを使う場面</h2>\n<p>32分台にはポータルを作る必要があったか尋ね、移動前にポータルを用意することについて会話する。55分台には勢いをつけることとボタンを押すことについて説明が出た。パズルの具体的な解法や全体のクリア結果は字幕だけから断定せず、仕掛けを確認し合う協力の過程を紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=A2wqxjxDur8</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 208,
+      "text": "協力モードで遊ぶゲームを紹介する。"
+    },
+    {
+      "timestampSeconds": 214,
+      "text": "協力プレイについて話す。"
+    },
+    {
+      "timestampSeconds": 356,
+      "text": "最初のパズルであることに言及する。"
+    },
+    {
+      "timestampSeconds": 778,
+      "text": "ボタンについて話す。"
+    },
+    {
+      "timestampSeconds": 779,
+      "text": "赤いボタンの上に立つことを話す。"
+    },
+    {
+      "timestampSeconds": 836,
+      "text": "キューブに言及する。"
+    },
+    {
+      "timestampSeconds": 872,
+      "text": "キューブを手に入れたと話す。"
+    },
+    {
+      "timestampSeconds": 1340,
+      "text": "複数のボタンを押すことについて確認する。"
+    },
+    {
+      "timestampSeconds": 1592,
+      "text": "レーザーの行き先について考える。"
+    },
+    {
+      "timestampSeconds": 1936,
+      "text": "ポータルを作る必要があったか尋ねる。"
+    },
+    {
+      "timestampSeconds": 1951,
+      "text": "移動前のポータルについて会話する。"
+    },
+    {
+      "timestampSeconds": 3350,
+      "text": "勢いをつけることとボタンの操作について話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=A2wqxjxDur8",
+    "streamPublishedAt": "2020-11-29T04:15:48.000Z",
+    "articlePublishedAt": "2026-10-29T23:27:11Z",
+    "articleUpdatedAt": "2026-12-09T03:31:09.076279Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "Product Review and Fan Interaction Discussion",
+      "summaryOneLine": "The design of the product has been positively received, with users commenting on its aesthetic appeal and practicality for desk use. One user noted, 'That's very nice,' while another added, 'That's good for like on desk.' These comments indicate that the product is not only visually appealing but also functional in a typical workspace setting.",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

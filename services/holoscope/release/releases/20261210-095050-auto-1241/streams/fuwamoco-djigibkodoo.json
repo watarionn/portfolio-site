@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_djigibkodoo",
+  "slug": "fuwamoco-djigibkodoo",
+  "videoId": "DjiGIBKoDOo",
+  "title": "昭和の楽曲とハーモニーを楽しむ　FUWAMOCO ROCK N' RAWR PARTY",
+  "originalTitle": "【FUWAMOCO ROCK N' RAWR PARTY】showa soul never stops ♪",
+  "originalUrl": "https://www.youtube.com/watch?v=DjiGIBKoDOo",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-09-24T03:11:25.000Z",
+  "durationSeconds": 7454,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_fuwamoco",
+    "slug": "fuwamoco",
+    "displayName": "FUWAMOCO"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "FUWAMOCOが昭和をテーマに歌を届ける配信。曲間には時代を振り返る話題や楽曲の印象、視聴者への言葉が交じる。",
+  "summaryOneLine": "昭和をテーマに、曲の雰囲気やハーモニーについて語る歌枠。",
+  "keyPoints": [
+    "昭和の時代について視聴者に問い掛ける。",
+    "曲の切なさやハーモニーに注目してほしいと伝える。",
+    "視聴者に次の楽曲を紹介する。"
+  ],
+  "articleBodyHtml": "<p>FUWAMOCOが昭和をテーマに歌を届ける配信。曲間には時代を振り返る話題や楽曲の印象、視聴者への言葉が交じる。</p>\n<h2>昭和をテーマにした歌枠</h2>\n<p>6分台には最新の曲について話し、昭和がいつ終わったか視聴者に尋ねる。検索せず思い出すよう促す掛け合いもあり、時代を振り返る企画として進む。</p>\n<h2>曲の雰囲気とハーモニー</h2>\n<p>30分台には次の曲の難しさや、感情に訴える少し切ない雰囲気について話す。歌詞とハーモニーに耳を傾けてほしいと伝え、1982年の曲であると紹介する。曲名は確認できた発言以外から推測しない。</p>\n<h2>視聴者への言葉と次の曲</h2>\n<p>同じ30分台には、配信に参加できず休息が必要なときでも待っているという趣旨の言葉を視聴者に伝える。75分台には1986年の曲として『Rainy Blue』を紹介する。歌唱の評価や全曲の一覧ではなく、曲間のトークを取り上げる。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=DjiGIBKoDOo</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 403,
+      "text": "最新の曲について尋ねる。"
+    },
+    {
+      "timestampSeconds": 405,
+      "text": "曲について話す。"
+    },
+    {
+      "timestampSeconds": 411,
+      "text": "昭和がいつ終わったか尋ねる。"
+    },
+    {
+      "timestampSeconds": 413,
+      "text": "昭和の終わりについて質問する。"
+    },
+    {
+      "timestampSeconds": 417,
+      "text": "検索せず考えるよう促す。"
+    },
+    {
+      "timestampSeconds": 1803,
+      "text": "曲の難しさに触れる。"
+    },
+    {
+      "timestampSeconds": 1830,
+      "text": "次の曲の感情的で切ない雰囲気を説明する。"
+    },
+    {
+      "timestampSeconds": 1841,
+      "text": "歌詞とハーモニーに注目してほしいと伝える。"
+    },
+    {
+      "timestampSeconds": 1844,
+      "text": "1982年の曲だと紹介する。"
+    },
+    {
+      "timestampSeconds": 1848,
+      "text": "視聴者への思いを語る。"
+    },
+    {
+      "timestampSeconds": 1855,
+      "text": "待っていると伝える。"
+    },
+    {
+      "timestampSeconds": 4534,
+      "text": "1986年の曲だと紹介する。"
+    },
+    {
+      "timestampSeconds": 4544,
+      "text": "次の曲を聴くよう促す。"
+    },
+    {
+      "timestampSeconds": 4547,
+      "text": "Rainy Blueという曲名を紹介する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=DjiGIBKoDOo",
+    "streamPublishedAt": "2023-09-24T03:11:25.000Z",
+    "articlePublishedAt": "2026-11-18T22:47:22Z",
+    "articleUpdatedAt": "2026-12-07T04:38:23.695628Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_v-whh_8na5c0",
+      "slug": "fuwamoco-whh-8na5c0",
+      "videoId": "-WHH_8nA5C0",
+      "title": "塗るだけでは隠れられない　FUWAMOCOが学んだカメレオン式かくれんぼ",
+      "summaryOneLine": "にぎやかな大人数戦を結果だけで追わず、カモフラージュが色、地形、時間、囮の四つを調整する情報戦だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-30T00:00:06.000Z",
+      "durationSeconds": 7949,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1auotcneqww",
+      "slug": "fuwamoco-1auotcneqww",
+      "videoId": "1AuOtcneQww",
+      "title": "最後まで着替えて、撮って、ありがとうを言う　FUWAMOCOのHoloearth送別配信",
+      "summaryOneLine": "終了告知そのものではなく、FUWAMOCOが『最後だから見る』だけで終わらせず、着替える・撮る・遊ぶ・感謝するという形で思い出を作り直した流れを読める",
+      "streamType": "event",
+      "publishedAt": "2026-06-28T11:17:31.000Z",
+      "durationSeconds": 2841,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cnvbzjhkyos",
+      "slug": "fuwamoco-cnvbzjhkyos",
+      "videoId": "CNvbzjhKyos",
+      "title": "イラストの細部に注目する　FUWAMOCOのホロカ・バウンサーバウンド開封",
+      "summaryOneLine": "カードを開封し、イラストの印象や細かな描写に反応する配信。",
+      "streamType": "other",
+      "publishedAt": "2026-06-18T10:55:16.000Z",
+      "durationSeconds": 10095,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-kfxs2fjl2o",
+      "slug": "fuwamoco-kfxs2fjl2o",
+      "videoId": "-KfXS2FJl2o",
+      "title": "鍛冶の準備がダンジョン攻略を支える　Fuwawa視点で追うENigmatic Recollection",
+      "summaryOneLine": "パズルや戦闘だけでなく、事前の調達、製作、交易、パーティ編成が共同攻略の成功条件になったことが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-05-27T00:56:24.000Z",
+      "durationSeconds": 7237,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_osmekrfbcxy",
+      "slug": "fuwamoco-osmekrfbcxy",
+      "videoId": "OSMeKRfbCXY",
+      "title": "FUWAMOCOが香りを紹介　双子で違うフレグランスと記憶をたどるクイズ",
+      "summaryOneLine": "FUWAMOCOそれぞれの香りの構成と本人たちの感想、試香、クイズを原文の時刻とともに追い、商品説明と推量を区別できる。",
+      "streamType": "event",
+      "publishedAt": "2026-05-21T10:55:29.000Z",
+      "durationSeconds": 4279,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0iostcfaq6k",
+      "slug": "fuwamoco-0iostcfaq6k",
+      "videoId": "0IosTcfAq6k",
+      "title": "一人用RPGが声の協力戦になる　FUWAMOCO×Ceciliaの『Chrono Trigger』",
+      "summaryOneLine": "長尺RPG collabの価値を物語要約ではなく、知識と操作を共有可能な手順へ変える三人の連携として読める",
+      "streamType": "game",
+      "publishedAt": "2026-04-27T00:55:22.000Z",
+      "durationSeconds": 15657,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_fuwamoco",
+        "slug": "fuwamoco",
+        "displayName": "FUWAMOCO"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

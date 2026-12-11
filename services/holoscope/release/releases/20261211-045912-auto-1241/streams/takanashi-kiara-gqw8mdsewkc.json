@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_gqw8mdsewkc",
+  "slug": "takanashi-kiara-gqw8mdsewkc",
+  "videoId": "gQw8MDsewkc",
+  "title": "キアラの『Hytale』共同生活、イナと拠点や農業を楽しむ",
+  "originalTitle": "【HYTALE】a tako joins the myth server 👀#kfp #キアライブ",
+  "originalUrl": "https://www.youtube.com/watch?v=gQw8MDsewkc",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2026-01-23T21:29:47.000Z",
+  "durationSeconds": 10784,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_takanashi_kiara",
+    "slug": "takanashi-kiara",
+    "displayName": "Takanashi Kiara"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "小鳥遊キアラは『Hytale』の共同サーバーに一伊那尓栖を迎え、拠点や作業台について説明しながら農業や建築について会話した。",
+  "summaryOneLine": "小鳥遊キアラは『Hytale』の共同サーバーに一伊那尓栖を迎え、拠点や作業台について説明しながら農業や建築について会話した。",
+  "keyPoints": [
+    "共同サーバーへの新しい参加者を迎える。",
+    "拠点や農業用の作業台を紹介する。",
+    "家の建築について相談する。"
+  ],
+  "articleBodyHtml": "<p>小鳥遊キアラは『Hytale』の共同サーバーに一伊那尓栖を迎え、拠点や作業台について説明しながら農業や建築について会話した。</p>\n<h2>共同サーバーと拠点</h2>\n<p>6分台にはカリオペと始めたサーバーにイナが加わることを話す。16分台には二人で使っている家について紹介し、17分台には複数の作業台を作ったと説明する。</p>\n<h2>農業と建築の相談</h2>\n<p>17分台後半には料理の仕組みについて話し、18分台にはニンジンの種に言及する。20分台には農業用の作業台を紹介し、22分台には農具について説明する。24分台には早速農業に取り組んでいることを話題にし、28分台には家の建築について相談する。拠点の完成状態や最終的な進行度は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=gQw8MDsewkc</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 408,
+      "text": "共同サーバーへのイナの参加について話す。"
+    },
+    {
+      "timestampSeconds": 996,
+      "text": "拠点の家について紹介する。"
+    },
+    {
+      "timestampSeconds": 1029,
+      "text": "拠点に作った作業台について説明する。"
+    },
+    {
+      "timestampSeconds": 1035,
+      "text": "作業台の種類の多さに触れる。"
+    },
+    {
+      "timestampSeconds": 1075,
+      "text": "ゲーム内の料理について話す。"
+    },
+    {
+      "timestampSeconds": 1097,
+      "text": "ニンジンの種に触れる。"
+    },
+    {
+      "timestampSeconds": 1249,
+      "text": "農業用の作業台を紹介する。"
+    },
+    {
+      "timestampSeconds": 1367,
+      "text": "農業用の道具について説明する。"
+    },
+    {
+      "timestampSeconds": 1441,
+      "text": "農業に取り組む様子について話す。"
+    },
+    {
+      "timestampSeconds": 1709,
+      "text": "建築が得意だという話題を出す。"
+    },
+    {
+      "timestampSeconds": 1713,
+      "text": "家の建築について相談する。"
+    },
+    {
+      "timestampSeconds": 1729,
+      "text": "家作りの得意さについて話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=gQw8MDsewkc",
+    "streamPublishedAt": "2026-01-23T21:29:47.000Z",
+    "articlePublishedAt": "2026-11-22T14:11:45Z",
+    "articleUpdatedAt": "2026-12-10T07:36:36.416749Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_29vud56w8lm",
+      "slug": "takanashi-kiara-29vud56w8lm",
+      "videoId": "29Vud56W8lM",
+      "title": "Kiaraが「Crash the Party」を改めて紹介　共同制作チームへの信頼を語る",
+      "summaryOneLine": "長時間のSuperchat readingから、Kiaraが直近の活動を振り返りつつCrash the Partyの共同制作相手をどのように受け止めていたかを短く確認できる",
+      "streamType": "other",
+      "publishedAt": "2026-07-26T20:10:29.000Z",
+      "durationSeconds": 7445,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0c5zs6wjtgi",
+      "slug": "takanashi-kiara-0c5zs6wjtgi",
+      "videoId": "0C5zs6WjtGI",
+      "title": "引いた後にも、次の目的を残す　Kiaraの『Arknights: Endfield』更新配信",
+      "summaryOneLine": "新要素への反応だけでなく、一つの結果を次の行動へ接続し、長い更新配信の現在地を保つKiaraの進め方を読める",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T19:17:15.000Z",
+      "durationSeconds": 11190,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0msmz4rk4k4",
+      "slug": "takanashi-kiara-0msmz4rk4k4",
+      "videoId": "0msmZ4rK4k4",
+      "title": "秒差をそろえ、熱を言葉にする　KiaraとEssieが並走した決勝ウォッチアロング",
+      "summaryOneLine": "この配信の中心は、どちらの予想が正しかったかではありません。",
+      "streamType": "event",
+      "publishedAt": "2026-07-19T18:30:15.000Z",
+      "durationSeconds": 13633,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_dilgbmot7og",
+      "slug": "takanashi-kiara-dilgbmot7og",
+      "videoId": "dIlgbmoT7og",
+      "title": "キアラのフランス対イングランド同時視聴、次の共同観戦企画を紹介",
+      "summaryOneLine": "小鳥遊キアラはサッカーの同時視聴配信で、映像の遅延について説明し、次回の共同観戦企画を予告した。",
+      "streamType": "other",
+      "publishedAt": "2026-07-18T20:30:14.000Z",
+      "durationSeconds": 9712,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fougvcpf4x8",
+      "slug": "takanashi-kiara-fougvcpf4x8",
+      "videoId": "foUgVcpF4x8",
+      "title": "キアラの誕生日にハロプロ曲を披露　Justiceの3Dゲストとダンスも",
+      "summaryOneLine": "誕生日ライブでハロプロ曲を披露し、ダンスゲストやJusticeの3D出演、当時の記念グッズを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-07-06T23:20:23.000Z",
+      "durationSeconds": 4199,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_3dlsggckrok",
+      "slug": "takanashi-kiara-3dlsggckrok",
+      "videoId": "3dlSGGCKrOk",
+      "title": "小鳥遊キアラ、オーストリア対アルジェリアを同時視聴　試合終盤の展開に悔しさ",
+      "summaryOneLine": "小鳥遊キアラがオーストリア対アルジェリアを同時視聴し、試合終盤の展開に反応した。",
+      "streamType": "other",
+      "publishedAt": "2026-06-28T02:56:09.000Z",
+      "durationSeconds": 4126,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

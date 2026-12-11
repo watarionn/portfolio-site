@@ -1,0 +1,312 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_grsdkhbxbja",
+  "slug": "ninomae-inanis-grsdkhbxbja",
+  "videoId": "grSdKHBXbJA",
+  "title": "イナニスの『Potion Craft』、錬金術の地図とレシピ保存を学ぶ",
+  "originalTitle": "【Potion Craft】 Ah, Yes, You've Come to the Right Place for Dr.Oopsie",
+  "originalUrl": "https://www.youtube.com/watch?v=grSdKHBXbJA",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2022-04-11T23:40:13.000Z",
+  "durationSeconds": 8924,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖は『Potion Craft』で薬屋を営むゲームのチュートリアルを進め、素材による地図上の移動やレシピ保存について確認した。",
+  "summaryOneLine": "一伊那尓栖は『Potion Craft』で薬屋を営むゲームのチュートリアルを進め、素材による地図上の移動やレシピ保存について確認した。",
+  "keyPoints": [
+    "ゲーム内の薬屋を開く導入を確認する。",
+    "錬金術の地図と素材の使い方を学ぶ。",
+    "レシピ保存と客への販売について確認する。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖は『Potion Craft』で薬屋を営むゲームのチュートリアルを進め、素材による地図上の移動やレシピ保存について確認した。</p>\n<h2>薬屋を開いて基本操作を学ぶ</h2>\n<p>8分台には薬を作ると話し、11分台には家を薬屋にするというゲーム内の導入に触れる。14分台には素材を大釜に加えることを確認し、錬金術の地図が素材による移動経路を示しているという説明を読む。15分台には地図の存在に反応し、かき混ぜる操作へと進んだ。</p>\n<h2>素材とレシピを工夫する</h2>\n<p>15分台にはかき混ぜることで地図上の印が移動するという説明に触れ、16分台には大釜を加熱して効果を付与する手順を確認する。回復薬ができたという反応もあった。22分台には素材をすりつぶすことで経路が変化することを学び、23分台には少ない素材で同じ薬を作れたというゲーム内の説明を読む。</p>\n<h2>レシピ保存から接客へ</h2>\n<p>23分台にはレシピ帳に作り方を保存し、次回の調合に利用できるという説明に触れる。続いて薬屋の客に商品を販売することも仕事だと確認し、24分台にはよく求められる薬を用意しておくというゲーム内の案内を読む。ここで紹介するのは架空のゲーム内の調合と販売であり、現実の薬の製造方法ではない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=grSdKHBXbJA</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 493,
+      "text": "薬を作ると話す。"
+    },
+    {
+      "timestampSeconds": 702,
+      "text": "家を薬屋にするというゲーム内の導入。"
+    },
+    {
+      "timestampSeconds": 709,
+      "text": "客を迎える準備についての説明。"
+    },
+    {
+      "timestampSeconds": 854,
+      "text": "素材を大釜に加える操作を確認する。"
+    },
+    {
+      "timestampSeconds": 895,
+      "text": "錬金術の地図に注目するよう説明される。"
+    },
+    {
+      "timestampSeconds": 898,
+      "text": "素材による移動経路についての説明。"
+    },
+    {
+      "timestampSeconds": 909,
+      "text": "地図の存在に反応する。"
+    },
+    {
+      "timestampSeconds": 919,
+      "text": "かき混ぜる操作を確認する。"
+    },
+    {
+      "timestampSeconds": 921,
+      "text": "地図上の印の移動についての説明。"
+    },
+    {
+      "timestampSeconds": 930,
+      "text": "目標地点へ移動させる操作を確認する。"
+    },
+    {
+      "timestampSeconds": 963,
+      "text": "大釜を加熱して効果を付与するゲーム内の説明。"
+    },
+    {
+      "timestampSeconds": 995,
+      "text": "回復薬に反応する。"
+    },
+    {
+      "timestampSeconds": 1316,
+      "text": "少ない素材で調合する方法についての説明。"
+    },
+    {
+      "timestampSeconds": 1333,
+      "text": "素材のすりつぶしと経路について確認する。"
+    },
+    {
+      "timestampSeconds": 1392,
+      "text": "少ない素材で同じ薬を作れたという説明。"
+    },
+    {
+      "timestampSeconds": 1407,
+      "text": "レシピ帳への保存について確認する。"
+    },
+    {
+      "timestampSeconds": 1409,
+      "text": "保存済みのレシピを再利用する説明。"
+    },
+    {
+      "timestampSeconds": 1413,
+      "text": "レシピ保存の操作を確認する。"
+    },
+    {
+      "timestampSeconds": 1427,
+      "text": "薬屋の仕事についての説明。"
+    },
+    {
+      "timestampSeconds": 1430,
+      "text": "客に薬を販売することについての説明。"
+    },
+    {
+      "timestampSeconds": 1434,
+      "text": "客が来たという案内。"
+    },
+    {
+      "timestampSeconds": 1464,
+      "text": "目的に応じた薬についての説明。"
+    },
+    {
+      "timestampSeconds": 1467,
+      "text": "よく求められる薬を用意するという説明。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=grSdKHBXbJA",
+    "streamPublishedAt": "2022-04-11T23:40:13.000Z",
+    "articlePublishedAt": "2026-11-22T15:03:25Z",
+    "articleUpdatedAt": "2026-12-09T08:16:55.444523Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "イナニスとカリオペのRHINOSHIELDコラボ紹介、スマートフォンケースのデザインへの関心",
+      "summaryOneLine": "一伊那尓栖と森カリオペは、提供表記のあるRHINOSHIELDとのコラボ配信で、スマートフォンケースをグッズにする際の難しさやデザインの選択について話した。",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

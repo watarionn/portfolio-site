@@ -1,0 +1,266 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_edttfiy-myo",
+  "slug": "mori-calliope-edttfiy-myo",
+  "videoId": "edTtFIy-Myo",
+  "title": "カリオペとキアラのPapers, Please、書類照合とルール確認",
+  "originalTitle": "【PAPERS, PLEASE】Inspector Calli and Kiara, at your F-Wording Service! #Holomyth #HololiveEnglish",
+  "originalUrl": "https://www.youtube.com/watch?v=edTtFIy-Myo",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2021-02-02T15:29:37.000Z",
+  "durationSeconds": 4714,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_mori_calliope",
+    "slug": "mori-calliope",
+    "displayName": "Mori Calliope"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "森カリオペと小鳥遊キアラの『Papers, Please』コラボでは、ゲーム内の入国審査で必要な書類や照合方法について会話した。",
+  "summaryOneLine": "森カリオペと小鳥遊キアラの『Papers, Please』コラボでは、ゲーム内の入国審査で必要な書類や照合方法について会話した。",
+  "keyPoints": [
+    "ゲーム内の役割について会話する。",
+    "旅券の情報を照合する案内を読む。",
+    "ルールブックを使って判断する方法を相談する。"
+  ],
+  "articleBodyHtml": "<p>森カリオペと小鳥遊キアラの『Papers, Please』コラボでは、ゲーム内の入国審査で必要な書類や照合方法について会話した。</p>\n<h2>審査官と保安官の役割</h2>\n<p>6分台にはキアラが審査官、カリオペが保安官という役割について冗談を交えた発言がある。15分台にはゲーム内の案内として、旅券の情報に矛盾がないか確認し、矛盾があれば入国を認めないという説明を読む。17分台には旅券とルールブックを照らし合わせることを相談する。</p>\n<h2>ルールブックで判断を確かめる</h2>\n<p>41分台には審査機能とルールブックの使い方を相談する。44分台には旅券が必要かを確認するやり取りがあり、59分台にもルールブックを使うことを話題にする。ゲーム内の判断方法に関する会話を中心に紹介し、現実の入国審査制度とは区別する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=edTtFIy-Myo</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 372,
+      "text": "保安官という役割について話す。"
+    },
+    {
+      "timestampSeconds": 375,
+      "text": "審査官と保安官という役割を話題にする。"
+    },
+    {
+      "timestampSeconds": 946,
+      "text": "旅券情報の矛盾を確認するよう案内される。"
+    },
+    {
+      "timestampSeconds": 949,
+      "text": "矛盾した情報がある場合の扱いについて読む。"
+    },
+    {
+      "timestampSeconds": 1055,
+      "text": "ルールブックを参照することを提案する。"
+    },
+    {
+      "timestampSeconds": 1056,
+      "text": "旅券との照合に言及する。"
+    },
+    {
+      "timestampSeconds": 2498,
+      "text": "審査機能を使うことを提案する。"
+    },
+    {
+      "timestampSeconds": 2500,
+      "text": "審査とルールブックについて話す。"
+    },
+    {
+      "timestampSeconds": 2695,
+      "text": "旅券が必要か尋ねる。"
+    },
+    {
+      "timestampSeconds": 2697,
+      "text": "旅券が必要だと答える。"
+    },
+    {
+      "timestampSeconds": 3582,
+      "text": "審査機能を使えないことに触れる。"
+    },
+    {
+      "timestampSeconds": 3583,
+      "text": "ルールブックを使うと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=edTtFIy-Myo",
+    "streamPublishedAt": "2021-02-02T15:29:37.000Z",
+    "articlePublishedAt": "2026-11-19T14:19:47Z",
+    "articleUpdatedAt": "2026-12-11T00:11:26.157635Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0ootopu1mbo",
+      "slug": "mori-calliope-0ootopu1mbo",
+      "videoId": "0OoToPU1Mbo",
+      "title": "偶然集まった仲間を一つの場へ　Calliope Moriの「hotel talk」が写した本番前夜",
+      "summaryOneLine": "performance内容の予想ではなく、偶然の集合、近況、期待を受け止めることで本番前夜の空気を作る配信設計を読める",
+      "streamType": "event",
+      "publishedAt": "2026-07-03T03:01:02.000Z",
+      "durationSeconds": 4862,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gekgtyjrvum",
+      "slug": "mori-calliope-gekgtyjrvum",
+      "videoId": "gEKGTYJRVUM",
+      "title": "仲間との掛け合いを楽しむ　カリオペの元祖ホロヨイ",
+      "summaryOneLine": "森カリオペが仲間を迎えて飲み物や食事を題材に会話する『元祖ホロヨイ』。音声を確認して交流を始め、音楽や食べ物について冗談を交える。",
+      "streamType": "other",
+      "publishedAt": "2026-06-06T10:32:02.000Z",
+      "durationSeconds": 5357,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ps5pxgjneq",
+      "slug": "mori-calliope-ps5pxgjneq",
+      "videoId": "-Ps5pxGJNEQ",
+      "title": "「遊びたい」は映像のどこから生まれる？　CalliopeとBijouのState of Play観察軸",
+      "summaryOneLine": "発表タイトルの一覧ではなく、二人が映像のどこを見て『遊びたい』へ判断を進めたかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-06-02T20:56:36.000Z",
+      "durationSeconds": 4836,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_5baoyp1eboi",
+      "slug": "mori-calliope-5baoyp1eboi",
+      "videoId": "5BaOYp1EBOI",
+      "title": "仲間と材料を準備してケーキを作る　カリオペのお菓子作りコラボ",
+      "summaryOneLine": "森カリオペが仲間とお菓子作りを行う配信。材料の受け渡しからクリームやソースの準備、ケーキの組み立てについての会話まで、共同作業の様子を取り上げる。",
+      "streamType": "other",
+      "publishedAt": "2026-05-24T02:02:01.000Z",
+      "durationSeconds": 8420,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_e7bp1efohh4",
+      "slug": "mori-calliope-e7bp1efohh4",
+      "videoId": "E7bP1EFoHh4",
+      "title": "ひなたの最新動向とファンへのメッセージ",
+      "summaryOneLine": "ひなたは暗い部屋にいる様子で、視聴者に向けて「wave」が見られないことや、以前の配信が短すぎたことを言及しています。",
+      "streamType": "other",
+      "publishedAt": "2026-05-12T03:59:58.000Z",
+      "durationSeconds": 475,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "short",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_6yexplzooyk",
+      "slug": "mori-calliope-6yexplzooyk",
+      "videoId": "6yEXpLzoOYk",
+      "title": "初めてのミニゲームに挑む　カリオペとモココのWarioWare 3Dコラボ",
+      "summaryOneLine": "森カリオペがモココ・アビスガードと『WarioWare: Move It!』を遊ぶ3Dコラボ配信。ゲームについての知識を確かめ、短い課題に取り組みながら互いに声を掛け合う。",
+      "streamType": "other",
+      "publishedAt": "2026-04-19T03:56:39.000Z",
+      "durationSeconds": 6483,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_mori_calliope",
+        "slug": "mori-calliope",
+        "displayName": "Mori Calliope"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

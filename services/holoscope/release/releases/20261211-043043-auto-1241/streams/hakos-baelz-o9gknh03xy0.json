@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_o9gknh03xy0",
+  "slug": "hakos-baelz-o9gknh03xy0",
+  "videoId": "O9GknH03Xy0",
+  "title": "事故現場を探しながら巡回する　ベールズとスバルのPolice Simulator",
+  "originalTitle": "≪Police Simulator: Patrol Officers≫ Oozora Police at your Service! w/ Oozora Subaru",
+  "originalUrl": "https://www.youtube.com/watch?v=O9GknH03Xy0",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-08-30T04:51:57.000Z",
+  "durationSeconds": 6270,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_hakos_baelz",
+    "slug": "hakos-baelz",
+    "displayName": "Hakos Baelz"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ハコス・ベールズが大空スバルと『Police Simulator: Patrol Officers』を遊ぶ配信。警察官になりきってゲーム内の出来事に対応し、互いに声を掛けながら巡回を進める。",
+  "summaryOneLine": "ハコス・ベールズが大空スバルと『Police Simulator: Patrol Officers』を遊ぶ配信。警察官になりきってゲーム内の出来事に対応し、互いに声を掛けながら巡回を進める。",
+  "keyPoints": [
+    "事故現場を探す。",
+    "ゲーム内の人物との会話に反応する。",
+    "交通対応の役割について話す。"
+  ],
+  "articleBodyHtml": "<p>ハコス・ベールズが大空スバルと『Police Simulator: Patrol Officers』を遊ぶ配信。警察官になりきってゲーム内の出来事に対応し、互いに声を掛けながら巡回を進める。</p>\n<h2>事故現場を探す</h2>\n<p>10分台には警察車両を呼んだことを話し、事故が起きた場所を探す。サイレンが聞こえるという発言もあり、仲間と次に向かう場所を確認する場面だ。実際の警察活動ではなくゲーム内の出来事として紹介する。</p>\n<h2>人物との会話</h2>\n<p>45分台には目撃した内容を尋ね、方向指示器を使い忘れたというゲーム内の会話に反応する。謝罪したことにも触れる。現実の交通違反や法律について判断するものではない。</p>\n<h2>巡回中の役割分担</h2>\n<p>75分台には交通対応を担当するという会話があり、速度を確認することにも触れる。ゲーム内で役割を引き受けながら進める様子を紹介する。具体的な処理結果、得点、現実の職務手順は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=O9GknH03Xy0</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 602,
+      "text": "警察車両を呼んだことを話す。"
+    },
+    {
+      "timestampSeconds": 608,
+      "text": "事故現場を探す必要があると話す。"
+    },
+    {
+      "timestampSeconds": 611,
+      "text": "事故現場の場所を尋ねる。"
+    },
+    {
+      "timestampSeconds": 613,
+      "text": "サイレンが聞こえると話す。"
+    },
+    {
+      "timestampSeconds": 2706,
+      "text": "目撃した内容を尋ねる。"
+    },
+    {
+      "timestampSeconds": 2708,
+      "text": "方向指示器についてのゲーム内の発言を読む。"
+    },
+    {
+      "timestampSeconds": 2710,
+      "text": "謝罪したことに反応する。"
+    },
+    {
+      "timestampSeconds": 4508,
+      "text": "交通対応についての案内を聞く。"
+    },
+    {
+      "timestampSeconds": 4510,
+      "text": "対応を引き受けると話す。"
+    },
+    {
+      "timestampSeconds": 4514,
+      "text": "速度を確認すると話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=O9GknH03Xy0",
+    "streamPublishedAt": "2023-08-30T04:51:57.000Z",
+    "articlePublishedAt": "2026-11-06T20:56:39Z",
+    "articleUpdatedAt": "2026-12-07T07:39:58.411541Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_smkxcszskqm",
+      "slug": "hakos-baelz-smkxcszskqm",
+      "videoId": "smKxCsZSkqM",
+      "title": "ハコス・ベールズ、1時間の雑談で夢や声のフィルター、食事の話題を語る",
+      "summaryOneLine": "声のフィルターで遊びながら、夢やスポーツの呼び方、スペイン語、読書、食事などを気ままに語った1時間。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-28T01:01:16.000Z",
+      "durationSeconds": 3477,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_r3xpghkhawu",
+      "slug": "hakos-baelz-r3xpghkhawu",
+      "videoId": "R3XpghKHaWU",
+      "title": "スピーカーの感情と今後の活動に関する考察",
+      "summaryOneLine": "スピーカーは、今後の協力活動について不安と希望の両方の感情を抱えている様子が窺える。具体的には、「But hopefully I can.」や「And then there's a very exciting collab that's happening on Sunday.」といった発言から、今後の協力活動に期待を寄せている一方で、その詳細についてはまだ明らかにされていないことがわかる。",
+      "streamType": "other",
+      "publishedAt": "2026-06-08T02:11:28.000Z",
+      "durationSeconds": 6202,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_hp8jp6fdd-i",
+      "slug": "hakos-baelz-hp8jp6fdd-i",
+      "videoId": "Hp8jp6fdd-I",
+      "title": "HoloScopeのひなたが語る物語の魅力とゲームの感動",
+      "summaryOneLine": "ひなたは、この物語が非常に魅力的であり、30分間楽しむことができると言っています。彼女は「Ah」という感嘆の声を上げながら、その体験を語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-03-02T00:50:00.000Z",
+      "durationSeconds": 2388,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-03",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_ctbzb0db5hu",
+      "slug": "hakos-baelz-ctbzb0db5hu",
+      "videoId": "Ctbzb0dB5HU",
+      "title": "ハコス・ベールズ、マインスイーパーに挑戦　巨大ネズミのぬいぐるみも紹介",
+      "summaryOneLine": "数字から爆弾の位置を推理するマインスイーパーに挑戦し、翌日の予定と巨大ぬいぐるみを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-02-27T04:04:59.000Z",
+      "durationSeconds": 5861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_las46qlpbc0",
+      "slug": "hakos-baelz-las46qlpbc0",
+      "videoId": "lAS46QLpBc0",
+      "title": "日本語のフレーズに挑戦する　ベールズのHoloType",
+      "summaryOneLine": "ハコス・ベールズが『HoloType: Treasure Zombie Island』を遊ぶ配信。日本語について自分の感想を述べ、さまざまなフレーズを口にしながらゲームを進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-19T02:54:46.000Z",
+      "durationSeconds": 5068,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_mqbu8cbxpii",
+      "slug": "hakos-baelz-mqbu8cbxpii",
+      "videoId": "mQbU8cbxpiI",
+      "title": "オレンジの砂糖漬けとチョコ作り　ベールズのバレンタイン配信",
+      "summaryOneLine": "ハコス・ベールズがバレンタインのチョコレート作りに取り組む手元カメラ配信。先に作るものを考え、調理に使う道具を確認しながら作業を進める。",
+      "streamType": "other",
+      "publishedAt": "2026-02-14T02:41:47.000Z",
+      "durationSeconds": 5591,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_hakos_baelz",
+        "slug": "hakos-baelz",
+        "displayName": "Hakos Baelz"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

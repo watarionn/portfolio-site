@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_h0wwiwrszbg",
+  "slug": "shiori-novella-h0wwiwrszbg",
+  "videoId": "H0wwIWrSzbg",
+  "title": "シオリの『hololive ERROR』、複数のエンディングを目指す探索",
+  "originalTitle": "【Hololive ERROR ✂️】I Won't Let You Get Away (ALL Endings)",
+  "originalUrl": "https://www.youtube.com/watch?v=H0wwIWrSzbg",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-01-29T23:03:12.000Z",
+  "durationSeconds": 10471,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_shiori_novella",
+    "slug": "shiori-novella",
+    "displayName": "Shiori Novella"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "シオリ・ノヴェラは『hololive ERROR』で、学校を舞台とした探索を進めながら、複数のエンディングへ分岐する条件や章の選択について考えた。",
+  "summaryOneLine": "シオリ・ノヴェラは『hololive ERROR』で、学校を舞台とした探索を進めながら、複数のエンディングへ分岐する条件や章の選択について考えた。",
+  "keyPoints": [
+    "学校を舞台としたゲームの章や構成を確認する。",
+    "エンディングの分岐条件について考える。",
+    "章選択機能を利用して別の結末を目指す。"
+  ],
+  "articleBodyHtml": "<p>シオリ・ノヴェラは『hololive ERROR』で、学校を舞台とした探索を進めながら、複数のエンディングへ分岐する条件や章の選択について考えた。</p>\n<h2>作品の構成を確認する</h2>\n<p>4分台にはどのような作品かまだ分からないと話し、章の数を確認する。5分台にはゲームを始める操作について触れ、6分台後半には学校を舞台とする作品で複数のエンディングがあるという理解を話す。11分台には学校へ移動するのか尋ね、13分台には扉を通らず出口へ向かうことを考えた。</p>\n<h2>物語の分岐に関心を持つ</h2>\n<p>18分台後半には複数のエンディングがあることを改めて話し、21分台にはどのような結末になるか予想する。50分台には分岐の条件を知りたいと述べ、ゲーム内で調べる対象が関係するのではないかと考えた。1時間6分台には二番目のエンディングに言及する。</p>\n<h2>章選択を使って再挑戦する</h2>\n<p>1時間9分台には章を選べることに気付き、1時間10分台には別のエンディングも目指すと話す。1時間11分台には分岐数について認識を見直し、一番目のエンディングを目指すという考えを述べた。1時間13分台には章選択機能を好意的に評価し、1時間18分台には再開する章について考える。物語の結末や全エンディングの達成状況は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=H0wwIWrSzbg</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 261,
+      "text": "作品への予想について話す。"
+    },
+    {
+      "timestampSeconds": 279,
+      "text": "章の数を尋ねる。"
+    },
+    {
+      "timestampSeconds": 324,
+      "text": "ゲーム開始の操作を確認する。"
+    },
+    {
+      "timestampSeconds": 401,
+      "text": "複数のエンディングがあることに触れる。"
+    },
+    {
+      "timestampSeconds": 415,
+      "text": "学校を舞台とすることに反応する。"
+    },
+    {
+      "timestampSeconds": 690,
+      "text": "学校へ移動するのか尋ねる。"
+    },
+    {
+      "timestampSeconds": 824,
+      "text": "扉を通らないという案を考える。"
+    },
+    {
+      "timestampSeconds": 826,
+      "text": "出口へ向かう方法を考える。"
+    },
+    {
+      "timestampSeconds": 1120,
+      "text": "複数のエンディングについて確認する。"
+    },
+    {
+      "timestampSeconds": 1280,
+      "text": "どのような結末になるか予想する。"
+    },
+    {
+      "timestampSeconds": 3032,
+      "text": "別の分岐も探索したいと話す。"
+    },
+    {
+      "timestampSeconds": 3035,
+      "text": "分岐条件について考える。"
+    },
+    {
+      "timestampSeconds": 4013,
+      "text": "二番目のエンディングに言及する。"
+    },
+    {
+      "timestampSeconds": 4152,
+      "text": "章選択機能に気付く。"
+    },
+    {
+      "timestampSeconds": 4224,
+      "text": "到達した結末の意味を考える。"
+    },
+    {
+      "timestampSeconds": 4252,
+      "text": "別のエンディングも目指すと話す。"
+    },
+    {
+      "timestampSeconds": 4296,
+      "text": "確認できたエンディング数について話す。"
+    },
+    {
+      "timestampSeconds": 4299,
+      "text": "分岐数について認識を見直す。"
+    },
+    {
+      "timestampSeconds": 4304,
+      "text": "一番目のエンディングを目指すと話す。"
+    },
+    {
+      "timestampSeconds": 4378,
+      "text": "章選択機能を好意的に評価する。"
+    },
+    {
+      "timestampSeconds": 4717,
+      "text": "再開する必要があるか確認する。"
+    },
+    {
+      "timestampSeconds": 4727,
+      "text": "再開について話す。"
+    },
+    {
+      "timestampSeconds": 4744,
+      "text": "第四章へ向かうと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=H0wwIWrSzbg",
+    "streamPublishedAt": "2024-01-29T23:03:12.000Z",
+    "articlePublishedAt": "2026-11-23T08:19:21Z",
+    "articleUpdatedAt": "2026-12-10T00:47:56.877801Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_1fnun8pc9pa",
+      "slug": "shiori-novella-1fnun8pc9pa",
+      "videoId": "1fNUN8pC9PA",
+      "title": "飛行機は「空を飛ぶ列車」？Shioriが『Denshattack!』の世界設定に注目",
+      "summaryOneLine": "3時間超の配信から、列車アクションの背後にある災害後の世界設定へShioriの関心が向いた約1分の場面を追える",
+      "streamType": "game",
+      "publishedAt": "2026-07-20T19:55:37.000Z",
+      "durationSeconds": 11484,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1gcsfs7zfko",
+      "slug": "shiori-novella-1gcsfs7zfko",
+      "videoId": "1GcsFS7zfko",
+      "title": "仲間に助けられても、自分で戦いたい　ShioriのDark Souls 2協力プレイ",
+      "summaryOneLine": "攻略順の再話ではなく、協力者の強さを調整してでも自分の挑戦を残し、参加機会を分けるShioriの配信の仕方が分かる",
+      "streamType": "game",
+      "publishedAt": "2026-01-27T02:47:14.000Z",
+      "durationSeconds": 20020,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-01",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-eup_sxh20y",
+      "slug": "shiori-novella-eup-sxh20y",
+      "videoId": "-eUP_SxH20Y",
+      "title": "勝てる編成と残したい仲間のあいだで　ShioriのDigimonパーティ再設計",
+      "summaryOneLine": "編成判断が単なる強さ順ではなく、属性の重複、行動順、回復制限、育成待ち、仲間への愛着を状況ごとに調整する作業だと分かる",
+      "streamType": "game",
+      "publishedAt": "2025-11-20T02:38:07.000Z",
+      "durationSeconds": 18952,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-11",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0l5x0tzyykw",
+      "slug": "shiori-novella-0l5x0tzyykw",
+      "videoId": "0L5X0TZYyKw",
+      "title": "戻れる道を先に作る　Shioriの『Cronos: The New Dawn』資源管理",
+      "summaryOneLine": "恐怖への反応ではなく、戻れる状態を先に作ることで探索の損失を抑える判断の連鎖を読める",
+      "streamType": "game",
+      "publishedAt": "2025-10-02T01:48:43.000Z",
+      "durationSeconds": 16803,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-10",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_273i3ui7ulg",
+      "slug": "shiori-novella-273i3ui7ulg",
+      "videoId": "273I3ui7uLg",
+      "title": "Monster Hunter: WildsでCharge Bladeに挑戦　複雑な操作を実戦で少しずつ確認",
+      "summaryOneLine": "長時間配信の中から、Charge Bladeを初めて本格的に触る場面と、試行錯誤しながら操作感を掴んでいく過程を短く追える",
+      "streamType": "game",
+      "publishedAt": "2025-03-14T04:38:59.000Z",
+      "durationSeconds": 12716,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-03",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1vsev3wqkgq",
+      "slug": "shiori-novella-1vsev3wqkgq",
+      "videoId": "1VsEV3wQKGQ",
+      "title": "注文と厨房が混線する　Shioriたちの「FastFood Simulator」配信",
+      "summaryOneLine": "複数人の会話が交差する配信を、開店時の役割、注文の混線、難易度変更、ドライブスルーとフライドポテトの導入として追いやすく整理できる",
+      "streamType": "game",
+      "publishedAt": "2025-02-11T04:15:00.000Z",
+      "durationSeconds": 7925,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_shiori_novella",
+        "slug": "shiori-novella",
+        "displayName": "Shiori Novella"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

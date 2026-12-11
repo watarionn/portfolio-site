@@ -1,0 +1,260 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_bqk1ywhtto8",
+  "slug": "ninomae-inanis-bqk1ywhtto8",
+  "videoId": "bQK1ywHTTo8",
+  "title": "イナのMinecraftサーバー観光、ねねとポルカと建築を巡る",
+  "originalTitle": "【Minecraft】 Hololive JP Server Tour with Nene and Polka!! ♥♥♥",
+  "originalUrl": "https://www.youtube.com/watch?v=bQK1ywHTTo8",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2020-12-24T01:11:04.000Z",
+  "durationSeconds": 7198,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖は桃鈴ねね、尾丸ポルカとのMinecraftコラボでホロライブの日本側サーバーを巡り、共同で使う家やメンバーの建築について会話した。",
+  "summaryOneLine": "一伊那尓栖は桃鈴ねね、尾丸ポルカとのMinecraftコラボでホロライブの日本側サーバーを巡り、共同で使う家やメンバーの建築について会話した。",
+  "keyPoints": [
+    "日本側サーバーの建物を話題にする。",
+    "共同の家や建築について感想を交わす。",
+    "今後の交流や共同建築について話す。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖は桃鈴ねね、尾丸ポルカとのMinecraftコラボでホロライブの日本側サーバーを巡り、共同で使う家やメンバーの建築について会話した。</p>\n<h2>共同の家とサーバーの建築</h2>\n<p>15分台には共同で使う家について話し、その呼び方を相談する。18分台には5期生の建物が話題になる。39分台には新しくできた建物に触れ、ねねとラミィの共同の家として紹介する会話がある。</p>\n<h2>建築への感想と次の交流</h2>\n<p>58分台には不知火フレアの家について感想が交わされ、78分台には建築の技術について話す。87分台にはサーバー観光からフレアの家の観光になっているという冗談交じりの発言がある。116分台にはEN側にも来てほしいという会話や、三人で家を作る提案が出る。建築の外観や完成度は直接確認していないため、発言内容を中心に紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=bQK1ywHTTo8</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 927,
+      "text": "共同で使う家について会話する。"
+    },
+    {
+      "timestampSeconds": 1086,
+      "text": "5期生の建物を話題にする。"
+    },
+    {
+      "timestampSeconds": 2372,
+      "text": "新しい建物に言及する。"
+    },
+    {
+      "timestampSeconds": 2382,
+      "text": "ねねとラミィの共同の家について話す。"
+    },
+    {
+      "timestampSeconds": 2389,
+      "text": "建物と居住用の部屋について話す。"
+    },
+    {
+      "timestampSeconds": 3481,
+      "text": "フレアの家について感想を述べる。"
+    },
+    {
+      "timestampSeconds": 4658,
+      "text": "建築の技術について話す。"
+    },
+    {
+      "timestampSeconds": 5257,
+      "text": "フレアの家の観光になっていると話す。"
+    },
+    {
+      "timestampSeconds": 6996,
+      "text": "EN側への訪問を呼びかける。"
+    },
+    {
+      "timestampSeconds": 7006,
+      "text": "三人で家を作ることを提案する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=bQK1ywHTTo8",
+    "streamPublishedAt": "2020-12-24T01:11:04.000Z",
+    "articlePublishedAt": "2026-11-17T10:11:36Z",
+    "articleUpdatedAt": "2026-12-10T09:52:12.579605Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "イナニスとカリオペのRHINOSHIELDコラボ紹介、スマートフォンケースのデザインへの関心",
+      "summaryOneLine": "一伊那尓栖と森カリオペは、提供表記のあるRHINOSHIELDとのコラボ配信で、スマートフォンケースをグッズにする際の難しさやデザインの選択について話した。",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_d7vpdjhipp8",
+  "slug": "gigi-murin-d7vpdjhipp8",
+  "videoId": "D7VPDjhIpp8",
+  "title": "グレムを積み重ねるお絵かき企画　ジジのGO LIVE for LOVE!",
+  "originalTitle": "【GO LIVE for LOVE!】EVERY 50$ A GREM GETS ADDED TO THE STACK!",
+  "originalUrl": "https://www.youtube.com/watch?v=D7VPDjhIpp8",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2026-02-18T01:08:45.000Z",
+  "durationSeconds": 7222,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_gigi_murin",
+    "slug": "gigi-murin",
+    "displayName": "Gigi Murin"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ジジ・ムリンがGO LIVE for LOVE!の企画でグレムを描く配信。配信タイトルでは50ドルごとに一体を追加するルールを掲げ、キャンバスや描き方について考えながら作品を制作する。",
+  "summaryOneLine": "ジジ・ムリンがGO LIVE for LOVE!の企画でグレムを描く配信。配信タイトルでは50ドルごとに一体を追加するルールを掲げ、キャンバスや描き方について考えながら作品を制作する。",
+  "keyPoints": [
+    "キャンバスの大きさを考える。",
+    "グレムの向きや形を工夫する。",
+    "制作中にファイル保存を確認する。"
+  ],
+  "articleBodyHtml": "<p>ジジ・ムリンがGO LIVE for LOVE!の企画でグレムを描く配信。配信タイトルでは50ドルごとに一体を追加するルールを掲げ、キャンバスや描き方について考えながら作品を制作する。</p>\n<h2>キャンバスと描画の準備</h2>\n<p>15分台には描くグレムの数に対してキャンバスが十分か考える。解像度や用紙の大きさについて話し、絵が長くなることを気にする。企画のルールは元タイトルに基づく。</p>\n<h2>形や向きの工夫</h2>\n<p>30分台にはグレムのしっぽについて話し、60分台には右を向くグレムの形を虫にたとえる。描く向きによって印象が変わることへの感想を取り上げる。</p>\n<h2>作品を保存する</h2>\n<p>75分台にはグレムの塔を保存しようとしてエラーが出たことに反応し、改めて保存を試す。90分台にも異なる目の描き方について話す。最終的な寄付額、描画数、完成ファイルの公開状況は確認できた範囲を超えて断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=D7VPDjhIpp8</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 901,
+      "text": "キャンバスの大きさが足りるか考える。"
+    },
+    {
+      "timestampSeconds": 904,
+      "text": "描くグレムの数について話す。"
+    },
+    {
+      "timestampSeconds": 907,
+      "text": "絵が長くなると話す。"
+    },
+    {
+      "timestampSeconds": 910,
+      "text": "解像度について話す。"
+    },
+    {
+      "timestampSeconds": 913,
+      "text": "用紙の大きさについて話す。"
+    },
+    {
+      "timestampSeconds": 1812,
+      "text": "グレムのしっぽについて話す。"
+    },
+    {
+      "timestampSeconds": 1823,
+      "text": "しっぽの動きを表現する。"
+    },
+    {
+      "timestampSeconds": 1825,
+      "text": "しっぽについて冗談を交える。"
+    },
+    {
+      "timestampSeconds": 3604,
+      "text": "右向きのグレムについて話す。"
+    },
+    {
+      "timestampSeconds": 4506,
+      "text": "保存エラーに反応する。"
+    },
+    {
+      "timestampSeconds": 4517,
+      "text": "改めて保存しようとする。"
+    },
+    {
+      "timestampSeconds": 4521,
+      "text": "保存できたという反応を述べる。"
+    },
+    {
+      "timestampSeconds": 5414,
+      "text": "異なる描き方と目について話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=D7VPDjhIpp8",
+    "streamPublishedAt": "2026-02-18T01:08:45.000Z",
+    "articlePublishedAt": "2026-11-18T14:02:49Z",
+    "articleUpdatedAt": "2026-12-07T06:40:56.983934Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_csrxvi_-7s8",
+      "slug": "gigi-murin-csrxvi-7s8",
+      "videoId": "CsrXVi_-7S8",
+      "title": "ひなたとハルカの関係とアスカーの助け",
+      "summaryOneLine": "ひなたとハルカは、お互いに照れくさくて顔を赤らめ、アスカーの助けを借りて互いに押しのけ合っている。",
+      "streamType": "other",
+      "publishedAt": "2026-07-13T21:02:24.000Z",
+      "durationSeconds": 9832,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1tuyyzbcq_e",
+      "slug": "gigi-murin-1tuyyzbcq-e",
+      "videoId": "1TUyyzbCq_E",
+      "title": "新ストーリーを追い、武器を試す　Gigi Murinの「Endless Ragnarok」体験",
+      "summaryOneLine": "ゲームの新要素を機能一覧にせず、物語へ進むための条件、キャラクターの試用、戦闘中の反応、武器システムの変化として時刻付きで把握できる",
+      "streamType": "game",
+      "publishedAt": "2026-07-09T21:01:27.000Z",
+      "durationSeconds": 11548,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cp17jocypxw",
+      "slug": "gigi-murin-cp17jocypxw",
+      "videoId": "cp17jocYpXw",
+      "title": "隠れる場所や色を工夫する　ジジのMeccha Chameleon",
+      "summaryOneLine": "ジジ・ムリンが仲間と『Meccha Chameleon』を遊ぶ配信。隠れるための時間や色の調整について相談し、互いを探すゲームを楽しむ。",
+      "streamType": "other",
+      "publishedAt": "2026-06-30T00:00:21.000Z",
+      "durationSeconds": 7960,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0erntlrv7-c",
+      "slug": "gigi-murin-0erntlrv7-c",
+      "videoId": "0erNTlRV7-c",
+      "title": "「For Justice!」が組織になるまで　Gigiが選んだKnights of Justice",
+      "summaryOneLine": "この配信をGigi視点で追うと、Chapter 3の出来事そのものより、「自分たちは何のために戦うのか」を決めていく過程が一本の線になります。",
+      "streamType": "game",
+      "publishedAt": "2026-05-30T04:02:15Z",
+      "durationSeconds": 10034,
+      "thumbnailUrl": "https://i.ytimg.com/vi/0erNTlRV7-c/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0wu1lnq1jbq",
+      "slug": "gigi-murin-0wu1lnq1jbq",
+      "videoId": "0wu1lnq1JBQ",
+      "title": "時系列を解かずに物語へ乗る　Gigiの『13 Sentinels: Aegis Rim』と焼きそばパン",
+      "summaryOneLine": "05:07:23ごろ、Gigiは物語をfunnyでgoofyだと笑いつつ、mysteryはintriguingだと振り返ります。謎を早く正解へ変えるより、謎のまま反応し続ける。その読み方が、5時間超の配信を一本の冒険にしていました。",
+      "streamType": "game",
+      "publishedAt": "2026-05-13T21:07:07.000Z",
+      "durationSeconds": 18553,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-vzxlwyoa-8",
+      "slug": "gigi-murin-vzxlwyoa-8",
+      "videoId": "-VZxLwYOa-8",
+      "title": "ポータルが足りないなら地下鉄を掘る　GigiのHytale交通網づくり",
+      "summaryOneLine": "5時間を超える採掘を単純作業としてではなく、接続、目印、拡張性を順に備える共同ワールドのインフラ設計として理解できる",
+      "streamType": "game",
+      "publishedAt": "2026-05-01T21:04:23.000Z",
+      "durationSeconds": 19212,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_gigi_murin",
+        "slug": "gigi-murin",
+        "displayName": "Gigi Murin"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

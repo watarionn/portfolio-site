@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_v_jkbqklqnvm",
+  "slug": "irys-jkbqklqnvm",
+  "videoId": "_jkBQKlQNVM",
+  "title": "IRySの歌枠、新しく覚えた楽曲と選曲の相談",
+  "originalTitle": "【Singing Stream】Oh Yeah KARAOKE~! 歌枠",
+  "originalUrl": "https://www.youtube.com/watch?v=_jkBQKlQNVM",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2022-12-09T06:36:25.000Z",
+  "durationSeconds": 8446,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_irys",
+    "slug": "irys",
+    "displayName": "IRyS"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "IRySのカラオケ配信では、新たに覚えた楽曲について話し、歌唱の進み具合を振り返りながら次の曲を選ぶ場面があった。",
+  "summaryOneLine": "IRySのカラオケ配信では、新たに覚えた楽曲について話し、歌唱の進み具合を振り返りながら次の曲を選ぶ場面があった。",
+  "keyPoints": [
+    "配信の待機中まで楽曲を覚えていたと話す。",
+    "新しく覚えた四曲について触れ、歌唱済みの曲を振り返る。",
+    "使用できるカラオケ音源と次の選曲について話す。"
+  ],
+  "articleBodyHtml": "<p>IRySのカラオケ配信では、新たに覚えた楽曲について話し、歌唱の進み具合を振り返りながら次の曲を選ぶ場面があった。</p>\n<h2>新しい曲を覚えて臨む歌枠</h2>\n<p>6分台には、配信の待機画面が出ている間も楽曲を覚えていたと話す。15分台には新しく覚えた曲が少なくとも四つあると述べる。50分台には改めて四曲を覚えたことに触れ、そのうち何曲をすでに歌ったのかを考える。歌枠の準備と進行について本人が言葉にした場面だ。</p>\n<h2>次の選曲とカラオケ音源</h2>\n<p>56分台には、気に入っている曲について使えるカラオケ音源が見つからないと話す。57分台には次に歌う曲を何にするか考える。ここでは曲の準備や選曲についての発言を中心に紹介し、確認できない曲名や歌唱順、歌詞の内容までは断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=_jkBQKlQNVM</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 400,
+      "text": "楽曲を覚えていたことを話す。"
+    },
+    {
+      "timestampSeconds": 404,
+      "text": "待機画面の間も覚えていたと話す。"
+    },
+    {
+      "timestampSeconds": 943,
+      "text": "少なくとも四曲を覚えたと述べる。"
+    },
+    {
+      "timestampSeconds": 949,
+      "text": "新しい四曲について話す。"
+    },
+    {
+      "timestampSeconds": 3039,
+      "text": "当日覚えた四曲について話す。"
+    },
+    {
+      "timestampSeconds": 3041,
+      "text": "新曲のうち何曲を歌ったか考える。"
+    },
+    {
+      "timestampSeconds": 3362,
+      "text": "気に入っている曲について話す。"
+    },
+    {
+      "timestampSeconds": 3364,
+      "text": "使えるカラオケ音源が見つからないと話す。"
+    },
+    {
+      "timestampSeconds": 3448,
+      "text": "次の曲について言及する。"
+    },
+    {
+      "timestampSeconds": 3454,
+      "text": "次に歌う曲を考える。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=_jkBQKlQNVM",
+    "streamPublishedAt": "2022-12-09T06:36:25.000Z",
+    "articlePublishedAt": "2026-11-14T15:20:20Z",
+    "articleUpdatedAt": "2026-12-11T00:09:07.811162Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_1zom2tsqsry",
+      "slug": "irys-1zom2tsqsry",
+      "videoId": "1ZOM2TsqsrY",
+      "title": "「フルコンしたい、できない！」Hololive Dreamsで挑み続けたIRySのリズムゲーム配信",
+      "summaryOneLine": "約4時間半の配信からリズムゲーム挑戦の節目を追える",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T10:34:52.000Z",
+      "durationSeconds": 16740,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-whoqyb8dyo",
+      "slug": "irys-whoqyb8dyo",
+      "videoId": "-WHOqyb8dyo",
+      "title": "説明された「力」を走って調整する　IRySのRS50スポンサー配信",
+      "summaryOneLine": "製品仕様の要約ではなく、IRySが説明された機能を実際の運転でどう認識し、自分に合う強さへ調整したかが分かる",
+      "streamType": "event",
+      "publishedAt": "2026-05-03T03:00:41.000Z",
+      "durationSeconds": 11825,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4__3dh2j0eg",
+      "slug": "irys-4-3dh2j0eg",
+      "videoId": "4__3dh2J0eg",
+      "title": "IRyS、気ままな歌枠で選曲を楽しむ",
+      "summaryOneLine": "IRySが、喉をいたわりながら懐かしい曲や候補曲を気ままに歌い、視聴者とのやりとりを楽しんだ歌枠。",
+      "streamType": "other",
+      "publishedAt": "2026-02-01T16:55:22.000Z",
+      "durationSeconds": 8130,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-lom8web73c",
+      "slug": "irys-lom8web73c",
+      "videoId": "-loM8WEB73c",
+      "title": "自動編成に任せきらない　IRySが『CookieRun: Kingdom』初見で作ったチーム",
+      "summaryOneLine": "自動編成は完成した答えではなく、配置、回復、スキル優先、新キャラへの愛着をプレイヤーが調整する出発点だと分かる",
+      "streamType": "game",
+      "publishedAt": "2026-01-23T07:43:32.000Z",
+      "durationSeconds": 12729,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-01",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_4mxhvhk5qbm",
+      "slug": "irys-4mxhvhk5qbm",
+      "videoId": "4mxHVHK5QbM",
+      "title": "2026年、スペインの伝統と新年の習慣",
+      "summaryOneLine": "2026年が来た。新年の祝いが行われている様子が確認されている。この年の新年は、多くの人々が楽しんでいる。",
+      "streamType": "other",
+      "publishedAt": "2025-12-31T15:49:17.000Z",
+      "durationSeconds": 9255,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_2zrj0zzzlz8",
+      "slug": "irys-2zrj0zzzlz8",
+      "videoId": "2zrJ0ZZzLz8",
+      "title": "IRySが「ゆるホロチームカート」で初の1位　16人で走った年末の『マリオカート ワールド』",
+      "summaryOneLine": "IRySが16人参加の「#ゆるホロチームカート」で『マリオカート ワールド』に挑戦。個人戦で自身初という1位を獲得し、チーム戦や雑談を経て新春ゲーム祭の告知まで進んだ。",
+      "streamType": "other",
+      "publishedAt": "2025-12-22T14:35:01.000Z",
+      "durationSeconds": 6861,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_irys",
+        "slug": "irys",
+        "displayName": "IRyS"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-12",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

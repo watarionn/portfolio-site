@@ -1,0 +1,270 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_d8let79s2yy",
+  "slug": "takanashi-kiara-d8let79s2yy",
+  "videoId": "D8LEt79s2yY",
+  "title": "キアラの日本語限定雑談、視聴者としりとりで話題をつなぐ",
+  "originalTitle": "【日本語限定枠】しりとりゲームで雑談しよう！ #kfp #キアライブ",
+  "originalUrl": "https://www.youtube.com/watch?v=D8LEt79s2yY",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2021-06-10T13:27:40.000Z",
+  "durationSeconds": 5301,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_takanashi_kiara",
+    "slug": "takanashi-kiara",
+    "displayName": "Takanashi Kiara"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "小鳥遊キアラは日本語での雑談配信を行い、視聴者が言葉をつないで話題を提案するしりとり形式の企画を紹介した。",
+  "summaryOneLine": "小鳥遊キアラは日本語での雑談配信を行い、視聴者が言葉をつないで話題を提案するしりとり形式の企画を紹介した。",
+  "keyPoints": [
+    "日本語で話す配信の趣旨を説明する。",
+    "普段の配信で使う言語について語る。",
+    "視聴者がしりとりで話題をつなぐ企画を紹介する。"
+  ],
+  "articleBodyHtml": "<p>小鳥遊キアラは日本語での雑談配信を行い、視聴者が言葉をつないで話題を提案するしりとり形式の企画を紹介した。</p>\n<h2>日本語で話す配信</h2>\n<p>4分台には日本人以外の視聴者も歓迎しつつ、今回は日本語で話すと説明する。5分台には日本語を英語に訳したくなることに触れ、13分台には日本語限定配信を行う理由を話す。14分台には日本のメンバーとのコラボでは日本語中心になることも説明する。</p>\n<h2>しりとりを雑談につなげる</h2>\n<p>19分台から20分台には、視聴者が言葉をつなぎ、その言葉をもとに話題を広げる企画を説明する。ゴリラを例に挙げ、次の言葉も視聴者に提案してもらう考えを話す。32分台にはしりとりから話が脱線していたことに触れ、36分台にはゴリラという言葉に変更する発言がある。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=D8LEt79s2yY</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 260,
+      "text": "日本人以外も視聴できると話す。"
+    },
+    {
+      "timestampSeconds": 264,
+      "text": "今回は日本語で話すと説明する。"
+    },
+    {
+      "timestampSeconds": 267,
+      "text": "日本語を話せる視聴者にも来てほしいと話す。"
+    },
+    {
+      "timestampSeconds": 302,
+      "text": "日本語から英語へ訳したくなることに触れる。"
+    },
+    {
+      "timestampSeconds": 820,
+      "text": "日本語限定配信について話す。"
+    },
+    {
+      "timestampSeconds": 831,
+      "text": "普段の配信で日本語を繰り返すことについて話す。"
+    },
+    {
+      "timestampSeconds": 885,
+      "text": "日本のメンバーとのコラボに言及する。"
+    },
+    {
+      "timestampSeconds": 890,
+      "text": "コラボで日本語中心になることを説明する。"
+    },
+    {
+      "timestampSeconds": 1186,
+      "text": "チャットで言葉をつなぐ企画を説明する。"
+    },
+    {
+      "timestampSeconds": 1192,
+      "text": "ゴリラを例に話題を広げる方法を話す。"
+    },
+    {
+      "timestampSeconds": 1202,
+      "text": "視聴者が次の言葉を提案する案を説明する。"
+    },
+    {
+      "timestampSeconds": 1971,
+      "text": "しりとりをする企画に戻る。"
+    },
+    {
+      "timestampSeconds": 2188,
+      "text": "ゴリラという言葉に変更する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=D8LEt79s2yY",
+    "streamPublishedAt": "2021-06-10T13:27:40.000Z",
+    "articlePublishedAt": "2026-11-18T14:16:53Z",
+    "articleUpdatedAt": "2026-12-10T08:40:59.498368Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_29vud56w8lm",
+      "slug": "takanashi-kiara-29vud56w8lm",
+      "videoId": "29Vud56W8lM",
+      "title": "Kiaraが「Crash the Party」を改めて紹介　共同制作チームへの信頼を語る",
+      "summaryOneLine": "長時間のSuperchat readingから、Kiaraが直近の活動を振り返りつつCrash the Partyの共同制作相手をどのように受け止めていたかを短く確認できる",
+      "streamType": "other",
+      "publishedAt": "2026-07-26T20:10:29.000Z",
+      "durationSeconds": 7445,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0c5zs6wjtgi",
+      "slug": "takanashi-kiara-0c5zs6wjtgi",
+      "videoId": "0C5zs6WjtGI",
+      "title": "引いた後にも、次の目的を残す　Kiaraの『Arknights: Endfield』更新配信",
+      "summaryOneLine": "新要素への反応だけでなく、一つの結果を次の行動へ接続し、長い更新配信の現在地を保つKiaraの進め方を読める",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T19:17:15.000Z",
+      "durationSeconds": 11190,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0msmz4rk4k4",
+      "slug": "takanashi-kiara-0msmz4rk4k4",
+      "videoId": "0msmZ4rK4k4",
+      "title": "秒差をそろえ、熱を言葉にする　KiaraとEssieが並走した決勝ウォッチアロング",
+      "summaryOneLine": "この配信の中心は、どちらの予想が正しかったかではありません。",
+      "streamType": "event",
+      "publishedAt": "2026-07-19T18:30:15.000Z",
+      "durationSeconds": 13633,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_dilgbmot7og",
+      "slug": "takanashi-kiara-dilgbmot7og",
+      "videoId": "dIlgbmoT7og",
+      "title": "キアラのフランス対イングランド同時視聴、次の共同観戦企画を紹介",
+      "summaryOneLine": "小鳥遊キアラはサッカーの同時視聴配信で、映像の遅延について説明し、次回の共同観戦企画を予告した。",
+      "streamType": "other",
+      "publishedAt": "2026-07-18T20:30:14.000Z",
+      "durationSeconds": 9712,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fougvcpf4x8",
+      "slug": "takanashi-kiara-fougvcpf4x8",
+      "videoId": "foUgVcpF4x8",
+      "title": "キアラの誕生日にハロプロ曲を披露　Justiceの3Dゲストとダンスも",
+      "summaryOneLine": "誕生日ライブでハロプロ曲を披露し、ダンスゲストやJusticeの3D出演、当時の記念グッズを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-07-06T23:20:23.000Z",
+      "durationSeconds": 4199,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_3dlsggckrok",
+      "slug": "takanashi-kiara-3dlsggckrok",
+      "videoId": "3dlSGGCKrOk",
+      "title": "小鳥遊キアラ、オーストリア対アルジェリアを同時視聴　試合終盤の展開に悔しさ",
+      "summaryOneLine": "小鳥遊キアラがオーストリア対アルジェリアを同時視聴し、試合終盤の展開に反応した。",
+      "streamType": "other",
+      "publishedAt": "2026-06-28T02:56:09.000Z",
+      "durationSeconds": 4126,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

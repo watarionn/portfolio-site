@@ -1,0 +1,258 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_bz5lrwdtijo",
+  "slug": "takanashi-kiara-bz5lrwdtijo",
+  "videoId": "bz5LRWDTIjo",
+  "title": "キアラの3Dダンスカラオケ、事前収録とスタジオ配信の進行",
+  "originalTitle": "【3D DANCE KARAOKE】In Ame's awesome studio!!!! #kfp #キアライブ",
+  "originalUrl": "https://www.youtube.com/watch?v=bz5LRWDTIjo",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2023-06-05T04:35:28.000Z",
+  "durationSeconds": 6277,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_takanashi_kiara",
+    "slug": "takanashi-kiara",
+    "displayName": "Takanashi Kiara"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "小鳥遊キアラはワトソン・アメリアのスタジオを題材とした3Dダンスカラオケ配信で、音声の収録方法や踊りの準備について説明した。",
+  "summaryOneLine": "小鳥遊キアラはワトソン・アメリアのスタジオを題材とした3Dダンスカラオケ配信で、音声の収録方法や踊りの準備について説明した。",
+  "keyPoints": [
+    "事前収録の音声を使用する形式を説明する。",
+    "踊りの準備と音量について話す。",
+    "曲の合間に会話を交えながら進行する。"
+  ],
+  "articleBodyHtml": "<p>小鳥遊キアラはワトソン・アメリアのスタジオを題材とした3Dダンスカラオケ配信で、音声の収録方法や踊りの準備について説明した。</p>\n<h2>配信形式を説明する</h2>\n<p>8分台後半には音声を事前収録し、ミックスせず一度の収録で用意したと説明する。収録した音声を流しながら踊る形式だという発言があり、視聴者に今回の配信方法を伝えている。</p>\n<h2>踊りの準備と音声確認</h2>\n<p>12分台後半には踊りの仕上がりについて事前に断りを入れ、13分台には最初の曲の振り付けを思い出すことについて話す。15分台にはウォームアップと伝え、17分台には歌声と楽曲の音量について確認する。</p>\n<h2>曲の合間の会話</h2>\n<p>36分台には次の曲へ進む前に少し話すと伝え、51分台には別の曲へ移ると話す。72分台にはまだ数曲残っていると述べ、78分台には二人で踊る振り付けについて言及する。歌詞や映像上の振り付けの詳細、曲順の完全な一覧は扱わない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=bz5LRWDTIjo</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 533,
+      "text": "事前収録の音声について説明する。"
+    },
+    {
+      "timestampSeconds": 538,
+      "text": "収録音声を流しながら踊る形式を説明する。"
+    },
+    {
+      "timestampSeconds": 763,
+      "text": "踊りの仕上がりについて説明する。"
+    },
+    {
+      "timestampSeconds": 784,
+      "text": "振り付けを思い出すことについて話す。"
+    },
+    {
+      "timestampSeconds": 906,
+      "text": "ウォームアップの曲だと説明する。"
+    },
+    {
+      "timestampSeconds": 1068,
+      "text": "歌声と楽曲の聞こえ方に触れる。"
+    },
+    {
+      "timestampSeconds": 2182,
+      "text": "次の曲の前に雑談することを伝える。"
+    },
+    {
+      "timestampSeconds": 3095,
+      "text": "次の曲へ進むと話す。"
+    },
+    {
+      "timestampSeconds": 4356,
+      "text": "まだ数曲残っていると話す。"
+    },
+    {
+      "timestampSeconds": 4692,
+      "text": "二人で踊る振り付けについて言及する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=bz5LRWDTIjo",
+    "streamPublishedAt": "2023-06-05T04:35:28.000Z",
+    "articlePublishedAt": "2026-11-17T15:07:31Z",
+    "articleUpdatedAt": "2026-12-10T06:24:08.716496Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_29vud56w8lm",
+      "slug": "takanashi-kiara-29vud56w8lm",
+      "videoId": "29Vud56W8lM",
+      "title": "Kiaraが「Crash the Party」を改めて紹介　共同制作チームへの信頼を語る",
+      "summaryOneLine": "長時間のSuperchat readingから、Kiaraが直近の活動を振り返りつつCrash the Partyの共同制作相手をどのように受け止めていたかを短く確認できる",
+      "streamType": "other",
+      "publishedAt": "2026-07-26T20:10:29.000Z",
+      "durationSeconds": 7445,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0c5zs6wjtgi",
+      "slug": "takanashi-kiara-0c5zs6wjtgi",
+      "videoId": "0C5zs6WjtGI",
+      "title": "引いた後にも、次の目的を残す　Kiaraの『Arknights: Endfield』更新配信",
+      "summaryOneLine": "新要素への反応だけでなく、一つの結果を次の行動へ接続し、長い更新配信の現在地を保つKiaraの進め方を読める",
+      "streamType": "game",
+      "publishedAt": "2026-07-25T19:17:15.000Z",
+      "durationSeconds": 11190,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0msmz4rk4k4",
+      "slug": "takanashi-kiara-0msmz4rk4k4",
+      "videoId": "0msmZ4rK4k4",
+      "title": "秒差をそろえ、熱を言葉にする　KiaraとEssieが並走した決勝ウォッチアロング",
+      "summaryOneLine": "この配信の中心は、どちらの予想が正しかったかではありません。",
+      "streamType": "event",
+      "publishedAt": "2026-07-19T18:30:15.000Z",
+      "durationSeconds": 13633,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_dilgbmot7og",
+      "slug": "takanashi-kiara-dilgbmot7og",
+      "videoId": "dIlgbmoT7og",
+      "title": "Football Match Discussion Summary",
+      "summaryOneLine": "The speaker mentions that someone doesn't want to hear them slurping and that they are done. They question why the other person doesn't like them slurping, interpreting it as a form of rejection.",
+      "streamType": "other",
+      "publishedAt": "2026-07-18T20:30:14.000Z",
+      "durationSeconds": 9712,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fougvcpf4x8",
+      "slug": "takanashi-kiara-fougvcpf4x8",
+      "videoId": "foUgVcpF4x8",
+      "title": "キアラの誕生日にハロプロ曲を披露　Justiceの3Dゲストとダンスも",
+      "summaryOneLine": "誕生日ライブでハロプロ曲を披露し、ダンスゲストやJusticeの3D出演、当時の記念グッズを紹介。",
+      "streamType": "other",
+      "publishedAt": "2026-07-06T23:20:23.000Z",
+      "durationSeconds": 4199,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_3dlsggckrok",
+      "slug": "takanashi-kiara-3dlsggckrok",
+      "videoId": "3dlSGGCKrOk",
+      "title": "小鳥遊キアラ、オーストリア対アルジェリアを同時視聴　試合終盤の展開に悔しさ",
+      "summaryOneLine": "小鳥遊キアラがオーストリア対アルジェリアを同時視聴し、試合終盤の展開に反応した。",
+      "streamType": "other",
+      "publishedAt": "2026-06-28T02:56:09.000Z",
+      "durationSeconds": 4126,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_takanashi_kiara",
+        "slug": "takanashi-kiara",
+        "displayName": "Takanashi Kiara"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

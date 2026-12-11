@@ -292,6 +292,14 @@
       "englishName": "Vector Lab",
       "route": "/vector-lab/",
       "genre": "web-tool"
+    },
+    {
+      "number": "036",
+      "projectId": "shisha-flavors",
+      "japaneseName": "シーシャフレーバー図鑑",
+      "englishName": "Shisha Flavor Encyclopedia",
+      "route": "/SHISHA/flavors/index.html",
+      "genre": "website"
     }
   ]
 }

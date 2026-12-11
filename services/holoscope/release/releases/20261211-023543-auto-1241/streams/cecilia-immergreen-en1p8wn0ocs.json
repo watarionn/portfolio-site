@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_en1p8wn0ocs",
+  "slug": "cecilia-immergreen-en1p8wn0ocs",
+  "videoId": "en1p8Wn0oCs",
+  "title": "仮面や楽曲の使い道を探る　セシリアのゼルダの伝説 ムジュラの仮面",
+  "originalTitle": "【Zelda: Majora's Mask】Time is just a concept and I will prove it here!",
+  "originalUrl": "https://www.youtube.com/watch?v=en1p8Wn0oCs",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2024-10-17T22:02:55.000Z",
+  "durationSeconds": 10680,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_cecilia_immergreen",
+    "slug": "cecilia-immergreen",
+    "displayName": "Cecilia Immergreen"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "セシリア・イマーグリーンが『ゼルダの伝説 ムジュラの仮面』を遊ぶ配信。登場人物の案内を読み、進む方向を考えながら、仮面や楽曲などの仕掛けに触れる。",
+  "summaryOneLine": "案内を読み解きながら探索し、仮面の能力や楽曲の使い道を考えるゲーム配信。",
+  "keyPoints": [
+    "写真や船に関する案内を読み、次に向かう場所を考える。",
+    "進路や操作を試し、仮面に備わる能力について話す。",
+    "楽曲の説明を読み、妖精を探す必要があるか考える。"
+  ],
+  "articleBodyHtml": "<p>セシリア・イマーグリーンが『ゼルダの伝説 ムジュラの仮面』を遊ぶ配信。登場人物の案内を読み、進む方向を考えながら、仮面や楽曲などの仕掛けに触れる。</p>\n<h2>登場人物の案内と探索の進め方</h2>\n<p>15分台には写真を見せるよう求める説明や、船に乗ることに関する案内を読む。窓口へ向かうよう言われたものの、そこでさらに別の場所へ案内されることに疑問を示す。30分台には以前の操作を振り返り、ボタンを連打したあとに相手が姿を消したと話した。</p>\n<h2>操作の試行錯誤と仮面の能力</h2>\n<p>45分台には左右の操作の違いに言及し、60分台には先ほど通った道とは別の方向へ進もうとする。75分台には所持品について確認する発言もあった。90分台には仮面に小さな能力があるのではないかと考え、手元の仮面でできることについて話す。能力の詳細は実際の攻略情報としてではなく、配信中の発言として紹介する。</p>\n<h2>楽曲の説明と次の探索</h2>\n<p>135分台には必要なときに曲を演奏するよう促す説明を読み、どのように利用できるか考える。150分台には地図や周囲の場所を確認し、妖精を探す必要があるのかと疑問を口にする。165分台には回避や防御の言い方を訂正しながら操作について話した。謎解きや戦闘での成功を断定せず、探索中の判断と発見に焦点を当てた。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=en1p8Wn0oCs</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 915,
+      "text": "撮った写真を見せるよう求める案内を読む。"
+    },
+    {
+      "timestampSeconds": 920,
+      "text": "写真がなく、船に乗ることに関する説明を読む。"
+    },
+    {
+      "timestampSeconds": 925,
+      "text": "窓口の案内について疑問を示す。"
+    },
+    {
+      "timestampSeconds": 932,
+      "text": "別の店へ案内する説明に触れる。"
+    },
+    {
+      "timestampSeconds": 1802,
+      "text": "以前ボタンを連打したと振り返る。"
+    },
+    {
+      "timestampSeconds": 1804,
+      "text": "その後相手が姿を消したと話す。"
+    },
+    {
+      "timestampSeconds": 1806,
+      "text": "相手を呼び戻せなかったと述べる。"
+    },
+    {
+      "timestampSeconds": 2722,
+      "text": "操作について冗談を交える。"
+    },
+    {
+      "timestampSeconds": 2725,
+      "text": "左右の操作の違いに言及する。"
+    },
+    {
+      "timestampSeconds": 3611,
+      "text": "別の方向へ進もうとする。"
+    },
+    {
+      "timestampSeconds": 4503,
+      "text": "所持品にないことを確認する。"
+    },
+    {
+      "timestampSeconds": 4507,
+      "text": "所持品として扱う可能性を考える。"
+    },
+    {
+      "timestampSeconds": 5411,
+      "text": "仮面に小さな能力があるのではないかと話す。"
+    },
+    {
+      "timestampSeconds": 8102,
+      "text": "必要なときに演奏するよう促す説明を読む。"
+    },
+    {
+      "timestampSeconds": 8106,
+      "text": "曲を演奏することについての説明を読む。"
+    },
+    {
+      "timestampSeconds": 8116,
+      "text": "曲の利用方法を考える。"
+    },
+    {
+      "timestampSeconds": 9001,
+      "text": "地図であることを確認する。"
+    },
+    {
+      "timestampSeconds": 9028,
+      "text": "妖精に関する探索を考える。"
+    },
+    {
+      "timestampSeconds": 9902,
+      "text": "回避について話す。"
+    },
+    {
+      "timestampSeconds": 9906,
+      "text": "防御と言い直す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=en1p8Wn0oCs",
+    "streamPublishedAt": "2024-10-17T22:02:55.000Z",
+    "articlePublishedAt": "2026-11-19T21:16:58Z",
+    "articleUpdatedAt": "2026-12-07T00:39:39.251560Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_l-mqsh7knze",
+      "slug": "cecilia-immergreen-l-mqsh7knze",
+      "videoId": "L-MQsH7kNzE",
+      "title": "セシリア、『gogh』で作業部屋づくりとタスク整理　「BGM」探しから小さな達成まで",
+      "summaryOneLine": "実物の机とゲーム内キャラクター、視聴者のメッセージと配信者本人の見解を混同せず振り返れる",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-16T12:06:24.000Z",
+      "durationSeconds": 6883,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_8mrs-il8fio",
+      "slug": "cecilia-immergreen-8mrs-il8fio",
+      "videoId": "8MRs-IL8fIo",
+      "title": "助言とネタバレの境界を決めながら冒険する　セシリアのゼルダ配信",
+      "summaryOneLine": "通信環境の調整、視聴者からの助言のルール、ゲーム内の探索を中心に振り返るゼルダ配信。",
+      "streamType": "other",
+      "publishedAt": "2026-06-02T20:07:49.000Z",
+      "durationSeconds": 7697,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1rixu_4xgvy",
+      "slug": "cecilia-immergreen-1rixu-4xgvy",
+      "videoId": "1rIXU_4xGvY",
+      "title": "Baeが振付師に　CCGGが3Dライブ最終曲のダンス練習を振り返る",
+      "summaryOneLine": "約2時間半のアフタートークから、最終曲のダンスがどう準備され、Baeが振付・レッスン・収録時の助言まで関わったかをまとまって追える",
+      "streamType": "chatting",
+      "publishedAt": "2026-05-20T20:09:48.000Z",
+      "durationSeconds": 9006,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_de7wl-ylk8y",
+      "slug": "cecilia-immergreen-de7wl-ylk8y",
+      "videoId": "DE7WL-YLk8Y",
+      "title": "イナの誕生日に贈る曲を考える　セシリアの作曲配信",
+      "summaryOneLine": "誕生日の曲を題材に、曲調の構想からコード進行、三連符、音の調整まで試行錯誤する作曲配信。",
+      "streamType": "other",
+      "publishedAt": "2026-05-19T19:17:00.000Z",
+      "durationSeconds": 8649,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_apsuhjaels0",
+      "slug": "cecilia-immergreen-apsuhjaels0",
+      "videoId": "aPSUhJaels0",
+      "title": "コンサートと食事の話題、そしてさまざまな感情",
+      "summaryOneLine": "人々はコンサートを楽しみにしています。多くの人が「みんなが演奏するのを見たい！」と語っています。",
+      "streamType": "other",
+      "publishedAt": "2026-05-17T01:44:11.000Z",
+      "durationSeconds": 2060,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gt1oo94-lqq",
+      "slug": "cecilia-immergreen-gt1oo94-lqq",
+      "videoId": "gT1oO94-lqQ",
+      "title": "武器の選択と回避を試す　セシリアのPRAGMATA",
+      "summaryOneLine": "音楽への感想、移動や武器の試行錯誤、ダイアナへの反応が交わるゲーム配信。",
+      "streamType": "other",
+      "publishedAt": "2026-05-07T18:07:23.000Z",
+      "durationSeconds": 9270,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_cecilia_immergreen",
+        "slug": "cecilia-immergreen",
+        "displayName": "Cecilia Immergreen"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

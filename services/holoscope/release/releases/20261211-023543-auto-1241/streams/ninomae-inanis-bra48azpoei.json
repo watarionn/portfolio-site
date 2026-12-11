@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_bra48azpoei",
+  "slug": "ninomae-inanis-bra48azpoei",
+  "videoId": "BRA48AzPOEI",
+  "title": "イナニスの『天穂のサクナヒメ』、肥料と田植えから稲の世話へ",
+  "originalTitle": "【Sakuna: Of Rice and Ruin】 Natto Inaff Rice",
+  "originalUrl": "https://www.youtube.com/watch?v=BRA48AzPOEI",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2020-12-03T00:58:01.000Z",
+  "durationSeconds": 9829,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖は『天穂のサクナヒメ』で、肥料や田起こしの順番を考え、田植えの途中にも水の量を調整した。作業後も稲や雑草の状態を確認する発言が続いた。",
+  "summaryOneLine": "一伊那尓栖は『天穂のサクナヒメ』で、肥料や田起こしの順番を考え、田植えの途中にも水の量を調整した。作業後も稲や雑草の状態を確認する発言が続いた。",
+  "keyPoints": [
+    "肥料と田起こしの順番を考える。",
+    "苗を植えながら水量を細かく調整する。",
+    "田植え後も水位や雑草、肥料の状態を確認する。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖は『天穂のサクナヒメ』で、肥料や田起こしの順番を考え、田植えの途中にも水の量を調整した。作業後も稲や雑草の状態を確認する発言が続いた。</p>\n<h2>肥料と田起こしの準備</h2>\n<p>5分台には肥料を用意することを考える。26分台には土をほぐす作業についての説明に触れ、28分台から29分台には肥料を先に使ってから田を耕すという順番について考えを述べた。田植え前の準備も配信の話題になっている。</p>\n<h2>苗を植えながら水を調整する</h2>\n<p>38分台には200本の苗という数に言及し、田植えを始めることを話す。39分台には水を入れてから植え始め、41分台には水を追加した方がよいか考える。44分台には苗を植えながら細かい調整をしていると説明し、46分台には水位や温度、雑草の管理を話題にした。ここで扱うのはゲーム内の作業であり、現実の稲作に適した数値を示すものではない。</p>\n<h2>植えた後も状態を確認する</h2>\n<p>1時間2分台には水位が下がったことに言及する。1時間11分台には稲の世話を優先するという発言があり、続いて雑草や稲の状態を確認する。1時間14分台には肥料が必要だと話した。田植えで作業が終わるのではなく、その後も状態に合わせて手入れを続けるというプレイの流れを紹介したい。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=BRA48AzPOEI</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 325,
+      "text": "肥料を準備することについて話す。"
+    },
+    {
+      "timestampSeconds": 1602,
+      "text": "土をほぐす作業の説明に触れる。"
+    },
+    {
+      "timestampSeconds": 1730,
+      "text": "肥料を使う順番について考える。"
+    },
+    {
+      "timestampSeconds": 1755,
+      "text": "肥料を使ってから耕すという順番を話す。"
+    },
+    {
+      "timestampSeconds": 2312,
+      "text": "苗の数に言及する。"
+    },
+    {
+      "timestampSeconds": 2322,
+      "text": "田植えを始めると話す。"
+    },
+    {
+      "timestampSeconds": 2323,
+      "text": "苗を田んぼに移すことに言及する。"
+    },
+    {
+      "timestampSeconds": 2347,
+      "text": "水を追加すると話す。"
+    },
+    {
+      "timestampSeconds": 2364,
+      "text": "田植えを始めるための水量を考える。"
+    },
+    {
+      "timestampSeconds": 2508,
+      "text": "さらに水が必要か考える。"
+    },
+    {
+      "timestampSeconds": 2651,
+      "text": "田植えの途中で細かく調整していると話す。"
+    },
+    {
+      "timestampSeconds": 2768,
+      "text": "水位や温度、雑草について話す。"
+    },
+    {
+      "timestampSeconds": 3739,
+      "text": "水位が下がったことに言及する。"
+    },
+    {
+      "timestampSeconds": 4280,
+      "text": "稲の世話を優先すると話す。"
+    },
+    {
+      "timestampSeconds": 4320,
+      "text": "雑草と稲の状態を確認する。"
+    },
+    {
+      "timestampSeconds": 4435,
+      "text": "肥料が必要だと話す。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=BRA48AzPOEI",
+    "streamPublishedAt": "2020-12-03T00:58:01.000Z",
+    "articlePublishedAt": "2026-11-17T10:54:59Z",
+    "articleUpdatedAt": "2026-12-09T03:34:03.594525Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "Product Review and Fan Interaction Discussion",
+      "summaryOneLine": "The design of the product has been positively received, with users commenting on its aesthetic appeal and practicality for desk use. One user noted, 'That's very nice,' while another added, 'That's good for like on desk.' These comments indicate that the product is not only visually appealing but also functional in a typical workspace setting.",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

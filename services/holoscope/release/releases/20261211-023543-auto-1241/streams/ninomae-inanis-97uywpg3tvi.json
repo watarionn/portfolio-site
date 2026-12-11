@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_97uywpg3tvi",
+  "slug": "ninomae-inanis-97uywpg3tvi",
+  "videoId": "97UywpG3tVI",
+  "title": "イナニスの『Minecraft』、建築素材の準備と羊のための設備づくり",
+  "originalTitle": "【Minecraft】 Blub Blub",
+  "originalUrl": "https://www.youtube.com/watch?v=97UywpG3tVI",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2020-10-27T22:17:08.000Z",
+  "durationSeconds": 7572,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_ninomae_inanis",
+    "slug": "ninomae-inanis",
+    "displayName": "Ninomae Ina'nis"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "一伊那尓栖は『Minecraft』で建築に使う素材を準備しながら、羊のための設備やガラスを使う箇所について話した。",
+  "summaryOneLine": "一伊那尓栖は『Minecraft』で建築に使う素材を準備しながら、羊のための設備やガラスを使う箇所について話した。",
+  "keyPoints": [
+    "マグマブロックや建築素材について話す。",
+    "草ブロックやガラスを確認して作業を進める。",
+    "羊に関する作業と建築の細部を確認する。"
+  ],
+  "articleBodyHtml": "<p>一伊那尓栖は『Minecraft』で建築に使う素材を準備しながら、羊のための設備やガラスを使う箇所について話した。</p>\n<h2>建築素材を準備する</h2>\n<p>50分ごろにはマグマブロックを持ち帰りたいと話し、51分台には羊に関する設備づくりに触れる。52分台にはネザーのブロックが多くあることに言及し、保管場所について考える。54分台にはレッドストーンと建築用ブロックが必要だという発言もあった。</p>\n<h2>ガラスを使う箇所を考える</h2>\n<p>1時間3分台には草ブロックの状態を確認する発言がある。1時間6分台にはガラスに言及し、1時間20分台にはある箇所をガラスで埋めると話す。材料を確認しながら作業を進める場面が、建築配信の話題となった。</p>\n<h2>羊に関する作業と細部の確認</h2>\n<p>1時間25分台には羊を繁殖させることについて話し、1時間31分台にはガラスと羊を連れてくるための場所について考える。1時間43分台には一ブロック分の幅と高さについて言及し、1時間49分台にはブロックが欠けている箇所に反応する。2時間ごろにもガラスの状態を確認する発言があった。設備が完成したかどうかは断定せず、作業中に細部を確認する過程を紹介する。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=97UywpG3tVI</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 3001,
+      "text": "マグマブロックを持ち帰りたいと話す。"
+    },
+    {
+      "timestampSeconds": 3073,
+      "text": "羊に関する設備づくりに言及する。"
+    },
+    {
+      "timestampSeconds": 3118,
+      "text": "ネザーのブロックが多いと話す。"
+    },
+    {
+      "timestampSeconds": 3171,
+      "text": "ブロックの保管場所について考える。"
+    },
+    {
+      "timestampSeconds": 3268,
+      "text": "建築用ブロックが必要だと話す。"
+    },
+    {
+      "timestampSeconds": 3808,
+      "text": "草ブロックの状態を確認する。"
+    },
+    {
+      "timestampSeconds": 3994,
+      "text": "ガラスに言及する。"
+    },
+    {
+      "timestampSeconds": 4821,
+      "text": "ある箇所をガラスで埋めると話す。"
+    },
+    {
+      "timestampSeconds": 5121,
+      "text": "羊を繁殖させることに触れる。"
+    },
+    {
+      "timestampSeconds": 5476,
+      "text": "ガラスと羊を連れてくる場所について考える。"
+    },
+    {
+      "timestampSeconds": 6216,
+      "text": "一ブロック分の幅と高さに言及する。"
+    },
+    {
+      "timestampSeconds": 6566,
+      "text": "ブロックの欠けた箇所に反応する。"
+    },
+    {
+      "timestampSeconds": 7222,
+      "text": "ガラスの状態について疑問を述べる。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=97UywpG3tVI",
+    "streamPublishedAt": "2020-10-27T22:17:08.000Z",
+    "articlePublishedAt": "2026-11-14T00:21:30Z",
+    "articleUpdatedAt": "2026-12-09T03:31:08.928041Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_0dkc5z4ncma",
+      "slug": "ninomae-inanis-0dkc5z4ncma",
+      "videoId": "0DkC5Z4ncMA",
+      "title": "「後で戻る」を攻略に組み込む　Inaの『Clair Obscur: Expedition 33』",
+      "summaryOneLine": "撤退を諦めとして扱わず、課題を保留リストへ移しながら学習を継続するInaの判断を読める",
+      "streamType": "game",
+      "publishedAt": "2026-08-04T05:38:22.000Z",
+      "durationSeconds": 15785,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-08",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_xqhkhs2hhxm",
+      "slug": "ninomae-inanis-xqhkhs2hhxm",
+      "videoId": "XQHKHS2hHxM",
+      "title": "Inaの休暇前雑談　Kingdom Hearts IVへの驚きから音楽、食事、Bibooとの外出まで",
+      "summaryOneLine": "Inaが最近気になったゲームと音楽、生活の工夫、Bibooとの外出を落ち着いたテンポで振り返る休暇前雑談です。",
+      "streamType": "chatting",
+      "publishedAt": "2026-06-10T23:00:00Z",
+      "durationSeconds": 3831,
+      "thumbnailUrl": "https://i.ytimg.com/vi/XQHKHS2hHxM/maxresdefault.jpg",
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [
+        "雑談"
+      ],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_1zxbowmsl_w",
+      "slug": "ninomae-inanis-1zxbowmsl-w",
+      "videoId": "1zXbOwmSL_w",
+      "title": "InaのFilm of the Year予想は「Reze」　Anime of the YearはMy Hero Academiaへ",
+      "summaryOneLine": "3時間超の同時視聴から、最後の大きな2部門を前にInaがどの作品へ心が傾いていたか、その理由とともに短く追える",
+      "streamType": "event",
+      "publishedAt": "2026-05-23T08:03:12.000Z",
+      "durationSeconds": 11010,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_incvfixxh_a",
+      "slug": "ninomae-inanis-incvfixxh-a",
+      "videoId": "INcVfIXXh_A",
+      "title": "Ninomae Ina'nisが「夏酒Season 2」で選んだ洋梨　醸造と雨のvisualを結んだPR配信",
+      "summaryOneLine": "配信時点の発表と現在変わり得る販売条件を分離し、PR内容を安全に記録する",
+      "streamType": "other",
+      "publishedAt": "2026-04-22T11:00:14.000Z",
+      "durationSeconds": 2681,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_0e9jiammo_o",
+      "slug": "ninomae-inanis-0e9jiammo-o",
+      "videoId": "0E9jIamMO_o",
+      "title": "曲ごとに違う難しさを、一つの物語へ束ねる　Ina初EP制作談",
+      "summaryOneLine": "楽曲紹介を感想の列挙にせず、一つのEPをつなぐ制作判断と、次の企画がまだ未確定な地点まで読める",
+      "streamType": "chatting",
+      "publishedAt": "2026-02-04T00:58:11.000Z",
+      "durationSeconds": 6754,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-02",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_gckpkp41elu",
+      "slug": "ninomae-inanis-gckpkp41elu",
+      "videoId": "gCKPKp41eLU",
+      "title": "Product Review and Fan Interaction Discussion",
+      "summaryOneLine": "The design of the product has been positively received, with users commenting on its aesthetic appeal and practicality for desk use. One user noted, 'That's very nice,' while another added, 'That's good for like on desk.' These comments indicate that the product is not only visually appealing but also functional in a typical workspace setting.",
+      "streamType": "other",
+      "publishedAt": "2025-08-08T05:30:26.000Z",
+      "durationSeconds": 5047,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_ninomae_inanis",
+        "slug": "ninomae-inanis",
+        "displayName": "Ninomae Ina'nis"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2025-08",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

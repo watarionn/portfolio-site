@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_9cq7ugh5swy",
+  "slug": "raora-panthera-9cq7ugh5swy",
+  "videoId": "9cQ7uGh5SWY",
+  "title": "ラオーラのイタリア語配信、言葉遊びとエイプリルフール企画",
+  "originalTitle": "【THE KARAOKE】PESCE IN APRILE.. PESCE DI APRILE???🐟【Raora Panthera】",
+  "originalUrl": "https://www.youtube.com/watch?v=9cQ7uGh5SWY",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2026-04-01T14:02:39.000Z",
+  "durationSeconds": 7483,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_raora_panthera",
+    "slug": "raora-panthera",
+    "displayName": "Raora Panthera"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ラオーラ・パンテーラはイタリア語を中心とする配信で、視聴者のコメントや言語について冗談を交えながら会話し、エイプリルフールにちなんだゲームの話題も取り上げた。",
+  "summaryOneLine": "ラオーラ・パンテーラはイタリア語を中心とする配信で、視聴者のコメントや言語について冗談を交えながら会話し、エイプリルフールにちなんだゲームの話題も取り上げた。",
+  "keyPoints": [
+    "イタリア語で視聴者と交流する。",
+    "コメントの翻訳や言語学習を話題にする。",
+    "イタリア語配信向けのゲーム企画について話す。"
+  ],
+  "articleBodyHtml": "<p>ラオーラ・パンテーラはイタリア語を中心とする配信で、視聴者のコメントや言語について冗談を交えながら会話し、エイプリルフールにちなんだゲームの話題も取り上げた。</p>\n<h2>イタリア語での視聴者との交流</h2>\n<p>8分台にはイタリア語で配信することを伝え、9分台には背景音楽が聞こえるかを確認する。10分台にはイタリア語のコメントが英語に自動翻訳されることを話題にする。12分台には字幕とイタリア語の学習について冗談を交えた会話がある。</p>\n<h2>言葉とゲームを題材にした企画</h2>\n<p>16分台にはイタリア語の語彙を読み上げる配信案を思いつき、次の機会について話す。24分台にはゲームのイタリア語設定があるか確認しようとする。26分台から27分台にはイタリア語の配信に合わせたゲームやエイプリルフール企画について語る。企画の実現やゲームの結果は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=9cQ7uGh5SWY</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 522,
+      "text": "イタリア語での配信を紹介する。"
+    },
+    {
+      "timestampSeconds": 579,
+      "text": "背景音楽が聞こえるか確認する。"
+    },
+    {
+      "timestampSeconds": 615,
+      "text": "コメントの自動翻訳について話す。"
+    },
+    {
+      "timestampSeconds": 742,
+      "text": "字幕やイタリア語学習について冗談を交えて話す。"
+    },
+    {
+      "timestampSeconds": 963,
+      "text": "イタリア語の語彙を読む企画案を話す。"
+    },
+    {
+      "timestampSeconds": 967,
+      "text": "次回の企画として提案する。"
+    },
+    {
+      "timestampSeconds": 1490,
+      "text": "イタリア語設定があるか確認しようとする。"
+    },
+    {
+      "timestampSeconds": 1605,
+      "text": "イタリア語配信に合わせたゲームについて話す。"
+    },
+    {
+      "timestampSeconds": 1624,
+      "text": "エイプリルフールのゲーム案に触れる。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=9cQ7uGh5SWY",
+    "streamPublishedAt": "2026-04-01T14:02:39.000Z",
+    "articlePublishedAt": "2026-11-14T01:25:53Z",
+    "articleUpdatedAt": "2026-12-10T11:22:56.812827Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_eoip7g2zayc",
+      "slug": "raora-panthera-eoip7g2zayc",
+      "videoId": "EoIp7g2zaYc",
+      "title": "ラオーラの『ドールズフロントライン2：エクシリウム』、人形の紹介と編成・育成",
+      "summaryOneLine": "ラオーラ・パンテーラは『ドールズフロントライン2：エクシリウム』で、新しい人形やキャラクターの特徴を確認し、育成と編成について考えた。",
+      "streamType": "other",
+      "publishedAt": "2026-07-16T14:01:36.000Z",
+      "durationSeconds": 4948,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-nzhud40i60",
+      "slug": "raora-panthera-nzhud40i60",
+      "videoId": "-nzHuD40i60",
+      "title": "失敗のたびに逃げ方が具体化する　Raoraの『Baldi's Basics Classic』再挑戦",
+      "summaryOneLine": "クリアの有無だけでなく、失敗後の短い言葉に「次は何を変えるか」が蓄積され、逃走手順が具体化する様子が分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-13T14:02:57.000Z",
+      "durationSeconds": 11673,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ht_hzh9day",
+      "slug": "raora-panthera-ht-hzh9day",
+      "videoId": "-Ht_HZH9daY",
+      "title": "掃除が増えるほど連携が深まる　RaoraとKroniiの『Backrooms Cleanup Crew』",
+      "summaryOneLine": "ホラー風の舞台でも、二人が何を優先し、失敗をどう追加作業へ読み替え、協力プレイを継続したかが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-11T02:05:13.000Z",
+      "durationSeconds": 11557,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_26ikcnrffna",
+      "slug": "raora-panthera-26ikcnrffna",
+      "videoId": "26iKCnRFFnA",
+      "title": "Raora、誕生日で見た『Chattini Jetpack Project』をプレイ　jetpackを求める物語に感謝",
+      "summaryOneLine": "2時間半近い配信から、ファン文化を題材にしたゲームをRaora本人がどう受け止め、遊び、最後に制作への感謝へつなげたかを短く追える",
+      "streamType": "game",
+      "publishedAt": "2026-06-04T14:00:38.000Z",
+      "durationSeconds": 9168,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cshjgckvgns",
+      "slug": "raora-panthera-cshjgckvgns",
+      "videoId": "cSHjgCKvGNs",
+      "title": "ラオーラの2026年誕生日配信、ライブの振り返りと色・芸術に込めた思い",
+      "summaryOneLine": "ラオーラ・パンテーラは2026年の誕生日記念配信で視聴者に感謝し、記念グッズやライブの選曲、色と芸術を題材にした企画の意図について語った。",
+      "streamType": "other",
+      "publishedAt": "2026-05-11T14:03:39.000Z",
+      "durationSeconds": 6724,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fdsaakcxjxo",
+      "slug": "raora-panthera-fdsaakcxjxo",
+      "videoId": "fdSaaKCXJXo",
+      "title": "ラオーラのお絵描き練習、参考資料と画風・レイヤー管理について",
+      "summaryOneLine": "ラオーラ・パンテーラはお絵描き配信で、キャラクターのスケッチを練習しながら、画風に合う描き方や制作データのレイヤー管理について語った。",
+      "streamType": "other",
+      "publishedAt": "2026-04-15T13:09:30.000Z",
+      "durationSeconds": 10772,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

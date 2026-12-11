@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.0.0",
+  "publicationStatus": "published",
+  "uid": "str_eatdpvjlync",
+  "slug": "raora-panthera-eatdpvjlync",
+  "videoId": "eaTdPvJLYnc",
+  "title": "ラオーラの『アークナイツ：エンドフィールド』初回配信、連携スキルと工場の導入",
+  "originalTitle": "【Arknights: Endfield】BIG CAT FIRST TIME IN ARKNIGHTS: ENDFIELD!!!",
+  "originalUrl": "https://www.youtube.com/watch?v=eaTdPvJLYnc",
+  "streamType": "other",
+  "videoStatus": "public",
+  "publishedAt": "2026-02-10T16:50:56.000Z",
+  "durationSeconds": 9658,
+  "thumbnailUrl": null,
+  "tags": [],
+  "primaryMember": {
+    "uid": "mem_raora_panthera",
+    "slug": "raora-panthera",
+    "displayName": "Raora Panthera"
+  },
+  "participants": [],
+  "generation": null,
+  "games": [],
+  "events": [],
+  "series": [],
+  "lead": "ラオーラ・パンテーラは『アークナイツ：エンドフィールド』の初回配信で、戦闘スキルや編成に関する説明を確認し、工場を扱うゲーム内の物語について反応した。",
+  "summaryOneLine": "ラオーラ・パンテーラは『アークナイツ：エンドフィールド』の初回配信で、戦闘スキルや編成に関する説明を確認し、工場を扱うゲーム内の物語について反応した。",
+  "keyPoints": [
+    "初回プレイで戦闘スキルの説明を確認する。",
+    "連携スキルやキャラクター編成について考える。",
+    "AIC工場を準備するという物語内の案内を確認する。"
+  ],
+  "articleBodyHtml": "<p>ラオーラ・パンテーラは『アークナイツ：エンドフィールド』の初回配信で、戦闘スキルや編成に関する説明を確認し、工場を扱うゲーム内の物語について反応した。</p>\n<h2>初回プレイと戦闘の基本</h2>\n<p>15分台にはシリーズについてまだ詳しくないことや、工場を作れるとは知らなかったことを話す。28分台には戦闘スキルとスキルポイントについてのゲーム内説明を確認する。59分台には仲間のオペレーターも戦闘に加わるという説明に触れ、そのスキルを使う操作を確認した。</p>\n<h2>連携スキルと編成を学ぶ</h2>\n<p>1時間6分台後半には連携スキルを使うことについて話す。発動条件を満たす必要があることや、使用後に再使用までの待ち時間が発生するというゲーム内説明を読む。1時間7分台にはチュートリアルを飛ばさないようにという感想を話した。1時間20分台には敵のスキルを中断させる説明も確認する。1時間51分台には別のキャラクターも編成に加えることを考え、2時間1分台には連携を意識したキャラクター選びについて話す。</p>\n<h2>工場を準備する物語へ</h2>\n<p>2時間6分台には拠点に来た目的がAIC工場の準備であり、試験や生産を行うというゲーム内の説明に触れる。2時間8分台には生産に必要な区域についての説明が続き、本人も工場について尋ねた。戦闘だけでなく生産設備が登場することを知る初回配信の一場面として紹介する。工場の完成や最終的な攻略状況、現在の仕様は断定しない。</p>\n<h2>記事情報</h2>\n<p>元配信：https://www.youtube.com/watch?v=eaTdPvJLYnc</p>",
+  "highlights": [],
+  "timeline": [
+    {
+      "timestampSeconds": 912,
+      "text": "工場を扱うゲームの要素に反応する。"
+    },
+    {
+      "timestampSeconds": 935,
+      "text": "シリーズに詳しくなく工場を作れるとは知らなかったと話す。"
+    },
+    {
+      "timestampSeconds": 1692,
+      "text": "戦闘スキルを使う操作の説明を確認する。"
+    },
+    {
+      "timestampSeconds": 1709,
+      "text": "スキルポイントに関するゲーム内説明。"
+    },
+    {
+      "timestampSeconds": 3580,
+      "text": "仲間のオペレーターが戦闘に加わるという説明。"
+    },
+    {
+      "timestampSeconds": 3590,
+      "text": "仲間の戦闘スキルの操作について確認する。"
+    },
+    {
+      "timestampSeconds": 4005,
+      "text": "連携スキルを使うという案内に触れる。"
+    },
+    {
+      "timestampSeconds": 4010,
+      "text": "連携スキルの説明を読む。"
+    },
+    {
+      "timestampSeconds": 4011,
+      "text": "オペレーターの連携スキルについての説明。"
+    },
+    {
+      "timestampSeconds": 4013,
+      "text": "発動条件とスキルポイントに関する説明。"
+    },
+    {
+      "timestampSeconds": 4020,
+      "text": "再使用までの待ち時間に関する説明。"
+    },
+    {
+      "timestampSeconds": 4042,
+      "text": "チュートリアルを飛ばすことについて話す。"
+    },
+    {
+      "timestampSeconds": 4073,
+      "text": "チュートリアルを飛ばさないようにと話す。"
+    },
+    {
+      "timestampSeconds": 4826,
+      "text": "敵のスキルを中断する方法についてのゲーム内説明。"
+    },
+    {
+      "timestampSeconds": 4832,
+      "text": "ダメージを与えるスキルに言及する。"
+    },
+    {
+      "timestampSeconds": 4833,
+      "text": "中断に成功した場合についての説明。"
+    },
+    {
+      "timestampSeconds": 6665,
+      "text": "別のキャラクターを編成に加えようとする。"
+    },
+    {
+      "timestampSeconds": 7305,
+      "text": "連携を意識したキャラクター選びについて話す。"
+    },
+    {
+      "timestampSeconds": 7569,
+      "text": "拠点で工場を準備するというゲーム内説明。"
+    },
+    {
+      "timestampSeconds": 7574,
+      "text": "試験と生産の目的に触れる。"
+    },
+    {
+      "timestampSeconds": 7711,
+      "text": "生産作業に必要な区域についての説明。"
+    },
+    {
+      "timestampSeconds": 7717,
+      "text": "工場について尋ねる。"
+    },
+    {
+      "timestampSeconds": 7741,
+      "text": "自動化の中核と工場についての説明。"
+    },
+    {
+      "timestampSeconds": 7796,
+      "text": "工場について反応する。"
+    }
+  ],
+  "result": null,
+  "continuation": null,
+  "learningPoints": [],
+  "conclusion": null,
+  "learningProfile": null,
+  "articleInfo": {
+    "originalStream": "https://www.youtube.com/watch?v=eaTdPvJLYnc",
+    "streamPublishedAt": "2026-02-10T16:50:56.000Z",
+    "articlePublishedAt": "2026-11-19T11:38:57Z",
+    "articleUpdatedAt": "2026-12-09T11:32:52.454860Z"
+  },
+  "relatedStreams": [
+    {
+      "uid": "str_eoip7g2zayc",
+      "slug": "raora-panthera-eoip7g2zayc",
+      "videoId": "EoIp7g2zaYc",
+      "title": "ラオーラの『ドールズフロントライン2：エクシリウム』、人形の紹介と編成・育成",
+      "summaryOneLine": "ラオーラ・パンテーラは『ドールズフロントライン2：エクシリウム』で、新しい人形やキャラクターの特徴を確認し、育成と編成について考えた。",
+      "streamType": "other",
+      "publishedAt": "2026-07-16T14:01:36.000Z",
+      "durationSeconds": 4948,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-07",
+      "durationBand": "medium",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-nzhud40i60",
+      "slug": "raora-panthera-nzhud40i60",
+      "videoId": "-nzHuD40i60",
+      "title": "失敗のたびに逃げ方が具体化する　Raoraの『Baldi's Basics Classic』再挑戦",
+      "summaryOneLine": "クリアの有無だけでなく、失敗後の短い言葉に「次は何を変えるか」が蓄積され、逃走手順が具体化する様子が分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-13T14:02:57.000Z",
+      "durationSeconds": 11673,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_v-ht_hzh9day",
+      "slug": "raora-panthera-ht-hzh9day",
+      "videoId": "-Ht_HZH9daY",
+      "title": "掃除が増えるほど連携が深まる　RaoraとKroniiの『Backrooms Cleanup Crew』",
+      "summaryOneLine": "ホラー風の舞台でも、二人が何を優先し、失敗をどう追加作業へ読み替え、協力プレイを継続したかが分かる",
+      "streamType": "game",
+      "publishedAt": "2026-06-11T02:05:13.000Z",
+      "durationSeconds": 11557,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "marathon",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_26ikcnrffna",
+      "slug": "raora-panthera-26ikcnrffna",
+      "videoId": "26iKCnRFFnA",
+      "title": "Raora、誕生日で見た『Chattini Jetpack Project』をプレイ　jetpackを求める物語に感謝",
+      "summaryOneLine": "2時間半近い配信から、ファン文化を題材にしたゲームをRaora本人がどう受け止め、遊び、最後に制作への感謝へつなげたかを短く追える",
+      "streamType": "game",
+      "publishedAt": "2026-06-04T14:00:38.000Z",
+      "durationSeconds": 9168,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-06",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_cshjgckvgns",
+      "slug": "raora-panthera-cshjgckvgns",
+      "videoId": "cSHjgCKvGNs",
+      "title": "ラオーラの2026年誕生日配信、ライブの振り返りと色・芸術に込めた思い",
+      "summaryOneLine": "ラオーラ・パンテーラは2026年の誕生日記念配信で視聴者に感謝し、記念グッズやライブの選曲、色と芸術を題材にした企画の意図について語った。",
+      "streamType": "other",
+      "publishedAt": "2026-05-11T14:03:39.000Z",
+      "durationSeconds": 6724,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-05",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    },
+    {
+      "uid": "str_fdsaakcxjxo",
+      "slug": "raora-panthera-fdsaakcxjxo",
+      "videoId": "fdSaaKCXJXo",
+      "title": "ラオーラのお絵描き練習、参考資料と画風・レイヤー管理について",
+      "summaryOneLine": "ラオーラ・パンテーラはお絵描き配信で、キャラクターのスケッチを練習しながら、画風に合う描き方や制作データのレイヤー管理について語った。",
+      "streamType": "other",
+      "publishedAt": "2026-04-15T13:09:30.000Z",
+      "durationSeconds": 10772,
+      "thumbnailUrl": null,
+      "videoStatus": "public",
+      "primaryMember": {
+        "uid": "mem_raora_panthera",
+        "slug": "raora-panthera",
+        "displayName": "Raora Panthera"
+      },
+      "participants": [],
+      "generation": null,
+      "games": [],
+      "events": [],
+      "series": [],
+      "collaboration": "solo",
+      "month": "2026-04",
+      "durationBand": "long",
+      "cefr": null,
+      "tags": [],
+      "reason": "同じメンバー"
+    }
+  ]
+}

@@ -8,11 +8,9 @@ The private repository is no longer the canonical source for ordinary public web
 
 Publishable source is maintained here in a clean developer-facing layout. `config/deployment-map.json` maps that layout to the existing production URL layout, and `tools/build_deployment.py` creates the generated `build/public_html` artifact used by the production workflow.
 
-A merge to `main` affecting deployable paths is intended to run validation and then deploy the generated artifact over certificate-verified FTPS. Deployment is deliberately non-destructive for ordinary remote-only files. Known server-only configuration names are excluded defensively, and no general remote-delete mirror mode is enabled.
+GitHub Actions is not a production publisher. A merge to `main` establishes source identity only. The authorized local operator verifies the public boundary and deployment mapping, backs up affected files and uploads the approved delta over certificate-verified FTPS. Verification requires both FTPS RETR and independent HTTPS byte comparisons. An existing match is recorded separately from a transfer.
 
-The sole current deletion exception is an explicitly reviewed retirement list in `config/deployment-map.json`. Paths listed in `retiredRemotePaths` are intentionally removed from production after the public artifact is uploaded. This mechanism exists for deliberate surface retirement, not general synchronization.
-
-The deployment workflow requires repository Actions secrets for FTPS and the production site URL. Secret values must never be committed to this repository.
+CloudFree credentials remain in Windows Credential Manager. Ordinary publication excludes deletion, server settings, private assets, authentication and database operations. The legacy full deployment tool can remove paths in `retiredRemotePaths`. Its cleanup requires separate authorization.
 
 ## Current reviewed public scope
 
@@ -54,7 +52,7 @@ The CHARACTER surface is intentionally excluded from the public repository and r
 
 The portfolio shell must not link to `/CHARACTER/` or expose the former character index as a public work. The private repository remains the preservation and development location for the non-public character material.
 
-`CHARACTER` is listed in `retiredRemotePaths`. On production deployment, the deployment workflow removes that remote directory explicitly and then verifies that `/CHARACTER/character-index.html` no longer returns a public success response. Future deployments continue to enforce the retirement while leaving unrelated remote-only files untouched.
+`CHARACTER` remains listed in `retiredRemotePaths`. Its retirement does not authorize routine deletion.
 
 ## HoloScope reviewed public shell and release data
 
@@ -137,7 +135,7 @@ The following categories never become public merely because this repository is t
 - operator-only workflows and tools
 - private Git history or notes that are not intended for publication
 
-These belong in GitHub Actions Secrets, the production server, the hosting control panel, or a private repository/storage location according to their role.
+These belong in private credential storage, the production server, the hosting control panel, or a private repository/storage location according to their role.
 
 ## License
 

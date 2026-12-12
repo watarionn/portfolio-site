@@ -6,11 +6,7 @@ Public source repository for the portfolio website, selected browser-side tools,
 
 For code and assets that are safe to publish, this repository is the canonical source of truth for the production website.
 
-Changes merged to `main` are intended to be validated, assembled into `build/public_html`, and deployed to the production server through GitHub Actions over certificate-verified FTPS. The generated artifact maps the clean public source layout to the existing production URL layout so legacy links can remain stable while the portfolio is redesigned.
-
-Private credentials, server-only configuration, protected content, mutable runtime data, operator tooling, and other material that should not be publicly visible do not belong in this repository. Those remain in private storage, GitHub Actions Secrets, or on the production server as appropriate.
-
-Production deployment is intentionally non-destructive: the FTPS mirror does not delete remote-only files, and known server-only configuration names are excluded defensively.
+GitHub Actions does not publish this site. Merging to `main` updates the canonical source. Production requires a separately authorized release from a local operator, verified FTPS, and independent HTTPS readback. Only reviewed public assets belong here. Credentials, server settings, private assets and runtime data stay outside this repository.
 
 ## 画面文言の制作規則
 
@@ -24,15 +20,7 @@ The public repository validator continues to lock separately reviewed source sli
 
 ## Deployment prerequisites
 
-The production workflow expects these repository Actions secrets:
-
-- `FTP_HOST`
-- `FTP_USER`
-- `FTP_PASSWORD`
-- `FTP_PATH`
-- `SITE_URL`
-
-These values must never be committed to the repository.
+The CloudFree operator reads credentials from Windows Credential Manager. Ordinary releases upload approved changed files only. Deletion, server configuration and database changes require separate authorization. See [publication policy](PUBLICATION_POLICY.md).
 
 ## License
 

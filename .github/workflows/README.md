@@ -1,19 +1,5 @@
-# GitHub Actions disabled
+# GitHub Actions の対象範囲
 
-Portfolio SiteはGitHub Actionsを実行基盤として使用しません。
-実行可能な `.yml` / `.yaml` workflowはこのディレクトリに置きません。
+Portfolio City の素材処理と本番公開は別工程です。GitHub Actions から本番公開は行いません。旧公開定義は `../workflows-disabled/` に残しています。
 
-merge前検証:
-
-```powershell
-.\scripts\Test-MergeReadiness.ps1
-```
-
-production deploy:
-
-```powershell
-python .\scripts\deploy_production.py
-```
-
-デプロイ資格情報はGitHub Secretsではなく、実行時のローカル環境変数から読みます。
-過去のworkflow定義は `../workflows-disabled/` に参照用として退避しています。
+マージ前の確認には `scripts/Test-MergeReadiness.ps1` を使います。公開条件は [公開ポリシー](../../PUBLICATION_POLICY.md) を参照してください。
